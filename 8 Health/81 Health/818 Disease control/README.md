@@ -2,10 +2,10 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
+![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
-| [818.1](818.1%20Transmittable%20diseases/) | Transmittable diseases | <details><summary>2 acts, show contents</summary>📄 <a href="818.1%20Transmittable%20diseases/818.101%20Federal%20Act%20on%20Controlling%20Communicable%20Human%20Diseases%20%28Epidemics%20Act%2C%20EpidA%29.md">818.101</a> Federal Act of 28 September 2012 on Controlling Communicable Human Diseases (Epidemics Act, EpidA)<br>📄 <a href="818.1%20Transmittable%20diseases/818.102%20Federal%20Act%20on%20the%20Statutory%20Principles%20for%20Federal%20Council%20Ordinances%20on%20Combating%E2%80%A6%20%28COVID-19%20Act%29.md">818.102</a> Federal Act of 25 September 2020 on the Statutory Principles for Federal Council Ordinances on Combating the COVID-19 Epidemic (COVID-19 Act)</details> |
+| [818.1](818.1%20Transmittable%20diseases/) | Transmittable diseases | <details><summary>1 acts, show contents</summary>📄 <a href="818.1%20Transmittable%20diseases/818.101%20Federal%20Act%20on%20Controlling%20Communicable%20Human%20Diseases%20%28Epidemics%20Act%2C%20EpidA%29.md">818.101</a> Federal Act of 28 September 2012 on Controlling Communicable Human Diseases (Epidemics Act, EpidA)</details> |
