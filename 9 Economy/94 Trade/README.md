@@ -1,0 +1,11 @@
+# 📂 SR 94: Trade
+
+[⬆️ Parent folder](../README.md)
+
+![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+
+## Areas
+
+| SR | Area | Acts |
+|---|---|---|
+| [944](944%20Consumer%20protection/) | Consumer protection | <details><summary>1 acts, show contents</summary>📄 <a href="944%20Consumer%20protection/944.3%20Federal%20Act%20on%20Package%20Travel.md">944.3</a> Federal Act of 18 June 1993 on Package Travel</details> |
