@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 1 | 1994 | 1 |
+| 2 | 1994 | 2 |
 
 ## Licence and disclaimer
 
@@ -93,4 +93,5 @@ Part of [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), which holds 
 
 | SR | Area | Acts |
 |---|---|---|
+| [3](3%20Criminal%20law/) | Criminal law - Administration of criminal justice - Execution of sentences | <details><summary>1 acts, show contents</summary>📂 <a href="3%20Criminal%20law/37%20Persons%20who%20assisted%20refugees%20at%20the%20time%20of%20the%20Nazi%20regime/">37</a> Persons who assisted refugees at the time of the Nazi regime (1)</details> |
 | [9](9%20Economy/) | Economy - Technical cooperation | <details><summary>1 acts, show contents</summary>📂 <a href="9%20Economy/94%20Trade/">94</a> Trade (1)</details> |
