@@ -1,0 +1,11 @@
+# 📂 SR 81: Health
+
+[⬆️ Parent folder](../README.md)
+
+![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+
+## Areas
+
+| SR | Area | Acts |
+|---|---|---|
+| [813](813%20Chemicals/) | Chemicals | <details><summary>1 acts, show contents</summary>📄 <a href="813%20Chemicals/813.1%20Federal%20Act%20on%20Protection%20against%20Dangerous%20Substances%20and%20Preparations%20%28Chemicals%20Act%2C%20ChemA%29.md">813.1</a> Federal Act of 15 December 2000 on Protection against Dangerous Substances and Preparations (Chemicals Act, ChemA)</details> |
