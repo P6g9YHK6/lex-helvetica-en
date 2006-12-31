@@ -2,31 +2,31 @@
 sr: "371"
 title: "Federal Act of 20 June 2003 on the Annulment of the Convictions of Persons who assisted Refugees at the time of the Nazi Regime"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/633"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/633/20040101/en"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/633/20070101/en"
+version_date: "2007-01-01"
 type: "Federal act"
 adopted: "2003-06-20"
 in_force_since: "2004-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+# Federal Act on the Annulment of the Convictions of Persons who assisted Refugees at the time of the Nazi Regime
 
-# Federal Act on the Annulment of the Convictions of Persons who assisted Refugees at the time of the Nazi Regime 
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
 of 20 June 2003 (Status as on 1 January 2007)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on the Article 60 paragraph 1 and 121 paragraph 1 the Federal Constitution[^preamble-1], having considered the report of the Committee for Legal Affairs of the National Council dated 29 October 2002[^preamble-2] and the opinion of the Federal Council dated 9 December 2002[^preamble-3],
+based on the Articles 60 paragraph 1 and 121 paragraph 1 the Federal Constitution[^preamble-1], having considered the report of the Committee for Legal Affairs of the National Council dated 29 October 2002[^preamble-2] and the opinion of the Federal Council dated 9 December 2002[^preamble-3],
 
 decrees:
 
-[^preamble-1]: SR 101 
-[^preamble-2]: BBl 2002 7781 
-[^preamble-3]: BBl 2003 490 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2002** 7781](https://fedlex.data.admin.ch/eli/fga/2002/1251)
+[^preamble-3]: [BBl **2003** 490](https://fedlex.data.admin.ch/eli/fga/2003/92)
 
-## Section 1: General Provisions
+## Section 1 General Provisions
 
 ### Art. 1 Subject Matter and Objective <a id="art-1"></a>
 
@@ -40,7 +40,7 @@ decrees:
 
 <sup>2</sup> Persons who exploited the need of persecuted people at the time of their flight, who abandoned such persons, or who reported them to the authorities after offering assistance are not regarded as persons who assisted refugees.
 
-## Section 2: Annulment of Convictions and Rehabilitation
+## Section 2 Annulment of Convictions and Rehabilitation
 
 ### Art. 3 Annulment of Convictions <a id="art-3"></a>
 
@@ -54,16 +54,16 @@ All persons who assisted refugees in terms of Articles 1 and 2 shall be fully re
 
 In cases where persons who assisted refugees were at the same time convicted of other offences, the annulment of convictions also applies to these offences, provided such offences appear, in a general appraisal of the case, to be secondary in their nature.
 
-## Section 3: Rehabilitation Committee
+## Section 3 Rehabilitation Committee
 
 ### Art. 6 Committee on Pardons[^art_6-1] as the Rehabilitation Committee <a id="art-6"></a>
 
-<sup>1</sup> The Committee on Pardons of the Federal Assembly[^art_6-2] shall act as the Rehabilitation Committee (“the Committee”) and shall, in response to an application or ex officio, examine cases and decide whether a specific conviction falls within the terms of Articles 1 and 2.
+<sup>1</sup> The Committee on Pardons of the Federal Assembly[^art_6-2] shall act as the Rehabilitation Committee (the Committee) and shall, in response to an application or ex officio, examine cases and decide whether a specific conviction falls within the terms of Articles 1 and 2.
 
 <sup>2</sup> If necessary, the Committee may regulate further aspects of the procedure.
 
-[^art_6-1]: Today: Committee for Pardons and Conflicts of Jurisdiction. 
-[^art_6-2]: Today: Committee for Pardons and Conflicts of Jurisdiction. 
+[^art_6-1]: Today: Committee for Pardons and Conflicts of Jurisdiction.
+[^art_6-2]: Today: Committee for Pardons and Conflicts of Jurisdiction.
 
 ### Art. 7 Applications <a id="art-7"></a>
 
@@ -71,13 +71,13 @@ In cases where persons who assisted refugees were at the same time convicted of 
 
 <sup>2</sup> Applications may be made:
 
-- a. by the convicted person, or, if the convicted person is deceased, by any one of his or her next of kin (Art. 110 No. 1[^art_7-1] StGB[^art_7-2];
-- b. by an organisation that is domiciled in Switzerland, that is under Swiss control, and that has as its objective the safeguarding of human rights or the reappraisal of the history of Switzerland at the time of the Nazi Regime. Annulment of convictions
+- a. by the convicted person, or, if the convicted person is deceased, by any one of his or her next of kin (Art. 110 No. 1[^art_7-1] StGB[^art_7-2]);
+- b. by an organisation that is domiciled in Switzerland, that is under Swiss control, and that has as its objective the safeguarding of human rights or the reappraisal of the history of Switzerland at the time of the Nazi Regime.
 
 <sup>3</sup> Such an organisation is not entitled to submit an application against the will of the convicted person or, if the person is deceased, against the will of any of his or her next of kin.
 
-[^art_7-1]: Amended in accordance with Art. 334 of the Criminal Code (SR 311.0) in the version of the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459). 
-[^art_7-2]: SR 311.0 
+[^art_7-1]: Amended in accordance with Art. 334 of the Criminal Code ([SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)) in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)).
+[^art_7-2]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### Art. 8 Time Limits <a id="art-8"></a>
 
@@ -105,16 +105,20 @@ The Committee shall collaborate, to the extent required, in establishing the fac
 
 The procedure before the Committee is free of charge.
 
-## Section 4: Legal effect of the Annulment
+## Section 4 Legal effect of the Annulment
 
 ### Art. 13 <a id="art-13"></a>
 
 A declaratory decision on the annulment of a conviction does not justify a claim for damages for pecuniary loss or for pain and suffering in respect of the penalties imposed or any secondary penalties or any indirect consequences of the conviction.
 
-## Section 5: Referendum and Commencement
+## Section 5 Referendum and Commencement
 
 ### Art. 14 <a id="art-14"></a>
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
 <sup>2</sup> The Federal Council determines the date on which this Act comes into force.
+
+Commencement Date: 1 January 2004[^art_14-1]
+
+[^art_14-1]: FCD of 25 Nov. 2003 (AS **2003** 4264).
