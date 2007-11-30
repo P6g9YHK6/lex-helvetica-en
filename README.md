@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 9 | 1994 | 7 |
+| 10 | 1994 | 8 |
 
 ## Licence and disclaimer
 
@@ -93,7 +93,7 @@ Part of [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), which holds 
 
 | SR | Area | Acts |
 |---|---|---|
-| [1](1%20State/) | State - People - Authorities | <details><summary>1 acts, show contents</summary>📂 <a href="1%20State/14%20Citizenship%2C%20residence%2C%20permanent%20residence/">14</a> Citizenship, residence, permanent residence (1)</details> |
+| [1](1%20State/) | State - People - Authorities | <details><summary>2 acts, show contents</summary>📂 <a href="1%20State/12%20Security%20of%20the%20Confederation/">12</a> Security of the Confederation (1)<br>📂 <a href="1%20State/14%20Citizenship%2C%20residence%2C%20permanent%20residence/">14</a> Citizenship, residence, permanent residence (1)</details> |
 | [3](3%20Criminal%20law/) | Criminal law - Administration of criminal justice - Execution of sentences | <details><summary>1 acts, show contents</summary>📂 <a href="3%20Criminal%20law/37%20Persons%20who%20assisted%20refugees%20at%20the%20time%20of%20the%20Nazi%20regime/">37</a> Persons who assisted refugees at the time of the Nazi regime (1)</details> |
 | [4](4%20Education/) | Education - Science - Culture | <details><summary>1 acts, show contents</summary>📂 <a href="4%20Education/45%20Protecting%20nature%2C%20the%20landscape%20and%20animals/">45</a> Protecting nature, the landscape and animals (1)</details> |
 | [8](8%20Health/) | Health - Employment - Social security | <details><summary>3 acts, show contents</summary>📂 <a href="8%20Health/81%20Health/">81</a> Health (3)</details> |
