@@ -2,11 +2,11 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 3](https://img.shields.io/badge/Acts-3-A3261F)
+![Acts: 4](https://img.shields.io/badge/Acts-4-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
 | [813](813%20Chemicals/) | Chemicals | <details><summary>1 acts, show contents</summary>📄 <a href="813%20Chemicals/813.1%20Federal%20Act%20on%20Protection%20against%20Dangerous%20Substances%20and%20Preparations%20%28Chemicals%20Act%2C%20ChemA%29.md">813.1</a> Federal Act of 15 December 2000 on Protection against Dangerous Substances and Preparations (Chemicals Act, ChemA)</details> |
-| [814](814%20Protecting%20the%20ecological%20balance/) | Protecting the ecological balance | <details><summary>2 acts, show contents</summary>📂 <a href="814%20Protecting%20the%20ecological%20balance/814.0%20Im%20Allgemeinen/">814.0</a> Im Allgemeinen (1)<br>📂 <a href="814%20Protecting%20the%20ecological%20balance/814.5%20Strahlenschutz/">814.5</a> Strahlenschutz (1)</details> |
+| [814](814%20Protecting%20the%20ecological%20balance/) | Protecting the ecological balance | <details><summary>3 acts, show contents</summary>📂 <a href="814%20Protecting%20the%20ecological%20balance/814.0%20Im%20Allgemeinen/">814.0</a> Im Allgemeinen (1)<br>📂 <a href="814%20Protecting%20the%20ecological%20balance/814.5%20Strahlenschutz/">814.5</a> Strahlenschutz (1)<br>📂 <a href="814%20Protecting%20the%20ecological%20balance/814.6%20Abf%C3%A4lle/">814.6</a> Abfälle (1)</details> |
