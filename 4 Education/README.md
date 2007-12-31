@@ -2,10 +2,11 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
+| [43](43%20Documentation/) | Documentation | <details><summary>1 acts, show contents</summary>📂 <a href="43%20Documentation/431%20Statistics/">431</a> Statistics (1)</details> |
 | [45](45%20Protecting%20nature%2C%20the%20landscape%20and%20animals/) | Protecting nature, the landscape and animals | <details><summary>1 acts, show contents</summary>📄 <a href="45%20Protecting%20nature%2C%20the%20landscape%20and%20animals/454%20Federal%20Act%20on%20the%20Swiss%20National%20Park%20in%20the%20Canton%20of%20Graub%C3%BCnden%20%28National%20Park%20Act%29.md">454</a> Federal Act of 19 December 1980 on the Swiss National Park in the Canton of Graubünden (National Park Act)</details> |
