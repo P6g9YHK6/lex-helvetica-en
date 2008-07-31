@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 16 | 1994 | 14 |
+| 17 | 1994 | 15 |
 
 ## Licence and disclaimer
 
@@ -96,6 +96,6 @@ Part of [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), which holds 
 | [1](1%20State/) | State - People - Authorities | <details><summary>3 acts, show contents</summary>📂 <a href="1%20State/12%20Security%20of%20the%20Confederation/">12</a> Security of the Confederation (1)<br>📂 <a href="1%20State/14%20Citizenship%2C%20residence%2C%20permanent%20residence/">14</a> Citizenship, residence, permanent residence (1)<br>📂 <a href="1%20State/19%20Foreign%20affairs/">19</a> Foreign affairs (1)</details> |
 | [2](2%20Private%20law/) | Private law - Administration of civil justice - Enforcement | <details><summary>2 acts, show contents</summary>📂 <a href="2%20Private%20law/21%20Civil%20Code/">21</a> Civil Code (2)</details> |
 | [3](3%20Criminal%20law/) | Criminal law - Administration of criminal justice - Execution of sentences | <details><summary>1 acts, show contents</summary>📂 <a href="3%20Criminal%20law/37%20Persons%20who%20assisted%20refugees%20at%20the%20time%20of%20the%20Nazi%20regime/">37</a> Persons who assisted refugees at the time of the Nazi regime (1)</details> |
-| [4](4%20Education/) | Education - Science - Culture | <details><summary>2 acts, show contents</summary>📂 <a href="4%20Education/43%20Documentation/">43</a> Documentation (1)<br>📂 <a href="4%20Education/45%20Protecting%20nature%2C%20the%20landscape%20and%20animals/">45</a> Protecting nature, the landscape and animals (1)</details> |
+| [4](4%20Education/) | Education - Science - Culture | <details><summary>3 acts, show contents</summary>📂 <a href="4%20Education/43%20Documentation/">43</a> Documentation (2)<br>📂 <a href="4%20Education/45%20Protecting%20nature%2C%20the%20landscape%20and%20animals/">45</a> Protecting nature, the landscape and animals (1)</details> |
 | [8](8%20Health/) | Health - Employment - Social security | <details><summary>5 acts, show contents</summary>📂 <a href="8%20Health/81%20Health/">81</a> Health (5)</details> |
 | [9](9%20Economy/) | Economy - Technical cooperation | <details><summary>3 acts, show contents</summary>📂 <a href="9%20Economy/94%20Trade/">94</a> Trade (3)</details> |
