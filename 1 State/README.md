@@ -2,7 +2,7 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 3](https://img.shields.io/badge/Acts-3-A3261F)
+![Acts: 4](https://img.shields.io/badge/Acts-4-A3261F)
 
 ## Areas
 
@@ -10,4 +10,5 @@
 |---|---|---|
 | [12](12%20Security%20of%20the%20Confederation/) | Security of the Confederation | <details><summary>1 acts, show contents</summary>📄 <a href="12%20Security%20of%20the%20Confederation/124%20Ordinance%20on%20the%20Use%20of%20Private%20Security%20Companies%20by%20the%20Federal%20Government%20%28Ordinance%20on%20the%20Use%E2%80%A6.md">124</a> Ordinance of 24 June 2015 on the Use of Private Security Companies  by the Federal Government (Ordinance on the Use of Private Security Companies, OUPSC)</details> |
 | [14](14%20Citizenship%2C%20residence%2C%20permanent%20residence/) | Citizenship, residence, permanent residence | <details><summary>1 acts, show contents</summary>📂 <a href="14%20Citizenship%2C%20residence%2C%20permanent%20residence/141%20Swiss%20citizenship/">141</a> Swiss citizenship (1)</details> |
+| [17](17%20Federal%20authorities/) | Federal authorities | <details><summary>1 acts, show contents</summary>📂 <a href="17%20Federal%20authorities/170%20Federal%20authorities%20in%20general/">170</a> Federal authorities in general (1)</details> |
 | [19](19%20Foreign%20affairs/) | Foreign affairs | <details><summary>1 acts, show contents</summary>📂 <a href="19%20Foreign%20affairs/192%20International%20organisations/">192</a> International organisations (1)</details> |
