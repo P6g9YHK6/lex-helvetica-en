@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 20 | 1994 | 18 |
+| 21 | 1994 | 19 |
 
 ## Licence and disclaimer
 
@@ -100,4 +100,4 @@ Part of [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), which holds 
 | [5](5%20National%20defence/) | National defence | <details><summary>1 acts, show contents</summary>📂 <a href="5%20National%20defence/51%20Military%20defence/">51</a> Military defence (1)</details> |
 | [7](7%20Public%20works/) | Public works - Energy - Transport | <details><summary>1 acts, show contents</summary>📂 <a href="7%20Public%20works/73%20Energy/">73</a> Energy (1)</details> |
 | [8](8%20Health/) | Health - Employment - Social security | <details><summary>5 acts, show contents</summary>📂 <a href="8%20Health/81%20Health/">81</a> Health (5)</details> |
-| [9](9%20Economy/) | Economy - Technical cooperation | <details><summary>3 acts, show contents</summary>📂 <a href="9%20Economy/94%20Trade/">94</a> Trade (3)</details> |
+| [9](9%20Economy/) | Economy - Technical cooperation | <details><summary>4 acts, show contents</summary>📂 <a href="9%20Economy/94%20Trade/">94</a> Trade (3)<br>📂 <a href="9%20Economy/95%20Credit/">95</a> Credit (1)</details> |
