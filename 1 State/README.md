@@ -2,7 +2,7 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 5](https://img.shields.io/badge/Acts-5-A3261F)
+![Acts: 6](https://img.shields.io/badge/Acts-6-A3261F)
 
 ## Areas
 
@@ -12,4 +12,4 @@
 | [14](14%20Citizenship%2C%20residence%2C%20permanent%20residence/) | Citizenship, residence, permanent residence | <details><summary>1 acts, show contents</summary>📂 <a href="14%20Citizenship%2C%20residence%2C%20permanent%20residence/141%20Swiss%20citizenship/">141</a> Swiss citizenship (1)</details> |
 | [15](15%20Fundamental%20rights/) | Fundamental rights | <details><summary>1 acts, show contents</summary>📂 <a href="15%20Fundamental%20rights/151%20Equality%20of%20rights/">151</a> Equality of rights (1)</details> |
 | [17](17%20Federal%20authorities/) | Federal authorities | <details><summary>1 acts, show contents</summary>📂 <a href="17%20Federal%20authorities/170%20Federal%20authorities%20in%20general/">170</a> Federal authorities in general (1)</details> |
-| [19](19%20Foreign%20affairs/) | Foreign affairs | <details><summary>1 acts, show contents</summary>📂 <a href="19%20Foreign%20affairs/192%20International%20organisations/">192</a> International organisations (1)</details> |
+| [19](19%20Foreign%20affairs/) | Foreign affairs | <details><summary>2 acts, show contents</summary>📂 <a href="19%20Foreign%20affairs/192%20International%20organisations/">192</a> International organisations (1)<br>📂 <a href="19%20Foreign%20affairs/196%20Unlawfully%20obtained%20assets/">196</a> Unlawfully obtained assets (1)</details> |
