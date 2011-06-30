@@ -1,0 +1,11 @@
+# 📂 SR 232: Industrial property rights
+
+[⬆️ Parent folder](../README.md)
+
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
+
+## Areas
+
+| SR | Area | Acts |
+|---|---|---|
+| [232.1](232.1%20Marken%2C%20Design%2C%20Erfindungspatente%2C%20Schutz%20von%20Pflanzensorten/) | Marken, Design, Erfindungspatente, Schutz von Pflanzensorten | <details><summary>2 acts, show contents</summary>📄 <a href="232.1%20Marken%2C%20Design%2C%20Erfindungspatente%2C%20Schutz%20von%20Pflanzensorten/232.11%20Federal%20Act%20on%20the%20Protection%20of%20Trade%20Marks%20and%20Indications%E2%80%A6%20%28Trade%20Mark%20Protection%20Act%2C%20TmPA%29.md">232.11</a> Federal Act of 28 August 1992  on the Protection of Trade Marks and Indications of Source (Trade Mark Protection Act, TmPA)<br>📄 <a href="232.1%20Marken%2C%20Design%2C%20Erfindungspatente%2C%20Schutz%20von%20Pflanzensorten/232.12%20Federal%20Act%20on%20the%20Protection%20of%20Designs%20%28Designs%20Act%2C%20DesA%29.md">232.12</a> Federal Act of 5 October 2001 on the Protection of Designs (Designs Act, DesA)</details> |
