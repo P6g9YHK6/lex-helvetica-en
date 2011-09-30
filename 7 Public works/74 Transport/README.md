@@ -1,0 +1,11 @@
+# 📂 SR 74: Transport
+
+[⬆️ Parent folder](../README.md)
+
+![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+
+## Areas
+
+| SR | Area | Acts |
+|---|---|---|
+| [745](745%20Passenger%20transport/) | Passenger transport | <details><summary>1 acts, show contents</summary>📄 <a href="745%20Passenger%20transport/745.2%20Federal%20Act%20on%20the%20Security%20Units%20of%20Public%20Transport%20Companies%20%28PTSA%29.md">745.2</a> Federal Act of 18 June 2010 on the Security Units of Public Transport Companies (PTSA)</details> |
