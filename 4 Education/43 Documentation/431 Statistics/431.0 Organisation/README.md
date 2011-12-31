@@ -2,10 +2,11 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
 
 ## Acts
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [431.011](431.011%20Ordinance%20on%20the%20Organisation%20of%20Federal%20Statistics%20%281993%29.md) | Ordinance of 30 June 1993 on the Organisation of Federal Statistics |  | 1993-08-01 | 2008-08-01 ([AS 2008 3463](https://fedlex.data.admin.ch/eli/oc/2008/451)) |
+| [431.02](431.02%20Federal%20Act%20on%20the%20Harmonisation%20of%20the%20Register%20of%20Residents%E2%80%A6%20%28Register%20Harmonisation%20Act%2C%20RHA%29.md) | Federal Act of 23 June 2006 on the Harmonisation of the Register of Residents and of other Official Registers of Persons (Register Harmonisation Act, RHA) | RHA | 2006-11-01 | 2012-01-01 ([AS 2011 4745](https://fedlex.data.admin.ch/eli/oc/2011/673)) |
