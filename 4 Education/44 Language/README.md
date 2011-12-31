@@ -1,0 +1,11 @@
+# 📂 SR 44: Language. Art. Culture
+
+[⬆️ Parent folder](../README.md)
+
+![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+
+## Areas
+
+| SR | Area | Acts |
+|---|---|---|
+| [443](443%20Film/) | Film | <details><summary>1 acts, show contents</summary>📄 <a href="443%20Film/443.1%20Federal%20Act%20on%20Film%20Production%20and%20Film%20Culture%20%28Film%20Act%2C%20FiA%29.md">443.1</a> Federal Act of 14 December 2001 on Film Production and Film Culture (Film Act, FiA)</details> |
