@@ -2,7 +2,7 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 5](https://img.shields.io/badge/Acts-5-A3261F)
+![Acts: 8](https://img.shields.io/badge/Acts-8-A3261F)
 
 ## Areas
 
@@ -12,3 +12,4 @@
 | [814.4](814.4%20L%C3%A4rmbek%C3%A4mpfung/) | Lärmbekämpfung | <details><summary>1 acts, show contents</summary>📄 <a href="814.4%20L%C3%A4rmbek%C3%A4mpfung/814.49%20Verordnung%20%C3%BCber%20den%20Schutz%20des%20Publikums%20von%20Veranstaltungen%20vor%E2%80%A6%20%28Schall-%20und%20Laserverordnung%2C%20SLV%29.md">814.49</a> Verordnung vom 28. Februar 2007 über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV)</details> |
 | [814.5](814.5%20Strahlenschutz/) | Strahlenschutz | <details><summary>1 acts, show contents</summary>📄 <a href="814.5%20Strahlenschutz/814.50%20Radiological%20Protection%20Act%20%28RPA%29.md">814.50</a> Radiological Protection Act of 22 March 1991 (RPA)</details> |
 | [814.6](814.6%20Abf%C3%A4lle/) | Abfälle | <details><summary>2 acts, show contents</summary>📄 <a href="814.6%20Abf%C3%A4lle/814.621%20Ordinance%20on%20Beverage%20Containers%20%28Beverage%20Container%20Ordinance%2C%20BCO%29.md">814.621</a> Ordinance of 5 July 2000 on Beverage Containers (Beverage Container Ordinance, BCO)<br>📄 <a href="814.6%20Abf%C3%A4lle/814.681%20Ordinance%20on%20the%20Charge%20for%20the%20Remediation%20of%20Contaminated%20Sites%20%28OCRCS%29.md">814.681</a> Ordinance of 26 September 2008 on the Charge for the Remediation of Contaminated Sites (OCRCS)</details> |
+| [814.9](814.9%20Gentechnologie%20im%20Ausserhumanbereich/) | Gentechnologie im Ausserhumanbereich | <details><summary>3 acts, show contents</summary>📄 <a href="814.9%20Gentechnologie%20im%20Ausserhumanbereich/814.911%20Ordinance%20on%20the%20Handling%20of%20Organisms%20in%20the%20Environment%20%28Release%20Ordinance%2C%20RO%29.md">814.911</a> Ordinance of 10 September 2008 on the Handling of Organisms in the Environment (Release Ordinance, RO)<br>📄 <a href="814.9%20Gentechnologie%20im%20Ausserhumanbereich/814.912%20Ordinance%20on%20Handling%20Organisms%20in%20Contained%20Systems%20%28Containment%20Ordinance%2C%20ContainO%29.md">814.912</a> Ordinance of 9 May 2012 on Handling Organisms in Contained Systems (Containment Ordinance, ContainO)<br>📄 <a href="814.9%20Gentechnologie%20im%20Ausserhumanbereich/814.912.21%20Ordinance%20on%20the%20Transboundary%20Movements%20of%20Genetically%20Modified%20Organisms%20%28Cartagena%20Ordinance%2C%20CartO%29.md">814.912.21</a> Ordinance of 3 November 2004 on the Transboundary Movements of Genetically Modified Organisms (Cartagena Ordinance, CartO)</details> |
