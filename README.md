@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 46 | 1994 | 42 |
+| 47 | 1994 | 43 |
 
 ## Licence and disclaimer
 
@@ -99,6 +99,6 @@ Part of [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), which holds 
 | [4](4%20Education/) | Education - Science - Culture | <details><summary>6 acts, show contents</summary>📂 <a href="4%20Education/43%20Documentation/">43</a> Documentation (3)<br>📂 <a href="4%20Education/44%20Language/">44</a> Language. Art. Culture (1)<br>📂 <a href="4%20Education/45%20Protecting%20nature%2C%20the%20landscape%20and%20animals/">45</a> Protecting nature, the landscape and animals (2)</details> |
 | [5](5%20National%20defence/) | National defence | <details><summary>1 acts, show contents</summary>📂 <a href="5%20National%20defence/51%20Military%20defence/">51</a> Military defence (1)</details> |
 | [6](6%20Finance/) | Finance | <details><summary>2 acts, show contents</summary>📂 <a href="6%20Finance/64%20Taxation/">64</a> Taxation (1)<br>📂 <a href="6%20Finance/67%20Exclusion%20of%20tax%20agreements/">67</a> Exclusion of tax agreements. Double taxation (1)</details> |
-| [7](7%20Public%20works/) | Public works - Energy - Transport | <details><summary>4 acts, show contents</summary>📂 <a href="7%20Public%20works/73%20Energy/">73</a> Energy (2)<br>📂 <a href="7%20Public%20works/74%20Transport/">74</a> Transport (1)<br>📂 <a href="7%20Public%20works/78%20Post%20and%20telecommunications/">78</a> Post and telecommunications (1)</details> |
+| [7](7%20Public%20works/) | Public works - Energy - Transport | <details><summary>5 acts, show contents</summary>📂 <a href="7%20Public%20works/73%20Energy/">73</a> Energy (2)<br>📂 <a href="7%20Public%20works/74%20Transport/">74</a> Transport (2)<br>📂 <a href="7%20Public%20works/78%20Post%20and%20telecommunications/">78</a> Post and telecommunications (1)</details> |
 | [8](8%20Health/) | Health - Employment - Social security | <details><summary>8 acts, show contents</summary>📂 <a href="8%20Health/81%20Health/">81</a> Health (8)</details> |
 | [9](9%20Economy/) | Economy - Technical cooperation | <details><summary>7 acts, show contents</summary>📂 <a href="9%20Economy/94%20Trade/">94</a> Trade (5)<br>📂 <a href="9%20Economy/95%20Credit/">95</a> Credit (2)</details> |
