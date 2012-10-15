@@ -2,10 +2,11 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
 
 ## Acts
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
+| [235.11](235.11%20Ordinance%20to%20the%20Federal%20Act%20on%20Data%20Protection%20%28DPO%29.md) | Ordinance of 14 June 1993 to the Federal Act on Data Protection (DPO) | DPO | 1993-07-01 | 2012-10-16 ([AS 2012 5521](https://fedlex.data.admin.ch/eli/oc/2012/635)) |
 | [235.13](235.13%20Ordinance%20on%20Data%20Protection%20Certification%20%28DPCO%29.md) | Ordinance of 28 September 2007 on Data Protection Certification (DPCO) | DPCO | 2008-01-01 | 2010-04-01 ([AS 2010 949](https://fedlex.data.admin.ch/eli/oc/2010/151)) |
