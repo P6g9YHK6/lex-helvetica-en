@@ -2,12 +2,12 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 8](https://img.shields.io/badge/Acts-8-A3261F)
+![Acts: 9](https://img.shields.io/badge/Acts-9-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
 | [93](93%20Industry%20and%20commerce/) | Industry and commerce | <details><summary>1 acts, show contents</summary>📂 <a href="93%20Industry%20and%20commerce/935%20Service%20industries/">935</a> Service industries (1)</details> |
-| [94](94%20Trade/) | Trade | <details><summary>5 acts, show contents</summary>📂 <a href="94%20Trade/941%20Money/">941</a> Money. Weights and measures. Precious metals. Explosives (3)<br>📂 <a href="94%20Trade/944%20Consumer%20protection/">944</a> Consumer protection (1)<br>📂 <a href="94%20Trade/946%20Foreign%20trade/">946</a> Foreign trade (1)</details> |
+| [94](94%20Trade/) | Trade | <details><summary>6 acts, show contents</summary>📂 <a href="94%20Trade/941%20Money/">941</a> Money. Weights and measures. Precious metals. Explosives (3)<br>📂 <a href="94%20Trade/944%20Consumer%20protection/">944</a> Consumer protection (2)<br>📂 <a href="94%20Trade/946%20Foreign%20trade/">946</a> Foreign trade (1)</details> |
 | [95](95%20Credit/) | Credit | <details><summary>2 acts, show contents</summary>📂 <a href="95%20Credit/951%20Credit%20institutions/">951</a> Credit institutions (1)<br>📂 <a href="95%20Credit/957%20Intermediated%20securities/">957</a> Intermediated securities (1)</details> |
