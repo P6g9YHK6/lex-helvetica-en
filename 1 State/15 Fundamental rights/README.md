@@ -2,10 +2,11 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
 | [151](151%20Equality%20of%20rights/) | Equality of rights | <details><summary>1 acts, show contents</summary>📄 <a href="151%20Equality%20of%20rights/151.1%20Federal%20Act%20on%20Gender%20Equality%20%28Gender%20Equality%20Act%2C%20GEA%29.md">151.1</a> Federal Act of 24 March 1995 on Gender Equality (Gender Equality Act, GEA)</details> |
+| [152](152%20Freedom%20of%20speech%20and%20information/) | Freedom of speech and information | <details><summary>1 acts, show contents</summary>📄 <a href="152%20Freedom%20of%20speech%20and%20information/152.1%20Federal%20Act%20on%20Archiving%20%28Archiving%20Act%2C%20ArchA%29.md">152.1</a> Federal Act of 26 June 1998 on Archiving (Archiving Act, ArchA)</details> |
