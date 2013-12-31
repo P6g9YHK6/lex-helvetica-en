@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 95 | 1994 | 75 |
+| 96 | 1994 | 76 |
 
 ## Licence and disclaimer
 
@@ -100,5 +100,5 @@ Part of [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), which holds 
 | [5](5%20National%20defence/) | National defence | <details><summary>3 acts, show contents</summary>📂 <a href="5%20National%20defence/51%20Military%20defence/">51</a> Military defence (2)<br>📂 <a href="5%20National%20defence/53%20National%20economic%20supply/">53</a> National economic supply (1)</details> |
 | [6](6%20Finance/) | Finance | <details><summary>3 acts, show contents</summary>📂 <a href="6%20Finance/64%20Taxation/">64</a> Taxation (1)<br>📂 <a href="6%20Finance/67%20Exclusion%20of%20tax%20agreements/">67</a> Exclusion of tax agreements. Double taxation (2)</details> |
 | [7](7%20Public%20works/) | Public works - Energy - Transport | <details><summary>9 acts, show contents</summary>📂 <a href="7%20Public%20works/72%20Public%20works/">72</a> Public works (2)<br>📂 <a href="7%20Public%20works/73%20Energy/">73</a> Energy (2)<br>📂 <a href="7%20Public%20works/74%20Transport/">74</a> Transport (3)<br>📂 <a href="7%20Public%20works/78%20Post%20and%20telecommunications/">78</a> Post and telecommunications (2)</details> |
-| [8](8%20Health/) | Health - Employment - Social security | <details><summary>24 acts, show contents</summary>📂 <a href="8%20Health/81%20Health/">81</a> Health (24)</details> |
+| [8](8%20Health/) | Health - Employment - Social security | <details><summary>25 acts, show contents</summary>📂 <a href="8%20Health/81%20Health/">81</a> Health (25)</details> |
 | [9](9%20Economy/) | Economy - Technical cooperation | <details><summary>19 acts, show contents</summary>📂 <a href="9%20Economy/92%20Forestry/">92</a> Forestry. Hunting. Fishing (1)<br>📂 <a href="9%20Economy/93%20Industry%20and%20commerce/">93</a> Industry and commerce (3)<br>📂 <a href="9%20Economy/94%20Trade/">94</a> Trade (13)<br>📂 <a href="9%20Economy/95%20Credit/">95</a> Credit (2)</details> |
