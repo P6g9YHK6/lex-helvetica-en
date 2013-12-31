@@ -2,10 +2,12 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 3](https://img.shields.io/badge/Acts-3-A3261F)
 
 ## Acts
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
+| [810.30](810.30%20Federal%20Act%20on%20Research%20involving%20Human%20Beings%20%28Human%20Research%20Act%2C%20HRA%29.md) | Federal Act of 30 September 2011 on Research involving Human Beings (Human Research Act, HRA) | HRA | 2014-01-01 | 2014-01-01 ([AS 2013 3215](https://fedlex.data.admin.ch/eli/oc/2013/617)) |
+| [810.31](810.31%20Federal%20Act%20on%20Research%20Involving%20Embryonic%20Stem%20Cells%20%28Stem%20Cell%20Research%20Act%2C%20StRA%29.md) | Federal Act of 19 December 2003 on Research Involving Embryonic Stem Cells (Stem Cell Research Act, StRA) | StRA | 2005-03-01 | 2014-01-01 ([AS 2013 3215](https://fedlex.data.admin.ch/eli/oc/2013/617)) |
 | [810.311](810.311%20Ordinance%20on%20Research%20involving%20Embryonic%20Stem%20Cells%20%28Stem%20Cell%20Research%20Ordinance%2C%20SCRO%29.md) | Ordinance of 2 February 2005 on Research involving Embryonic Stem Cells (Stem Cell Research Ordinance, SCRO) | SCRO | 2005-03-01 | 2012-04-01 ([AS 2012 1201](https://fedlex.data.admin.ch/eli/oc/2012/178)) |
