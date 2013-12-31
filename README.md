@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 98 | 1994 | 78 |
+| 100+ | 1994 | 79 |
 
 ## Licence and disclaimer
 
@@ -98,7 +98,7 @@ Part of [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), which holds 
 | [3](3%20Criminal%20law/) | Criminal law - Administration of criminal justice - Execution of sentences | <details><summary>2 acts, show contents</summary>📂 <a href="3%20Criminal%20law/35%20Mutual%20legal%20assistance%2C%20extradition/">35</a> Mutual legal assistance, extradition (1)<br>📂 <a href="3%20Criminal%20law/37%20Persons%20who%20assisted%20refugees%20at%20the%20time%20of%20the%20Nazi%20regime/">37</a> Persons who assisted refugees at the time of the Nazi regime (1)</details> |
 | [4](4%20Education/) | Education - Science - Culture | <details><summary>9 acts, show contents</summary>📂 <a href="4%20Education/41%20Schools/">41</a> Schools (2)<br>📂 <a href="4%20Education/43%20Documentation/">43</a> Documentation (4)<br>📂 <a href="4%20Education/44%20Language/">44</a> Language. Art. Culture (1)<br>📂 <a href="4%20Education/45%20Protecting%20nature%2C%20the%20landscape%20and%20animals/">45</a> Protecting nature, the landscape and animals (2)</details> |
 | [5](5%20National%20defence/) | National defence | <details><summary>3 acts, show contents</summary>📂 <a href="5%20National%20defence/51%20Military%20defence/">51</a> Military defence (2)<br>📂 <a href="5%20National%20defence/53%20National%20economic%20supply/">53</a> National economic supply (1)</details> |
-| [6](6%20Finance/) | Finance | <details><summary>4 acts, show contents</summary>📂 <a href="6%20Finance/64%20Taxation/">64</a> Taxation (2)<br>📂 <a href="6%20Finance/67%20Exclusion%20of%20tax%20agreements/">67</a> Exclusion of tax agreements. Double taxation (2)</details> |
+| [6](6%20Finance/) | Finance | <details><summary>5 acts, show contents</summary>📂 <a href="6%20Finance/64%20Taxation/">64</a> Taxation (3)<br>📂 <a href="6%20Finance/67%20Exclusion%20of%20tax%20agreements/">67</a> Exclusion of tax agreements. Double taxation (2)</details> |
 | [7](7%20Public%20works/) | Public works - Energy - Transport | <details><summary>9 acts, show contents</summary>📂 <a href="7%20Public%20works/72%20Public%20works/">72</a> Public works (2)<br>📂 <a href="7%20Public%20works/73%20Energy/">73</a> Energy (2)<br>📂 <a href="7%20Public%20works/74%20Transport/">74</a> Transport (3)<br>📂 <a href="7%20Public%20works/78%20Post%20and%20telecommunications/">78</a> Post and telecommunications (2)</details> |
-| [8](8%20Health/) | Health - Employment - Social security | <details><summary>26 acts, show contents</summary>📂 <a href="8%20Health/81%20Health/">81</a> Health (26)</details> |
+| [8](8%20Health/) | Health - Employment - Social security | <details><summary>27 acts, show contents</summary>📂 <a href="8%20Health/81%20Health/">81</a> Health (27)</details> |
 | [9](9%20Economy/) | Economy - Technical cooperation | <details><summary>19 acts, show contents</summary>📂 <a href="9%20Economy/92%20Forestry/">92</a> Forestry. Hunting. Fishing (1)<br>📂 <a href="9%20Economy/93%20Industry%20and%20commerce/">93</a> Industry and commerce (3)<br>📂 <a href="9%20Economy/94%20Trade/">94</a> Trade (13)<br>📂 <a href="9%20Economy/95%20Credit/">95</a> Credit (2)</details> |
