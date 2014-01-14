@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 100+ | 1994 | 80 |
+| 100+ | 1994 | 81 |
 
 ## Licence and disclaimer
 
@@ -93,7 +93,7 @@ Part of [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), which holds 
 
 | SR | Area | Acts |
 |---|---|---|
-| [1](1%20State/) | State - People - Authorities | <details><summary>13 acts, show contents</summary>📂 <a href="1%20State/12%20Security%20of%20the%20Confederation/">12</a> Security of the Confederation (1)<br>📂 <a href="1%20State/14%20Citizenship%2C%20residence%2C%20permanent%20residence/">14</a> Citizenship, residence, permanent residence (2)<br>📂 <a href="1%20State/15%20Fundamental%20rights/">15</a> Fundamental rights (2)<br>📂 <a href="1%20State/17%20Federal%20authorities/">17</a> Federal authorities (4)<br>📂 <a href="1%20State/19%20Foreign%20affairs/">19</a> Foreign affairs (4)</details> |
+| [1](1%20State/) | State - People - Authorities | <details><summary>14 acts, show contents</summary>📂 <a href="1%20State/12%20Security%20of%20the%20Confederation/">12</a> Security of the Confederation (1)<br>📂 <a href="1%20State/14%20Citizenship%2C%20residence%2C%20permanent%20residence/">14</a> Citizenship, residence, permanent residence (2)<br>📂 <a href="1%20State/15%20Fundamental%20rights/">15</a> Fundamental rights (2)<br>📂 <a href="1%20State/16%20Political%20rights/">16</a> Political rights (1)<br>📂 <a href="1%20State/17%20Federal%20authorities/">17</a> Federal authorities (4)<br>📂 <a href="1%20State/19%20Foreign%20affairs/">19</a> Foreign affairs (4)</details> |
 | [2](2%20Private%20law/) | Private law - Administration of civil justice - Enforcement | <details><summary>13 acts, show contents</summary>📂 <a href="2%20Private%20law/21%20Civil%20Code/">21</a> Civil Code (4)<br>📂 <a href="2%20Private%20law/23%20Intellectual%20property%20and%20data%20protection/">23</a> Intellectual property and data protection (7)<br>📂 <a href="2%20Private%20law/25%20Cartels/">25</a> Cartels (2)</details> |
 | [3](3%20Criminal%20law/) | Criminal law - Administration of criminal justice - Execution of sentences | <details><summary>2 acts, show contents</summary>📂 <a href="3%20Criminal%20law/35%20Mutual%20legal%20assistance%2C%20extradition/">35</a> Mutual legal assistance, extradition (1)<br>📂 <a href="3%20Criminal%20law/37%20Persons%20who%20assisted%20refugees%20at%20the%20time%20of%20the%20Nazi%20regime/">37</a> Persons who assisted refugees at the time of the Nazi regime (1)</details> |
 | [4](4%20Education/) | Education - Science - Culture | <details><summary>9 acts, show contents</summary>📂 <a href="4%20Education/41%20Schools/">41</a> Schools (2)<br>📂 <a href="4%20Education/43%20Documentation/">43</a> Documentation (4)<br>📂 <a href="4%20Education/44%20Language/">44</a> Language. Art. Culture (1)<br>📂 <a href="4%20Education/45%20Protecting%20nature%2C%20the%20landscape%20and%20animals/">45</a> Protecting nature, the landscape and animals (2)</details> |
