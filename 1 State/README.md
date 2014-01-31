@@ -2,14 +2,14 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 15](https://img.shields.io/badge/Acts-15-A3261F)
+![Acts: 16](https://img.shields.io/badge/Acts-16-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
 | [12](12%20Security%20of%20the%20Confederation/) | Security of the Confederation | <details><summary>1 acts, show contents</summary>📄 <a href="12%20Security%20of%20the%20Confederation/124%20Ordinance%20on%20the%20Use%20of%20Private%20Security%20Companies%20by%20the%20Federal%20Government%20%28Ordinance%20on%20the%20Use%E2%80%A6%20%282007%29.md">124</a> Ordinance of 24 June 2015 on the Use of Private Security Companies  by the Federal Government (Ordinance on the Use of Private Security Companies, OUPSC)</details> |
-| [14](14%20Citizenship%2C%20residence%2C%20permanent%20residence/) | Citizenship, residence, permanent residence | <details><summary>3 acts, show contents</summary>📂 <a href="14%20Citizenship%2C%20residence%2C%20permanent%20residence/141%20Swiss%20citizenship/">141</a> Swiss citizenship (2)<br>📂 <a href="14%20Citizenship%2C%20residence%2C%20permanent%20residence/142%20Migration/">142</a> Migration (1)</details> |
+| [14](14%20Citizenship%2C%20residence%2C%20permanent%20residence/) | Citizenship, residence, permanent residence | <details><summary>4 acts, show contents</summary>📂 <a href="14%20Citizenship%2C%20residence%2C%20permanent%20residence/141%20Swiss%20citizenship/">141</a> Swiss citizenship (2)<br>📂 <a href="14%20Citizenship%2C%20residence%2C%20permanent%20residence/142%20Migration/">142</a> Migration (2)</details> |
 | [15](15%20Fundamental%20rights/) | Fundamental rights | <details><summary>2 acts, show contents</summary>📂 <a href="15%20Fundamental%20rights/151%20Equality%20of%20rights/">151</a> Equality of rights (1)<br>📂 <a href="15%20Fundamental%20rights/152%20Freedom%20of%20speech%20and%20information/">152</a> Freedom of speech and information (1)</details> |
 | [16](16%20Political%20rights/) | Political rights | <details><summary>1 acts, show contents</summary>📄 <a href="16%20Political%20rights/161.116%20Federal%20Chancellery%20Ordinance%20on%20Electronic%20Voting%20%28VEleS%29%20%282013%29.md">161.116</a> Federal Chancellery Ordinance of 13 December 2013 on Electronic Voting (VEleS)</details> |
 | [17](17%20Federal%20authorities/) | Federal authorities | <details><summary>4 acts, show contents</summary>📂 <a href="17%20Federal%20authorities/170%20Federal%20authorities%20in%20general/">170</a> Federal authorities in general (1)<br>📂 <a href="17%20Federal%20authorities/172%20Federal%20Council%20and%20Federal%20Administration/">172</a> Federal Council and Federal Administration (2)<br>📂 <a href="17%20Federal%20authorities/173%20Federal%20courts/">173</a> Federal courts (1)</details> |
