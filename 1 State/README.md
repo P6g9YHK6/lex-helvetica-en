@@ -2,12 +2,13 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 17](https://img.shields.io/badge/Acts-17-A3261F)
+![Acts: 18](https://img.shields.io/badge/Acts-18-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
+| [10](10%20Federal%20Constitution/) | Federal Constitution | <details><summary>1 acts, show contents</summary>📄 <a href="10%20Federal%20Constitution/101%20Federal%20Constitution%20of%20the%20Swiss%20Confederation%20%28Cst.%29.md">101</a> Federal Constitution of 18 April 1999 of the Swiss Confederation</details> |
 | [12](12%20Security%20of%20the%20Confederation/) | Security of the Confederation | <details><summary>1 acts, show contents</summary>📄 <a href="12%20Security%20of%20the%20Confederation/124%20Ordinance%20on%20the%20Use%20of%20Private%20Security%20Companies%20by%20the%20Federal%20Government%20%28Ordinance%20on%20the%20Use%E2%80%A6.md">124</a> Ordinance of 24 June 2015 on the Use of Private Security Companies  by the Federal Government (Ordinance on the Use of Private Security Companies, OUPSC)</details> |
 | [14](14%20Citizenship%2C%20residence%2C%20permanent%20residence/) | Citizenship, residence, permanent residence | <details><summary>4 acts, show contents</summary>📂 <a href="14%20Citizenship%2C%20residence%2C%20permanent%20residence/141%20Swiss%20citizenship/">141</a> Swiss citizenship (2)<br>📂 <a href="14%20Citizenship%2C%20residence%2C%20permanent%20residence/142%20Migration/">142</a> Migration (2)</details> |
 | [15](15%20Fundamental%20rights/) | Fundamental rights | <details><summary>2 acts, show contents</summary>📂 <a href="15%20Fundamental%20rights/151%20Equality%20of%20rights/">151</a> Equality of rights (1)<br>📂 <a href="15%20Fundamental%20rights/152%20Freedom%20of%20speech%20and%20information/">152</a> Freedom of speech and information (1)</details> |
