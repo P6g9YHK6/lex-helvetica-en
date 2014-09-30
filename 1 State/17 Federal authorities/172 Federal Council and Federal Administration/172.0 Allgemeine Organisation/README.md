@@ -2,10 +2,11 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
 | [172.06](172.06%20Gesetzgebung/) | Gesetzgebung | <details><summary>1 acts, show contents</summary>📄 <a href="172.06%20Gesetzgebung/172.061%20Federal%20Act%20on%20the%20Consultation%20Procedure%20%28Consultation%20Procedure%20Act%2C%20CPA%29.md">172.061</a> Federal Act of 18 March 2005 on the Consultation Procedure (Consultation Procedure Act, CPA)</details> |
+| [172.08](172.08%20Sprachdienstleistungen/) | Sprachdienstleistungen | <details><summary>1 acts, show contents</summary>📄 <a href="172.08%20Sprachdienstleistungen/172.081%20Ordinance%20on%20the%20Federal%20Administration%20Language%20Services%20%28Language%20Services%20Ordinance%2C%20LangSO%29.md">172.081</a> Ordinance of 14 November 2012 on the Federal Administration Language Services (Language Services Ordinance, LangSO)</details> |
