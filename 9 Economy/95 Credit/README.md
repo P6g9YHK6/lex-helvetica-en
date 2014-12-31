@@ -2,12 +2,12 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 3](https://img.shields.io/badge/Acts-3-A3261F)
+![Acts: 4](https://img.shields.io/badge/Acts-4-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
-| [951](951%20Credit%20institutions/) | Credit institutions | <details><summary>1 acts, show contents</summary>📂 <a href="951%20Credit%20institutions/951.1%20Schweizerische%20Nationalbank/">951.1</a> Schweizerische Nationalbank (1)</details> |
+| [951](951%20Credit%20institutions/) | Credit institutions | <details><summary>2 acts, show contents</summary>📂 <a href="951%20Credit%20institutions/951.1%20Schweizerische%20Nationalbank/">951.1</a> Schweizerische Nationalbank (1)<br>📂 <a href="951%20Credit%20institutions/951.3%20Kollektive%20Kapitalanlage/">951.3</a> Kollektive Kapitalanlage (1)</details> |
 | [952](952%20Banks%20and%20savings%20banks/) | Banks and savings banks | <details><summary>1 acts, show contents</summary>📄 <a href="952%20Banks%20and%20savings%20banks/952.05%20Ordinance%20of%20the%20Swiss%20Financial%20Market%20Supervisory%20Authority%E2%80%A6%20%28Banking%20Insolvency%20Ordinance%2C%20BIO-FINMA%29.md">952.05</a> Ordinance of 30 August 2012 of the Swiss Financial Market Supervisory Authority on the Insolvency of Banks and Securities Dealers (Banking Insolvency Ordinance, BIO-FINMA)</details> |
 | [957](957%20Intermediated%20securities/) | Intermediated securities | <details><summary>1 acts, show contents</summary>📄 <a href="957%20Intermediated%20securities/957.1%20Federal%20Act%20on%20Intermediated%20Securities%20%28Federal%20Intermediated%20Securities%20Act%2C%20FISA%29.md">957.1</a> Federal Act of 3 October 2008 on Intermediated Securities (Federal Intermediated Securities Act, FISA)</details> |
