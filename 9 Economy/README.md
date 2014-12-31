@@ -2,13 +2,13 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 24](https://img.shields.io/badge/Acts-24-A3261F)
+![Acts: 25](https://img.shields.io/badge/Acts-25-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
-| [91](91%20Agriculture/) | Agriculture | <details><summary>2 acts, show contents</summary>📂 <a href="91%20Agriculture/910%20General%20support%20for%20agriculture/">910</a> General support for agriculture (2)</details> |
+| [91](91%20Agriculture/) | Agriculture | <details><summary>3 acts, show contents</summary>📂 <a href="91%20Agriculture/910%20General%20support%20for%20agriculture/">910</a> General support for agriculture (3)</details> |
 | [92](92%20Forestry/) | Forestry. Hunting. Fishing | <details><summary>1 acts, show contents</summary>📂 <a href="92%20Forestry/921%20Forestry/">921</a> Forestry (1)</details> |
 | [93](93%20Industry%20and%20commerce/) | Industry and commerce | <details><summary>4 acts, show contents</summary>📂 <a href="93%20Industry%20and%20commerce/935%20Service%20industries/">935</a> Service industries (4)</details> |
 | [94](94%20Trade/) | Trade | <details><summary>14 acts, show contents</summary>📂 <a href="94%20Trade/941%20Money/">941</a> Money. Weights and measures. Precious metals. Explosives (4)<br>📂 <a href="94%20Trade/942%20Prices/">942</a> Prices (1)<br>📂 <a href="94%20Trade/944%20Consumer%20protection/">944</a> Consumer protection (4)<br>📂 <a href="94%20Trade/946%20Foreign%20trade/">946</a> Foreign trade (5)</details> |
