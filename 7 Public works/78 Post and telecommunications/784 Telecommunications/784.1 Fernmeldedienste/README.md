@@ -2,10 +2,11 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
 
 ## Acts
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [784.10](784.10%20Telecommunications%20Act%20%28TCA%29.md) | Telecommunications Act of 30 April 1997 (TCA) | TCA | 1997-10-20 | 2010-07-01 ([AS 2010 2617](https://fedlex.data.admin.ch/eli/oc/2010/349)) |
+| [784.101.1](784.101.1%20Ordinance%20on%20Telecommunications%20Services%20%28OTS%29.md) | Ordinance of 9 March 2007 on Telecommunications Services (OTS) | OTS | 2007-04-01 | 2015-01-01 ([AS 2014 4161](https://fedlex.data.admin.ch/eli/oc/2014/697)) |
