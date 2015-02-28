@@ -2,10 +2,10 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 36](https://img.shields.io/badge/Acts-36-A3261F)
+![Acts: 37](https://img.shields.io/badge/Acts-37-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
-| [81](81%20Health/) | Health | <details><summary>36 acts, show contents</summary>📂 <a href="81%20Health/810%20Medicine%20and%20human%20dignity/">810</a> Medicine and human dignity (10)<br>📂 <a href="81%20Health/812%20Therapeutic%20products/">812</a> Therapeutic products (2)<br>📂 <a href="81%20Health/813%20Chemicals/">813</a> Chemicals (4)<br>📂 <a href="81%20Health/814%20Protecting%20the%20ecological%20balance/">814</a> Protecting the ecological balance (18)<br>📂 <a href="81%20Health/817%20Foodstuffs%20and%20utility%20articles/">817</a> Foodstuffs and utility articles (2)</details> |
+| [81](81%20Health/) | Health | <details><summary>37 acts, show contents</summary>📂 <a href="81%20Health/810%20Medicine%20and%20human%20dignity/">810</a> Medicine and human dignity (10)<br>📂 <a href="81%20Health/812%20Therapeutic%20products/">812</a> Therapeutic products (2)<br>📂 <a href="81%20Health/813%20Chemicals/">813</a> Chemicals (4)<br>📂 <a href="81%20Health/814%20Protecting%20the%20ecological%20balance/">814</a> Protecting the ecological balance (19)<br>📂 <a href="81%20Health/817%20Foodstuffs%20and%20utility%20articles/">817</a> Foodstuffs and utility articles (2)</details> |
