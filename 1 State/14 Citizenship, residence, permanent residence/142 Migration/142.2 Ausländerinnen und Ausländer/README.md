@@ -1,0 +1,11 @@
+# 📂 SR 142.2: Ausländerinnen und Ausländer
+
+[⬆️ Parent folder](../README.md)
+
+![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+
+## Acts
+
+| SR | Title | Abbreviation | In force since | Last change |
+|---|---|---|---|---|
+| [142.20](142.20%20Federal%20Act%20on%20Foreign%20Nationals%20%28FNA%29.md) | Federal Act of 16 December 2005 on Foreign Nationals (FNA) | FNA | 2008-01-01 | 2015-03-01 ([AS 2015 533](https://fedlex.data.admin.ch/eli/oc/2015/75)) |
