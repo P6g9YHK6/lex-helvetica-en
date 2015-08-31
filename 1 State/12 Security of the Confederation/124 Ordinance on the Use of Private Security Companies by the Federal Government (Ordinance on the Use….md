@@ -1,12 +1,13 @@
 ---
 sr: "124"
 title: "Ordinance of 24 June 2015 on the Use of Private Security Companies by the Federal Government (Ordinance on the Use of Private Security Companies, OUPSC)"
-eli: "https://fedlex.data.admin.ch/eli/cc/2007/739"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2007/739/20071201/en"
-version_date: "2007-12-01"
+short: "OUPSC"
+eli: "https://fedlex.data.admin.ch/eli/cc/2015/435"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2015/435/20150901/en"
+version_date: "2015-09-01"
 type: "Federal Council ordinance"
-adopted: "2007-10-31"
-in_force_since: "2007-12-01"
+adopted: "2015-06-24"
+in_force_since: "2015-09-01"
 source_format: "pdf-a"
 ---
 
@@ -16,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 ## (Ordinance on the Use of Private Security Companies, OUPSC)
 
-of 31 October 2007 (Status as on 1 December 2007) Please note: this translation does not yet include the amendments of 1.9.2015 (revision)
+of 24 June 2015 (Status as of 1 September 2015) Please note: this translation does not yet include the amendments of 20.10.2015
 
 The Swiss Federal Council,
 
@@ -28,172 +29,156 @@ ordains:
 
 ## Section 1: General Provisions
 
-### Art. 1 Object and scope <a id="art-1"></a>
+### Art. 1 Scope of application <a id="art-1"></a>
 
-<sup>1</sup> This Ordinance sets out the minimum conditions for the use of private security companies in cases where the Federal Government is authorised by law to transfer security functions to such companies.
+<sup>1</sup> This Ordinance applies to federal authorities (the contracting authorities) that contract with a private security company (the company) for the performance of protection tasks in Switzerland or abroad.
 
-<sup>2</sup> It applies to all federal authorities (Authorities) transferring a security function to a private security company in Switzerland or abroad.
+<sup>2</sup> The provisions of the Federal Act of 27 September 2013[^art_1-1] on Private Security Services provided Abroad remain reserved if the contracting authority contracts with a company to carry out protection tasks in a complex environment in terms of Article 1 paragraph 1 the Ordinance of 24 June 2015[^art_1-2] on Private Security Services provided Abroad.
 
-### Art. 2 Definitions <a id="art-2"></a>
+[^art_1-1]: SR 935.41 
+[^art_1-2]: SR 935.411 
 
-The terms below are to be construed in this Ordinance as follows:
+### Art. 2 Statutory basis <a id="art-2"></a>
 
-- a. Private Security Company: a company performing operations in the field of security, such as guarding real estate and movable property, personal protection, and secure transport of goods and valuables;
-- b. Security Personnel: employees of a Private Security Company performing a security function transferred to that company by an Authority.
+The contracting authority may only assign the performance of a protection task to a company if there is a statutory basis for doing so.
 
-### Art. 3 Legal basis <a id="art-3"></a>
+### Art. 3 Consultation <a id="art-3"></a>
 
-An authority may only transfer a security function to a Private Security Company, including the use of police control and restraint techniques and police measures, if an adequate legal basis for such a transfer exists.
+<sup>1</sup> A contracting authority that contracts with a company for the performance of protection tasks in Switzerland shall consult the head of security of its department.
 
-### Art. 4 Legislation on public procurement <a id="art-4"></a>
-
-When an Authority transfers a security function to a Private Security Company, Articles 32–39 of the Ordinance of 11 December 1995<sup>2F</sup>[^art_4-1] on Public Procurement apply.
-
-[^art_4-1]: RS 172.056.11 
+<sup>2</sup> A contracting authority that contracts with a company for the performance of protection tasks abroad shall consult the Federal Department of Foreign Affairs (FDFA) and the Federal Department for Defence, Civil Protection and Sport.
 
 ## Section 2: Requirements
 
-### Art. 5 Requirements for Private Security Companies <a id="art-5"></a>
+### Art. 4 Requirements for the company <a id="art-4"></a>
 
-<sup>1</sup> Before procuring the services of a Private Security Company, an Authority shall ensure that the Company meets the following requirements:
+<sup>1</sup> Prior to contracting with a company, the contracting authority shall ascertain that the company in question meets the following requirements:
 
-- a. it provides adequate guarantees with regard to the recruitment, training and monitoring of its Security Personnel.
-- b. there is sufficient evidence of its good reputation and reliability, in particular through its application of a code of conduct, its experience in the field, the availability of references, or its membership of a professional association.
-- c. it is solvent.
-- d. it maintains an adequate internal review system to ensure that its Personnel comply with the appropriate standards of conduct and that disciplinary measures are taken in the event of misconduct.
-- e. it has a permit for the performance of operations in the field of security, as required by the applicable law.
-- f. it has liability insurance with adequate cover for the risk involved.
+- a. it is able to provide the required guarantees concerning the recruitment, training, and oversight of its personnel.
+- b. its good reputation and irreproachable conduct in business are attested to in particular by:
+- 1. adherence to a code of conduct;
+- 2. experience in the field;
+- 3. references; or
+- 4. membership of a professional association.
+- c. it is solvent;
+- d. it has an adequate internal control system which ensures that its personnel comply with established standards of conduct and that disciplinary measures are taken where misconduct occurs;
+- e. it is authorised under the applicable law to carry out activities in the domain of private security;
+- f. it has liability insurance coverage in an amount commensurate with the risk incurred.
 
-<sup>2</sup> The Authority shall consult the official responsible for security in its Department.
+<sup>2</sup> The contracting authority may, by way of exception, contract with a company to provide security services abroad where that company does not possess liability insurance coverage if:
 
-<sup>3</sup> If an Authority procures the services of a Private Security Company for the performance of a security function abroad, liability insurance is not compulsory if the cost thereof would be disproportionately high.
+- a. purchasing such insurance would engender disproportionate costs to the company; and
+- b. the liability risk and the amount of any compensatory damages to be borne by the Confederation may be assessed as low.
 
-<sup>4</sup> Paragraph 1 does not apply in cases where military facilities are guarded or watched over by persons who have been contractually entrusted with such duties under Article 6 paragraph 2 letter b of the Ordinance of 2 May 1990 on the Protection of Facilities[^art_5-1].
+<sup>3</sup> Paragraph 1 does not apply if the supervision or guarding of military installations is carried out by persons who are contractually assigned to do so under Article 6 paragraph 2 letter b of the Military Installations Protection Ordinance of 2 May 1990[^art_4-1].
 
-[^art_5-1]: RS 510.518.1 
+[^art_4-1]: SR 510.518.1 
 
-### Art. 6 Training <a id="art-6"></a>
+### Art. 5 Training of personnel <a id="art-5"></a>
 
-The authorities shall ensure that the Security Personnel have received adequate training appropriate to the assignment in question. Such training shall in particular cover the following:
+<sup>1</sup> The contracting authority shall ascertain that the security personnel of the company have received adequate training that is commensurate with the protection task assigned to them and that includes the following aspects in particular:
 
-- a. dealing with uncooperative or potentially violent persons;
-- b. the use of physical force; c. the use of aids and weapons, insofar as the security function in question calls for such equipment;
-- d. the assessment of health risks posed by the use of force, and the provision of first aid;
-- e. human rights, personal privacy and procedural law;
+- a. respect for fundamental rights, personal privacy rights, and procedural law;
+- b. the use of physical force and weapons when acting in self-defence or in situations of necessity;
+- c. dealing with persons offering resistance or prepared to resort to violence;
+- d. providing first aid;
+- e. assessing health risks entailed in the use of force;
 - f. combating corruption.
 
-<sup>2</sup> This training is based in particular on the educational standards used for policing by the Swiss Police Institute.
+<sup>2</sup> If the protection task is carried out abroad, the contracting authority shall also ascertain that the personnel have received appropriate instruction in the applicable international and national law.
 
-### Art. 7 Special situations abroad <a id="art-7"></a>
+<sup>3</sup> The contracting authority may, by way of exception, contract with a company to provide security services abroad where that company does not fully meet the requirements set out in paragraphs 1 and 2, on condition that there is no other company that meets those requirements at the place at which the service is to be provided and that the protection task cannot otherwise be accomplished.
 
-<sup>1</sup> By way of exception, an Authority may procure the services of a Private Security Company which does not fully meet the requirements set out in Article 6 if no other Private Security Company at the place of performance meets those requirements, and if the person or building in question abroad cannot be otherwise protected.
+<sup>4</sup> The maximum duration for which a contract may be concluded under paragraph 3 is six months. The contracting authority shall take measures to ensure that the company fulfils the requirements set out in paragraphs 1 and 2 within as short a time as possible. Such measures shall be stipulated in the contract.
 
-<sup>2</sup> The Authority shall ensure that the Private Security Company meets the requirements set out in Article 6 as quickly as possible, and shall provide for appropriate measures to achieve this in its contract with the Private Security Company.
+### Art. 6 Identification of personnel <a id="art-6"></a>
 
-<sup>3</sup> The contract may be awarded for a maximum of six months.
+The contracting authority shall make certain that personnel are identifiable when acting in the exercise of their function.
 
-### Art. 8 Police control and restraint techniques and police measures <a id="art-8"></a>
+### Art. 7 Arming of personnel in Switzerland <a id="art-7"></a>
 
-<sup>1</sup> In their contracts with Private Security Companies, the Authorities shall set out:
+<sup>1</sup> The contracting authority shall specify in the contract whether the personnel must be armed for the purposes of self-defence or for situations of necessity.
 
-- a. whether and to what degree the security function to be performed requires the use of police control and restraint techniques and police measures in conformity with the law;
-- b. the aids and weapons that the Security Personnel are authorised to use;
-- c. the police measures that the Security Personnel are authorised to take.
+<sup>2</sup> It shall ensure that the personnel have the required permits.
 
-<sup>2</sup> In the case of security functions performed abroad, Security Personnel are not authorised to use police control and restraint techniques or police measures.
+<sup>3</sup> The relevant provisions on self-defence and situations of necessity are reserved.
 
-<sup>3</sup> The following are regarded as police control and restraint techniques when used against persons:
+### Art. 8 Arming of personnel abroad <a id="art-8"></a>
 
-- a. physical force;
-- b. aids such as handcuffs, other means of restraint, and guard dogs;
-- c. weapons such as batons and truncheons, riot agents and firearms.
+<sup>1</sup> All personnel shall, as a general rule, be unarmed.
 
-<sup>4</sup> The following are regarded as police measures:
+<sup>2</sup> Where the situation abroad requires that any personnel, by way of exception, carry a weapon so as to be able to react in self-defence or in a situation of necessity, the contracting authority shall specify this in the contract.
 
-- a. the short-term detention of persons;
-- b. searching persons and inspecting their personal effects;
-- c. searching rooms and vehicles;
-- d. confiscating of objects.
+<sup>3</sup> The contracting authority shall ascertain that the personnel are in possession of the permits required under the applicable law.
 
-<sup>5</sup> The use of police control and restraint techniques and police measures is governed by the relevant federal legal provisions.
+<sup>4</sup> The weapons legislation of the place at which the protection task is to be performed applies.
 
-### Art. 9 Equipment of Security Personnel <a id="art-9"></a>
+### Art. 9 Use of force and other police measures in Switzerland <a id="art-9"></a>
 
-<sup>1</sup> Authorities shall regulate in their contracts with Private Security Companies whether Security Personnel must be armed with a view to self-defence or emergency situations.
+<sup>1</sup> The contracting authority may provide in the contract that the personnel may use force or other police measures as defined in the Use of Force Act of 20 March 2008[^art_9-1] (UFA) if there is a statutory basis for doing so.
 
-<sup>2</sup> The relevant provisions on self-defence and emergency situations are reserved.
+<sup>2</sup> It shall ensure that the personnel have received the required training.
 
-### Art. 10 Equipment of Security Personnel abroad <a id="art-10"></a>
+<sup>3</sup> The use of force and other police measures is governed by the provisions of the UFA.
 
-<sup>1</sup> In principle, Security Personnel are unarmed while performing security functions abroad.
+[^art_9-1]: SR 364 
 
-<sup>2</sup> If by way of exception Security Personnel are required to carry arms so as to be able to act in self-defence or in an emergency situation, the Authority must regulate this in its contract with the Private Security Company.
+### Art. 10 Use of force and other police measures abroad <a id="art-10"></a>
 
-<sup>3</sup> If a contract provides for Security Personnel to carry firearms, the relevant Head of Department must be informed.
+<sup>1</sup> Where it is possible to accomplish a protection task only through the use of force or other police measures as defined in the UFA[^art_10-1], the Federal Council may grant permission to do so even in situations other than those of self-defence or of necessity.
 
-<sup>4</sup> The arms legislation valid in the place in which the contract is performed is reserved.
+<sup>2</sup> The Federal Council shall make certain that the personnel have received the appropriate training.
 
-### Art. 11 Permission to carry firearms and use aids <a id="art-11"></a>
+<sup>3</sup> The law at the place of deployment applies.
 
-If a contract provides for carrying firearms or using aids, the Authority shall verify whether the appropriate permits have been obtained in conformity with the applicable law.
+[^art_10-1]: SR 364 
 
-### Art. 12 Identifiability <a id="art-12"></a>
+### Art. 11 Content of the contract <a id="art-11"></a>
 
-Authorities shall ensure that Security Personnel are identifiable during the performance of their function, and that there is no risk of their being mistaken for the staff of an Authority.
+<sup>1</sup> The contract with the company shall require the company in particular to:
 
-### Art. 13 Monitoring by Authorities <a id="art-13"></a>
+- a. provide information on progress with the performance of the contract if the contracting authority so requests;
+- b. disclose the identity of the personnel deployed to the contracting authority;
+- c. submit an annual report to the contracting authority;
+- d. immediately replace any personnel who do not have the required skills or who adversely affect the performance of the contract;
+- e. immediately report to the contracting authority any circumstances that could adversely affect the performance of the contract;
+- f. immediately report to the contracting authority any incidents in which personnel have used force or police measures or have acted in self-defence or in a situation of necessity;
+- g. immediately report to the contracting authority if the requirements for the company or for training are no longer being met; h. obtain the prior written consent of the contracting authority before the contractual delegation of protection tasks.
 
-Authorities shall ensure that compliance with the terms of the contract is regularly monitored.
+<sup>2</sup> The contract shall also contain:
 
-### Art. 14 Content of the contract <a id="art-14"></a>
+- a. the details required by Articles 7–10 of this Ordinance;
+- b. provision for contractual penalties in the event of non-fulfilment.
 
-<sup>1</sup> Contracts with a Private Security Company oblige it to:
+### Art. 12 Model contract <a id="art-12"></a>
 
-- a. provide information on the performance of contract at the request of the Authority;
-- b. disclose the identity of the Security Personnel provided to the Authority;
-- c. prepare an activity report for the Authority; d. immediately replace any member of the Security Personnel not in possession of the necessary expertise, or whose deployment is prejudicial to the fulfilment of the contract;
-- e. immediately inform the Authority of circumstances that could be prejudicial to the fulfilment of the contract;
-- f. immediately inform the Authority of incidents in which Security Personnel have used police control and restraint techniques or police measures, or have acted in self-defence or in an emergency situation;
-- g. immediately inform the Authority if the requirements to be met by the Private Security Company and in the training of its Security Personnel are no longer fulfilled;
-- h. obtain from the Authority in advance its written approval for the subcontracting of security functions.
+<sup>1</sup> The Federal Department of Justice and Police shall issue a model contract for the contracts that are to apply in Switzerland. The model contract shall be made accessible online.
 
-<sup>2</sup> The contracts shall stipulate a contractual penalty for non-fulfilment.
+<sup>2</sup> The FDFA shall issue a model contract in terms of Article 15 of the Ordinance of 24 June 2015[^art_12-1] on Private Security Services provided Abroad for the contracts that are to apply abroad.
 
-### Art. 15 Model contract <a id="art-15"></a>
+[^art_12-1]: SR 935.411 
 
-<sup>1</sup> The Federal Department of Justice and Police shall prepare a model contract for services provided in Switzerland.
+### Art. 13 Notice <a id="art-13"></a>
 
-<sup>2</sup> The Federal Department of Foreign Affairs shall prepare a model contract for services provided abroad.
+<sup>1</sup> The contracting authority shall provide the head of security of its department with a copy of the contract concluded with the company and inform the head of security of any problems related to the performance of the contract in Switzerland.
 
-<sup>3</sup> The two Departments shall consult with each other in advance.
-
-<sup>4</sup> The model contracts shall be accessible online.
-
-### Art. 16 Notification of departmental security officials <a id="art-16"></a>
-
-The Authority shall provide the official responsible for security in its Department with:
-
-- a. a copy of the contract concluded with the Private Security Company;
-- b. Information on any problems encountered in the fulfilment of the contract.
+<sup>2</sup> It shall provide the FDFA and the head of security of its department with a copy of the contract concluded with the company and inform the FDFA and the head of security of its department of any problems related to the performance of the contract abroad.
 
 ## Section 3: Final Provisions
 
-### Art. 17 Amendment of current law <a id="art-17"></a>
+### Art. 14 Repeal and amendment of other legislation <a id="art-14"></a>
 
-The Ordinance of 27 June 2001<sup>4F</sup>[^art_17-1] on Security Services under Federal Responsibility is amended as follows:
+<sup>1</sup> The Ordinance of 31. October 2007[^art_14-1] on the Use of Private Security Companies is repealed.
 
-Art. 3 para. 3
+<sup>2</sup> …[^art_14-2]
 
-Repealed
+[^art_14-1]: [AS 2007 5225] 
+[^art_14-2]: The amendment may be consulted under AS 2015 2333. 
 
-[^art_17-1]: SR 120.72 
+### Art. 15 Transitional provision <a id="art-15"></a>
 
-### Art. 18 Transitional provision <a id="art-18"></a>
+The contracting authority shall by 1 September 2018 amend existing contracts that do not meet the requirements of this Ordinance.
 
-<sup>1</sup> This Ordinance applies to contracts with Private Security Companies concluded after it comes into force.
+### Art. 16 Commencement <a id="art-16"></a>
 
-<sup>2</sup> Authorities shall appropriately amend previously concluded contracts within three years of the Ordinance coming into force.
-
-### Art. 19 Commencement <a id="art-19"></a>
-
-This Ordinance comes into force on 1 December 2007.
+This Ordinance comes into force on 1 September 2015.
