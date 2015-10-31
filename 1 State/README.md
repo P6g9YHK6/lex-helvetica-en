@@ -2,7 +2,7 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 29](https://img.shields.io/badge/Acts-29-A3261F)
+![Acts: 30](https://img.shields.io/badge/Acts-30-A3261F)
 
 ## Areas
 
@@ -14,4 +14,4 @@
 | [15](15%20Fundamental%20rights/) | Fundamental rights | <details><summary>5 acts, show contents</summary>📂 <a href="15%20Fundamental%20rights/151%20Equality%20of%20rights/">151</a> Equality of rights (1)<br>📂 <a href="15%20Fundamental%20rights/152%20Freedom%20of%20speech%20and%20information/">152</a> Freedom of speech and information (4)</details> |
 | [16](16%20Political%20rights/) | Political rights | <details><summary>2 acts, show contents</summary>📄 <a href="16%20Political%20rights/161.1%20Federal%20Act%20on%20Political%20Rights.md">161.1</a> Federal Act of 17 December 1976 on Political Rights<br>📄 <a href="16%20Political%20rights/161.116%20Federal%20Chancellery%20Ordinance%20on%20Electronic%20Voting%20%28VEleS%29%20%282013%29.md">161.116</a> Federal Chancellery Ordinance of 13 December 2013 on Electronic Voting (VEleS)</details> |
 | [17](17%20Federal%20authorities/) | Federal authorities | <details><summary>9 acts, show contents</summary>📂 <a href="17%20Federal%20authorities/170%20Federal%20authorities%20in%20general/">170</a> Federal authorities in general (1)<br>📂 <a href="17%20Federal%20authorities/171%20Federal%20Assembly/">171</a> Federal Assembly (2)<br>📂 <a href="17%20Federal%20authorities/172%20Federal%20Council%20and%20Federal%20Administration/">172</a> Federal Council and Federal Administration (5)<br>📂 <a href="17%20Federal%20authorities/173%20Federal%20courts/">173</a> Federal courts (1)</details> |
-| [19](19%20Foreign%20affairs/) | Foreign affairs | <details><summary>5 acts, show contents</summary>📂 <a href="19%20Foreign%20affairs/191%20Diplomatic%20and%20consular%20relations/">191</a> Diplomatic and consular relations (1)<br>📂 <a href="19%20Foreign%20affairs/192%20International%20organisations/">192</a> International organisations (3)<br>📂 <a href="19%20Foreign%20affairs/196%20Unlawfully%20obtained%20assets/">196</a> Unlawfully obtained assets (1)</details> |
+| [19](19%20Foreign%20affairs/) | Foreign affairs | <details><summary>6 acts, show contents</summary>📂 <a href="19%20Foreign%20affairs/191%20Diplomatic%20and%20consular%20relations/">191</a> Diplomatic and consular relations (1)<br>📂 <a href="19%20Foreign%20affairs/192%20International%20organisations/">192</a> International organisations (3)<br>📂 <a href="19%20Foreign%20affairs/195%20Swiss%20citizens%20and%20institutions%20abroad/">195</a> Swiss citizens and institutions abroad (1)<br>📂 <a href="19%20Foreign%20affairs/196%20Unlawfully%20obtained%20assets/">196</a> Unlawfully obtained assets (1)</details> |
