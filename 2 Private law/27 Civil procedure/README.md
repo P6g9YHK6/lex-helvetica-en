@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [272](272%20Swiss%20Civil%20Procedure%20Code%20%28Civil%20Procedure%20Code%2C%20CPC%29.md) | Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC) | CPC | 2011-01-01 | 2014-07-01 ([AS 2014 357](https://fedlex.data.admin.ch/eli/oc/2014/53)) |
+| [272](272%20Swiss%20Civil%20Procedure%20Code%20%28Civil%20Procedure%20Code%2C%20CPC%29.md) | Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC) | CPC | 2011-01-01 | 2016-01-01 ([AS 2015 5339](https://fedlex.data.admin.ch/eli/oc/2015/853)) |
