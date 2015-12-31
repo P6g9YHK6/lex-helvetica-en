@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [172.010](172.010%20Government%20and%20Administration%20Organisation%20Act%20%28GAOA%29.md) | Government and Administration Organisation Act of 21 March 1997 (GAOA) | GAOA | 1997-10-01 | 2015-05-01 ([AS 2015 969](https://fedlex.data.admin.ch/eli/oc/2015/177)) |
+| [172.010](172.010%20Government%20and%20Administration%20Organisation%20Act%20%28GAOA%29.md) | Government and Administration Organisation Act of 21 March 1997 (GAOA) | GAOA | 1997-10-01 | 2016-01-01 ([AS 2015 1583](https://fedlex.data.admin.ch/eli/oc/2015/312)) |
