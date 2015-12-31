@@ -8,5 +8,5 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [745.2](745.2%20Federal%20Act%20on%20the%20Security%20Units%20of%20Public%20Transport%20Companies%20%28PTSA%29.md) | Federal Act of 18 June 2010 on the Security Units of Public Transport Companies (PTSA) | PTSA | 2011-10-01 | 2011-10-01 ([AS 2011 3961](https://fedlex.data.admin.ch/eli/oc/2011/565)) |
+| [745.2](745.2%20Federal%20Act%20on%20the%20Security%20Units%20of%20Public%20Transport%20Companies%20%28PTSA%29.md) | Federal Act of 18 June 2010 on the Security Units of Public Transport Companies (PTSA) | PTSA | 2011-10-01 | 2016-01-01 ([AS 2015 3205](https://fedlex.data.admin.ch/eli/oc/2015/598)) |
 | [745.21](745.21%20Ordinance%20on%20the%20Security%20Units%20of%20Public%20Transport%20Companies%20%28PTSO%29.md) | Ordinance of 17 August 2011 on the Security Units of Public Transport Companies (PTSO) | PTSO | 2011-10-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
