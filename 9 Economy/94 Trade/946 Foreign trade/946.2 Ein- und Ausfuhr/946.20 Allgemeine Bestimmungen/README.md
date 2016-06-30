@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [946.202](946.202%20Federal%20Act%20on%20the%20Control%20of%20Dual-Use%20Goods%2C%20Specific%20Military%20Goods%E2%80%A6%20%28Goods%20Control%20Act%2C%20GCA%29.md) | Federal Act of 13 December 1996 on the Control of Dual-Use Goods, Specific Military Goods and Strategic Goods (Goods Control Act, GCA) | GCA | 1997-10-01 | 2013-01-01 ([AS 2012 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)) |
+| [946.202](946.202%20Federal%20Act%20on%20the%20Control%20of%20Dual-Use%20Goods%2C%20Specific%20Military%20Goods%E2%80%A6%20%28Goods%20Control%20Act%2C%20GCA%29.md) | Federal Act of 13 December 1996 on the Control of Dual-Use Goods, Specific Military Goods and Strategic Goods (Goods Control Act, GCA) | GCA | 1997-10-01 | 2016-07-01 ([AS 2016 2191](https://fedlex.data.admin.ch/eli/oc/2016/351)) |
