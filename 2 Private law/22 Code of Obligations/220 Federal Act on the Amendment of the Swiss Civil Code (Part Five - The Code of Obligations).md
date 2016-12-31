@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160701/en"
-version_date: "2016-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170101/en"
+version_date: "2017-01-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 ## (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 1 July 2016) Please note: this translation does not yet include the amendments of 1.1.2017
+of 30 March 1911 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -167,12 +167,12 @@ Where the law requires that a contract be done in writing, that provision also a
 
 <sup>2</sup> A signature reproduced by mechanical means is recognised as sufficient only where such reproduction is customarily permitted, and in particular in the case of signatures on large numbers of issued securities.
 
-<sup>2bis</sup> An authenticated electronic signature based on an authenticated certificate issued by a provider of certification services within the meaning of the Federal Act of 19 December 2003 on Electronic Signatures[^art_14-1] is deemed equivalent to a handwritten signature, subject to any statutory or contractual provision to the contrary.[^art_14-2]
+<sup>2bis</sup> An authenticated electronic signature combined with an authenticated time stamp within the meaning of the Federal Act of 18 March 2016[^art_14-1] on Electronic Signatures is deemed equivalent to a handwritten signature, subject to any statutory or contractual provision to the contrary.[^art_14-2]
 
 <sup>3</sup> The signature of a blind person is binding only if it has been duly certified or if it is proved that he was aware of the terms of the document at the time of signing.
 
 [^art_14-1]: SR 943.03 
-[^art_14-2]: Inserted by Annex No 2 to the Federal Act of 19 Dec 2003 on Electronic Signatures, in force since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679). 
+[^art_14-2]: Inserted by Annex No 2 to the Federal Act of 19 Dec 2003 on Electronic Signatures (AS 2004 5085; BBl 2001 5679). Amended by Annex No II 4 of the Federal Act of 18 March 2016 on Electronic Signatures, in force since 1 Jan 2017 (AS 2016 4651; BBl 2014 1001). 
 
 ###### d. Mark in lieu of signature
 
@@ -691,17 +691,17 @@ In cases of homicide or personal injury, the court may award the victim of perso
 
 <sup>2</sup> Orders given by the police for the protection of persons and property are unaffected.
 
-### F. Liability in respect of electronic signatures
+### F. Liability in respect of cryptographic keys
 
 #### Art. 59a[^art_59a-1] <a id="art-59a"></a>
 
-<sup>1</sup> The owner of an authenticated electronic signature is liable to third parties for any loss or damage they have suffered as a result of relying on a valid authenticated certificate issued by a provider of certification services within the meaning of the Federal Act of 19 December 2003[^art_59a-2] on Electronic Signatures.
+<sup>1</sup> The owner of a cryptographic key used to generate electronic signatures or seals is liable to third parties for any loss or damage they have suffered as a result of relying on a valid certificate issued by a provider of certification services within the meaning of the Federal Act of 18 March 2016[^art_59a-2] on Electronic Signatures.
 
-<sup>2</sup> The owner is absolved of liability if he can satisfy the court that he took all the security precautions that could reasonably be expected in the circumstances to prevent misuse of the electronic signature.
+<sup>2</sup> The owner is absolved of liability if he can satisfy the court that he took all the security precautions that could reasonably be expected in the circumstances to prevent misuse of the cryptographic key.
 
 <sup>3</sup> The Federal Council defines the security precautions to be taken pursuant to paragraph 2.
 
-[^art_59a-1]: Inserted by Annex No 2 to the Federal Act of 19 Dec 2003 on Electronic Signatures, in force since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679). 
+[^art_59a-1]: Inserted by Annex No 2 to the Federal Act of 19 Dec 2003 on Electronic Signatures (AS 
 [^art_59a-2]: SR 943.03 
 
 ### G. Time limits[^g_time_limits-1]
@@ -882,7 +882,7 @@ Where no time of performance is stated in the contract or evident from the natur
 
 <sup>2</sup> Any agreement to the contrary is unaffected.
 
-[^art_78-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the Federal Act of 21 June 1963 on the Application of Limitation Periods to Saturdays – SR 173.110.3). 
+[^art_78-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the Federal Act of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3). 
 
 #### III. Performance during business hours
 
@@ -1397,7 +1397,7 @@ When the principal claim becomes time-barred, so too do all claims for interest 
 
 <sup>1</sup> The limitation period does not commence and, if it has begun, is suspended:
 
-- 1.[^art_134-1] in respect of the claims of children against their parents, for the duration of parental custody;
+- 1.[^art_134-1] in respect of the claims of children against their parents, until the children reach the age of majority;
 - 2.[^art_134-2] in respect of the claim of person lacking capacity of judgement against his or her carer, for the duration of the advance care directive; 3. in respect of the claims of spouses against each other, for the duration of the marriage;
 
 3<sup>bis</sup>.[^art_134-3]in respect of the claims of registered partners against each other, for the duration of the registered partnership;
@@ -1410,7 +1410,7 @@ When the principal claim becomes time-barred, so too do all claims for interest 
 
 <sup>3</sup> The specific provisions of debt collection and bankruptcy law are unaffected.
 
-[^art_134-1]: Amended by Annex No 2 to the Federal Act of 26 June 1998, in force since 1 Jan 2000 (AS 1999 1118; BBl 1996 I 1). 
+[^art_134-1]: Amended by Annex No 1 to the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan 2017 (AS 2015 4299; BBl 2014 529). 
 [^art_134-2]: Amended by Annex No 10 of the Federal Act of 19 Dec 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001). 
 [^art_134-3]: Inserted by Annex No 11 to the AS 2005 5097; BBl 2004 4955 4965 of 18 June 2004, in force since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288). 
 [^art_134-4]: Amended by No II Art. 1 No 5 of the Federal Act of 25 June 1971, in force since 1 Jan 1972 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of Title X, at the end of this Code. 
@@ -2873,7 +2873,7 @@ Where a third party claims a right over the object that is incompatible with the
 
 ###### Art. 259i[^art_259i-1] <a id="art-259i"></a>
 
-The procedure is governed by the CivPO[^art_259i-2].
+The procedure is governed by the CPO[^art_259i-2].
 
 [^art_259i-1]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
 [^art_259i-2]: SR 272 
@@ -3357,7 +3357,7 @@ Unless the decision on extension or the extension agreement stipulates otherwise
 
 <sup>3</sup> A tenant requesting a second extension must submit his request to the conciliation authority not later than 60 days before expiry of the first extension.
 
-<sup>4</sup> The procedure before the conciliation authority is governed by the CivPO[^art_273-1].[^art_273-2]
+<sup>4</sup> The procedure before the conciliation authority is governed by the CPO[^art_273-1].[^art_273-2]
 
 <sup>5</sup> Where the competent authority rejects a request made by the tenant relating to challenging termination, it must examine ex officio whether the lease may be extended.[^art_273-3]
 
@@ -3717,7 +3717,7 @@ The lessor of commercial premises has the same right of lien in respect of the r
 
 #### Art. 301[^art_301-1] <a id="art-301"></a>
 
-The procedure is governed by the CivPO[^art_301-2].
+The procedure is governed by the CPO[^art_301-2].
 
 [^art_301-1]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
 [^art_301-2]: SR 272 
@@ -4154,7 +4154,7 @@ The employee must carry out the contractually assumed tasks in person, unless ot
 <sup>2</sup> In order to safeguard the personal safety, health and integrity of his employees he must take all measures that are shown by experience to be necessary, that are feasible using the latest technology and that are appropriate to the particular circumstances of the workplace or the household, provided such measures may equitably be expected of him in the light of each specific employment relationship and the nature of the work.[^art_328-2] [^art_328-3]
 
 [^art_328-1]: Sentence inserted by Annex No 3 to the Federal Act of 24 March 1995 on Gender Equality, in force since 1 July 1996 (AS 1996 1498; BBl 1993 I 1248). 
-[^art_328-2]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA – AS 1974 1051). 
+[^art_328-2]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051). 
 [^art_328-3]: Amended by Annex No 3 to the Federal Act of 24 March 1995 on Gender Equality, in force since 1 July 1996 (AS 1996 1498; BBl 1993 I 1248). 
 
 ##### 2. Shared household
@@ -4370,18 +4370,19 @@ Occupational benefits schemes may make reservations on medical grounds in relati
 
 <sup>4</sup> The amount pledged by employees aged 50 or older must not exceed the transferable benefit entitlement they would have had at 50 or onehalf of their transferable benefit entitlement at the time the pledge is given.
 
-<sup>5</sup> Married employees may pledge benefits only with the written consent of their spouse. Where such consent cannot be obtained or is withheld, the employee may apply to the courts. The same applies to registered partnerships.[^art_331d-2]
+<sup>5</sup> Married employees may pledge benefits only with the written consent of their spouse. Where the employee cannot obtain such consent or if it is withheld, the employee may apply to the civil courts.[^art_331d-2] The same applies to registered partnerships.[^art_331d-3]
 
-<sup>6</sup> Where the pledge is realised before the benefits fall due or the cash payment is made, Articles 30d–30f and Article 83a of the Federal Act of 25 June 1982[^art_331d-3] on Occupational Old Age, Survivors' and Invalidity Pension Provision are applicable.
+<sup>6</sup> Where the pledge is realised before the benefits fall due or the cash payment is made, Articles 30d, 30e, 30g and Article 83a of the Federal Act of 25 June 1982[^art_331d-4] on Occupational Old Age, Survivors' and Invalidity Pension Provision are applicable.[^art_331d-5]
 
 <sup>7</sup> The Federal Council determines:
 
-- a. the purposes for which the pledge is permissible and the definition of ‘own personal use’;
-- b. the conditions to be fulfilled for the pledging of entitlements to acquire shares in a housing cooperative or similar participatory venture.
+- a. the purposes for which the pledge is permissible and the definition of ‘own personal use’; b. the conditions to be fulfilled for the pledging of entitlements to acquire shares in a housing cooperative or similar participatory venture.
 
 [^art_331d-1]: Inserted by No II of the Federal Act of 17 Dec 1993 on the Promotion of Home Ownership using Occupational Pension Benefits, in force since 1 Jan 1995 (AS 1994 2372; BBl 1992 VI 237). 
-[^art_331d-2]: Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288). 
-[^art_331d-3]: SR 831.40 
+[^art_331d-2]: Second sentence amended by Annex No 1 of the Federal Act of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_331d-3]: Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288). 
+[^art_331d-4]: SR 831.40 
+[^art_331d-5]: Amended by Annex No 1 of the Federal Act of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887). 
 
 ##### 2. Early withdrawal
 
@@ -4395,21 +4396,22 @@ Occupational benefits schemes may make reservations on medical grounds in relati
 
 <sup>4</sup> The early withdrawal brings about an immediate reduction in occupational benefit entitlements in accordance with the benefits scheme regulations and the actuarial basis employed by the benefits scheme. In order to avoid a shortfall in benefits cover resulting from this reduction in benefits in the event of death or disability, the benefits scheme offers supplementary insurance either directly or as broker for a thirdparty insurer.
 
-<sup>5</sup> Married employees may make such an early withdrawal only with the written consent of their spouse. Where such consent cannot be obtained or is withheld, the employee may apply to the courts. The same applies to registered partnerships.[^art_331e-2]
+<sup>5</sup> Married employees may make such an early withdrawal and any subsequent establishment of a charge on immovable property only with the written consent of their spouse. Where the employee cannot obtain such consent or if it is withheld, the employee may apply to the civil courts. The same applies to registered partnerships.[^art_331e-2]
 
-<sup>6</sup> Where married persons divorce before the benefits fall due, the early withdrawal is deemed a transferable benefit and is divided in accordance with Articles 122, 123 of the Civil Code[^art_331e-3], Article 280 CivPO[^art_331e-4] and Article 22 of the Vested Benefits Act of 17 December 1993[^art_331e-5]. The same applies in the event of judicial dissolution of a registered partnership.[^art_331e-6]
+<sup>6</sup> Where married persons divorce before the benefits fall due, the early withdrawal is deemed a transferable benefit and is divided in accordance with Article 123 of the Civil Code[^art_331e-3], Articles 280 and 281 CPO[^art_331e-4] and Articles 22–22b of the Vested Benefits Act of 17 December 1993[^art_331e-5]. The same applies in the event of judicial dissolution of a registered partnership.[^art_331e-6]
 
 <sup>7</sup> If the early withdrawal or pledge of entitlements jeopardises the liquidity of the benefits scheme, the fund may defer execution of the requests concerned. The benefits scheme must lay down in its regulations the order of priority in which early withdrawals or pledges of entitlements will be deferred in such an event. The Federal Council regulates the details.
 
-<sup>8</sup> In other respects Articles 30d–30f and Article 83a of the Federal Act of 25 June 1982[^art_331e-7] on Occupational Old Age, Survivors' and Invalidity Pension Provision are applicable.
+<sup>8</sup> In other respects Articles 30d, 30e, 30g and Article 83a of the Federal Act of 25 June 1982[^art_331e-7] on Occupational Old Age, Survivors' and Invalidity Pension Provision are applicable.[^art_331e-8]
 
 [^art_331e-1]: Inserted by No II of the Federal Act of 17 Dec 1993 on the Promotion of Home Ownership using Occupational Pension Benefits, in force since 1 Jan 1995 (AS 1994 2372; BBl 1992 VI 237). 
-[^art_331e-2]: Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288). 
+[^art_331e-2]: Amended by Annex No 1 of the Federal Act of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887). 
 [^art_331e-3]: SR 210
 [^art_331e-4]: SR 272
 [^art_331e-5]: SR 831.42
-[^art_331e-6]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
-[^art_331e-7]: SR 831.40. Now: Art. 30d, 30e, 30g and 83a. 
+[^art_331e-6]: Amended by Annex 1 of the Federal Act of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_331e-7]: SR 831.40 
+[^art_331e-8]: Amended by Annex No 1 of the Federal Act of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887). 
 
 ##### 3. Restrictions if the benefits scheme has a cover deficit
 
@@ -4721,7 +4723,7 @@ The provisions on the social plan (Art. 335h–335j) do not apply to mass redund
 
 [^art_336c-1]: Amended by No I of the Federal Act of 18 March 1988, in force since 1 Jan 1989 (AS 1988 1472; BBl 1984 II 551). 
 [^art_336c-2]: Amended by Annex No 3 to the Federal Act of 6 Oct. 1995 on Alternative Civilian Service, in force since 1 Oct. 1996 (AS 1996 1445; BBl 1994 III 1609). 
-[^art_336c-3]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA – AS 1974 1051). 
+[^art_336c-3]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051). 
 
 ###### b. By the employee
 
@@ -5467,7 +5469,7 @@ Article 350a: paragraph 2 (return).[^art_361-5]
 <sup>2</sup> Any agreement or clause of a standard employment contract or collective employment contract that derogates from the aforementioned provisions to the detriment of the employer or the employee is void.
 
 [^art_361-1]: Inserted by Annex No 2 to the Federal Act of 17 Dec 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, in force since 1 Jan 1995 (AS 1994 2386; BBl 1992 III 533). 
-[^art_361-2]: Repealed by Annex No 2 to the Federal Act of 17 Dec 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, with effect from 1 Jan 1995 (AS 
+[^art_361-2]: Repealed by Annex No 2 to the Federal Act of 17 Dec 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, with effect from 1 Jan 1995 (AS 1994 2386; BBl 1992 III 533). 
 [^art_361-3]: Inserted by Annex to the Federal Act of 21 June 2013, in force since 1 Jan 2014 (AS 2013 4111; BBl 2010 6455). 
 [^art_361-4]: Repealed by Annex No 5 to the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan 2001 (AS 2000 2355; BBl 1999 2829). 
 [^art_361-5]: Amended by No I of the Federal Act of 18 March 1988, in force since 1 Jan 1989 (AS 1988 1472; BBl 1984 II 551). 
@@ -5591,7 +5593,7 @@ Article. 353b: paragraph 1 (salary where home worker is prevented from working).
 [^art_362-3]: Inserted by Art. 13 of the Federal Act of 6 Oct. 1989 on Youth Work, in force since 1 Jan 1991 (AS 1990 2007; BBl 1988 I 825). 
 [^art_362-4]: Inserted by Annex No 12 Annex No 1 to the Federal Act of 3 Oct. 2003, in force since 1 July 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923). 
 [^art_362-5]: Amended by Annex No 2 to the Federal Act of 17 Dec 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, in force since 1 Jan 1995 (AS 1994 2386; BBl 1992 III 533). 
-[^art_362-6]: Repealed by Annex No 2 to the Federal Act of 17 Dec 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, with effect from 1 Jan 1995 (AS 
+[^art_362-6]: Repealed by Annex No 2 to the Federal Act of 17 Dec 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, with effect from 1 Jan 1995 (AS 1994 2386; BBl 1992 III 533). 
 [^art_362-7]: Inserted by Annex to the Federal Act of 21 June 2013, in force since 1 Jan 2014 (AS 2013 4111; BBl 2010 6455). 
 [^art_362-8]: Inserted by Annex to the Federal Act of 21 June 2013, in force since 1 Jan 2014 (AS 2013 4111; BBl 2010 6455). 
 [^art_362-9]: Now: the employer.
@@ -6021,9 +6023,9 @@ If it is anticipated that the principal will become permanently incapable of jud
 
 Actions taken by the agent before he became aware of the termination of the agency contract are binding on the principal or his heir as if the contract had still been in force.
 
-## Section One<sup>bis</sup>:[^section_onebis_212-1]
+## Section One<sup>bis</sup>:[^section_onebis_215-1]
 
-[^section_onebis_212-1]: Inserted by Annex No 2 to the Federal Act of 26 June 1998, in force since 1 Jan 2000 (AS
+[^section_onebis_215-1]: Inserted by Annex No 2 to the Federal Act of 26 June 1998, in force since 1 Jan 2000 (AS
 
 ## The Marriage or Partnership Brokerage Contract
 
@@ -6204,9 +6206,9 @@ Where an excessive fee has been agreed for identifying an opportunity to enter i
 
 The cantons reserve the right to enact special regulations governing stockbrokers, official brokers and employment agencies.
 
-## Section Four:[^section_four_220_the_commercial_agency_c-1] The Commercial Agency Contract
+## Section Four:[^section_four_223_the_commercial_agency_c-1] The Commercial Agency Contract
 
-[^section_four_220_the_commercial_agency_c-1]: Inserted by No I of the Federal Act of 4 Feb. 1949, in force since 1. Jan 1950 (AS 1949 I 802; BBl 1947 III 661). See also the Final and Transitional Provisions of Title XIII, at the end of this Code. 
+[^section_four_223_the_commercial_agency_c-1]: Inserted by No I of the Federal Act of 4 Feb. 1949, in force since 1. Jan 1950 (AS 1949 I 802; BBl 1947 III 661). See also the Final and Transitional Provisions of Title XIII, at the end of this Code. 
 
 ### A. General
 
@@ -7073,9 +7075,9 @@ Where two or more persons, with a view to protecting their rights, deposit an ob
 
 <sup>2</sup> The provisions governing the landlord’s or lessor’s right of lien apply mutatis mutandis.
 
-## Title Twenty:[^title_twenty_229_the_contract_of_surety-1] The Contract of Surety
+## Title Twenty:[^title_twenty_232_the_contract_of_surety-1] The Contract of Surety
 
-[^title_twenty_229_the_contract_of_surety-1]: Amended by No 1 of the Federal Act of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). See also the Transitional provisions for this Title at the end of this Code. 
+[^title_twenty_232_the_contract_of_surety-1]: Amended by No 1 of the Federal Act of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). See also the Transitional provisions for this Title at the end of this Code. 
 
 ### A. Requirements
 
@@ -8324,9 +8326,9 @@ In the event of the bankruptcy of a limited partner, neither the partnership’s
 
 [^art_619-1]: Second sentence amended by Annex No 10 of the Federal Act of 19 Dec 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001). 
 
-## Title Twenty-Six[^title_twenty_six252_the_company_limited_-1]: The Company Limited by Shares
+## Title Twenty-Six[^title_twenty_six255_the_company_limited_-1]: The Company Limited by Shares
 
-[^title_twenty_six252_the_company_limited_-1]: See also the Final Provisions relating to this Title at the end of this Code.
+[^title_twenty_six255_the_company_limited_-1]: See also the Final Provisions relating to this Title at the end of this Code.
 
 ## Section One: General Provisions
 
@@ -8453,7 +8455,7 @@ In order to be binding, provisions on the following matters must be included in 
 
 <sup>4</sup> After ten years the general meeting may annul provisions of the articles of association concerning contributions in kind or acquisitions in kind. Provisions on acquisitions in kind may also be annulled if the company makes a final decision not to make the acquisition in kind.[^art_628-3]
 
-<sup>270</sup>
+<sup>273</sup>
 
 [^art_628-1]: Amended by No I of the Federal Act of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 [^art_628-2]: Amended by No I of the Federal Act of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
@@ -8645,7 +8647,7 @@ Branch offices are entered in the commercial register for the place where they a
 
 <sup>1</sup> Any resolution adopted by the general meeting or the board of directors concerning an amendment of the articles of association must be done as a public deed and entered in the commercial register.
 
-[^art_647-1]: Amended by No I 3 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since  1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^art_647-1]: Amended by No I 3 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 #### Art. 648–649[^art_648-1] <a id="art-648"></a> <a id="art-649"></a>
 
@@ -9171,7 +9173,7 @@ Unless the articles of association provide otherwise, the share of the profits a
 
 ##### 1. Remuneration
 
-###### Art. 663b<sup>bis341</sup> <a id="art-663bbis"></a>
+###### Art. 663b<sup>bis344</sup> <a id="art-663bbis"></a>
 
 <sup>1</sup> Companies whose shares are listed on a stock exchange must provide the following additional information in the notes to the balance sheet:
 
@@ -9220,7 +9222,7 @@ Unless the articles of association provide otherwise, the share of the profits a
 <sup>3</sup> Also to be indicated are the shareholdings in the company and the conversion and option rights held by each current member of the board of directors, executive board and board of advisors including those held by their close associates, specifying the name and function of the member concerned.[^art_663c-3]
 
 [^art_663c-1]: Inserted by No I of the Federal Act of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
-[^art_663c-2]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA – AS 1974 1051). 
+[^art_663c-2]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051). 
 [^art_663c-3]: Inserted by No I of the Federal Act of 7 Oct. 2005 (Transparency in relation to remuneration of members of the board of directors and the executive board), in force since 1 Jan 2007 (AS 2006 2629; BBl 2004 4471). 
 
 ###### Art. 663d–663h[^art_663d-1] <a id="art-663d"></a> <a id="art-663e"></a> <a id="art-663f"></a> <a id="art-663g"></a> <a id="art-663h"></a>
@@ -9517,7 +9519,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 <sup>3</sup> Where listed[^art_685d-2] registered shares were acquired by inheritance, division of estate or matrimonial property law, entry of the acquirer may not be refused.
 
 [^art_685d-1]: Inserted by No I of the Federal Act of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
-[^art_685d-2]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA – AS 1974 1051). 
+[^art_685d-2]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051). 
 
 ###### b. Duty of notification
 
@@ -10112,9 +10114,9 @@ In particular, resolutions of the general meeting are void if they:
 
 [^art_706b-1]: Inserted by No I of the Federal Act of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-## B. The Board of Directors[^b_the_board_of_directors437-1]
+## B. The Board of Directors[^b_the_board_of_directors440-1]
 
-[^b_the_board_of_directors437-1]: Amended by No I of the Federal Act of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
+[^b_the_board_of_directors440-1]: Amended by No I of the Federal Act of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
 ### I. In general
 
@@ -10254,7 +10256,7 @@ Any member of the board of directors may request that the chairman convene a mee
 <sup>2</sup> The board of directors may assign responsibility for preparing and implementing its resolutions or monitoring transactions to committees or individual members. It must ensure appropriate reporting to its members.
 
 [^art_716a-1]: Inserted by No I of the Federal Act of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
-[^art_716a-2]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA – AS 1974 1051). 
+[^art_716a-2]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051). 
 
 #### 3. Delegation of business management
 
@@ -10393,9 +10395,9 @@ The company is liable for any loss or damage caused by unauthorised acts carried
 
 <sup>3</sup> Claims for compensation by persons dismissed or suspended are reserved.
 
-## C. [^c_473_the_external_auditors-1] The External Auditors
+## C. [^c_476_the_external_auditors-1] The External Auditors
 
-[^c_473_the_external_auditors-1]: Amended by No I 1 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^c_476_the_external_auditors-1]: Amended by No I 1 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ### I. Audit requirement
 
@@ -10626,9 +10628,9 @@ If the company is obviously overindebted and the board of directors fails to not
 
 <sup>3</sup> The general meeting may appoint experts to audit the management or individual aspects thereof.
 
-## D.[^d_477_defects_in_the_organisation_of_the-1] Defects in the Organisation of the Company
+## D.[^d_480_defects_in_the_organisation_of_the-1] Defects in the Organisation of the Company
 
-[^d_477_defects_in_the_organisation_of_the-1]: Inserted by No I 3 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^d_480_defects_in_the_organisation_of_the-1]: Inserted by No I 3 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ### Art. 731b <a id="art-731b"></a>
 
@@ -11061,9 +11063,9 @@ Resolutions of the general meeting concerning modification of the partnership’
 
 <sup>2</sup> Where one of two or more partners with unlimited liability exercises his right to resign, unless the articles of association provide otherwise the partnership is continued by the others.
 
-## Title Twenty-Eight:[^title_twenty_eight_513_the_limited_liabi-1] The Limited Liability Company
+## Title Twenty-Eight:[^title_twenty_eight_516_the_limited_liabi-1] The Limited Liability Company
 
-[^title_twenty_eight_513_the_limited_liabi-1]: Amended by No I 2 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^title_twenty_eight_516_the_limited_liabi-1]: Amended by No I 2 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ## Section One: General Provisions
 
@@ -12792,8 +12794,8 @@ The board of directors must apply to have persons with authority to represent th
 <sup>1</sup> In the case of cooperatives in which the members are personally liable or liable to make additional capital contributions, the auditor must verify that the membership list[^art_907-2] has been kept correctly. If the cooperative has no auditor, the directors must arrange for the membership list[^art_907-3] to be verified by a licensed auditor.
 
 [^art_907-1]: Amended by No I 3 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
-[^art_907-2]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA – SR 171.10). 
-[^art_907-3]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA – SR 171.10). 
+[^art_907-2]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
+[^art_907-3]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
 
 ### D. Defects in organisation
 
@@ -12949,9 +12951,9 @@ Accession to a cooperative union may not bring with it any obligations for the m
 [^art_926-1]: Amended by No I 3 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 [^art_926-2]: First sentence Amended by No I 3 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
-## Division Four:[^division_four_558_the_commercial_registe-1] The Commercial Register, Business
+## Division Four:[^division_four_561_the_commercial_registe-1] The Commercial Register, Business
 
-[^division_four_558_the_commercial_registe-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of Title XXIV– XXXIII, at the end of this Code. 
+[^division_four_561_the_commercial_registe-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of Title XXIV– XXXIII, at the end of this Code. 
 
 ## Names and Commercial Accounting Title Thirty: The Commercial Register 
 
@@ -13303,9 +13305,17 @@ The previous business name may be retained where the name of the business owner 
 
 The registrar is obliged ex officio to ensure that the interested parties comply with the provisions governing the composition of business names.
 
-### D. Protection of business names[^d_protection_of_business_names-1]
+### D. Reservation of other provisions of federal law
 
-[^d_protection_of_business_names-1]: Amended by No I 3 of the Federal Act of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+#### Art. 955a[^art_955a-1] <a id="art-955a"></a>
+
+The registration of a business name does not relieve the persons entitled to use the same of the obligation to comply with other provisions of federal law, in particular on protection against deceit in business.
+
+[^art_955a-1]: Inserted by Annex No 2 of the Federal Act of 21 June 2013, in force since 1 Jan 2017 (AS 2015 3631; BBl 2009 8533). 
+
+### E. Protection of business names[^e_protection_of_business_names-1]
+
+[^e_protection_of_business_names-1]: Amended by Annex No 2 of the Federal Act of 21 June 2013, in force since 1 Jan 2017 (AS 2015 3631; BBl 2009 8533). 
 
 #### Art. 956 <a id="art-956"></a>
 
@@ -13313,9 +13323,9 @@ The registrar is obliged ex officio to ensure that the interested parties comply
 
 <sup>2</sup> A party whose interests are injured by the unauthorised use of a business name may apply for an injunction banning further abuse of the business name and sue for damages if the unauthorised user is at fault.
 
-## Title Thirty-Two:[^title_thirty_two_590-1]
+## Title Thirty-Two:[^title_thirty_two_594-1]
 
-[^title_thirty_two_590-1]: Amended by No I 2 of the Federal Act of 23 Dec 2011 (Financial Reporting Law), in force since 1 Jan 2013 (AS 2012 6679; BBl 2008 1589). See also the Transitional Provision to this Amendment, at the end of this Code. 
+[^title_thirty_two_594-1]: Amended by No I 2 of the Federal Act of 23 Dec 2011 (Financial Reporting Law), in force since 1 Jan 2013 (AS 2012 6679; BBl 2008 1589). See also the Transitional Provision to this Amendment, at the end of this Code. 
 
 ## Commercial Accounting and Financial Reporting Section One: General Provisions 
 
@@ -13789,9 +13799,9 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 [^art_964-1]: Repealed by No I of the Federal Act of 22 Dec 1999, with effect from 1 June 2002 (AS 2002 949; BBl 1999 5149). 
 
-## Division Five:[^division_five_593_negotiable_securities-1] Negotiable Securities
+## Division Five:[^division_five_597_negotiable_securities-1] Negotiable Securities
 
-[^division_five_593_negotiable_securities-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to Title XXIV- XXXIII, at the end of this Code. 
+[^division_five_597_negotiable_securities-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to Title XXIV- XXXIII, at the end of this Code. 
 
 ## Title Thirty-Three: Registered Securities, Bearer Securities and Instruments to Order Section One: General Provisions 
 
@@ -14953,7 +14963,7 @@ Where the court is satisfied that the applicant was in possession of the bill of
 
 <sup>2</sup> Where the last day of a time limit within which such an action must be taken falls on a Sunday or a public holiday[^art_1081-1], the time limit is extended to include the next working day. Holidays falling within the time limit are included when computing it.
 
-[^art_1081-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the Federal Act of 21 June 1963 on the Application of Limitation Periods to Saturdays – SR 173.110.3). 
+[^art_1081-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the Federal Act of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3). 
 
 #### b. Computing time limits
 
@@ -15461,7 +15471,7 @@ For the purposes of this Section, the term ‘banker’ is understood to mean an
 
 Holidays falling within the time limit are included when computing it.
 
-[^art_1136-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the Federal Act of 21 June 1963 on the Application of Limitation Periods to Saturdays – SR 173.110.3). 
+[^art_1136-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the Federal Act of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3). 
 
 #### b. Computing time limits
 
@@ -15675,9 +15685,9 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>3</sup> In the event that bonds are issued without a prospectus that complies with these provisions or that the prospectus contains inaccurate information or information that fails to satisfy the statutory requirements, all persons involved in such non-compliance, whether intentionally or negligently, are jointly and severally liable for the damage arising.
 
-## Section Two:[^section_two_610_community_of_bond_credit-1] Community of Bond Creditors
+## Section Two:[^section_two_614_community_of_bond_credit-1] Community of Bond Creditors
 
-[^section_two_610_community_of_bond_credit-1]: Amended by No I of the Federal Act of 1. April 1949, in force since 1 Jan 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code. 
+[^section_two_614_community_of_bond_credit-1]: Amended by No I of the Federal Act of 1. April 1949, in force since 1 Jan 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code. 
 
 ### A. Requirements
 
@@ -16047,9 +16057,9 @@ The Federal Council determines the date on which this Act enters into force.
 
 ## Transitional Provisions on the Amendment of
 
-### 16 December 2005[^16_december_2005623-1]
+### 16 December 2005[^16_december_2005627-1]
 
-[^16_december_2005623-1]: Inserted by No III of the Federal Act of 16. Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^16_december_2005627-1]: Inserted by No III of the Federal Act of 16. Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 #### A. General rule
 
@@ -16147,9 +16157,9 @@ The provision in this amendment applies from the first financial year beginning 
 
 ## Transitional Provision to the Amendment of
 
-### 23 December 2011[^23_december_2011627-1]
+### 23 December 2011[^23_december_2011631-1]
 
-[^23_december_2011627-1]: AS 2012 6679; BBl 2008 1589
+[^23_december_2011631-1]: AS 2012 6679; BBl 2008 1589
 
 #### A. General rule
 
@@ -16175,9 +16185,9 @@ The provision in this amendment applies from the first financial year beginning 
 
 ## Transitional Provisions to the Amendment of
 
-### 12 December 2014[^12_december_2014629-1]
+### 12 December 2014[^12_december_2014633-1]
 
-[^12_december_2014629-1]: AS 2015 1389; BBl 2014 605
+[^12_december_2014633-1]: AS 2015 1389; BBl 2014 605
 
 #### A. General rule
 
@@ -16207,9 +16217,9 @@ The provision in this amendment applies from the first financial year beginning 
 
 ## Transitional Provisions to the Amendment of
 
-### 25 September 2015[^25_september_2015631-1]
+### 25 September 2015[^25_september_2015635-1]
 
-[^25_september_2015631-1]: AS 2016 1507; BBl 2014 9305
+[^25_september_2015635-1]: AS 2016 1507; BBl 2014 9305
 
 #### A. General rule
 
@@ -16379,7 +16389,7 @@ The Federal Council shall determine the commencement date of this Act.
 
 The Federal Council determines the commencement date of this Act.
 
-## Transitional provisions on Title XX[^transitional_provisions_on_title_xx658-1]
+## Transitional provisions on Title XX[^transitional_provisions_on_title_xx662-1]
 
 <sup>1</sup> The provisions of the new law apply to all contracts of surety entered into after this Act comes into force.
 
@@ -16391,13 +16401,13 @@ The Federal Council determines the commencement date of this Act.
 - 5. Article 505 paragraph 2 applies only to bankruptcy proceedings commenced at least three months after this Act comes into force, and to debt restructuring moratoriums approved at least three months after this Act comes into force.
 - 6. The time limit mentioned in Article 509 paragraph 3 begins to run for contracts of surety under the old law when this Act comes into force.
 
-<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^transitional_provisions_on_title_xx658-2] are reserved.[^transitional_provisions_on_title_xx658-3]
+<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^transitional_provisions_on_title_xx662-2] are reserved.[^transitional_provisions_on_title_xx662-3]
 
 <sup>4</sup> The Federal Council determines the commencement date of this Act.
 
-[^transitional_provisions_on_title_xx658-1]: Inserted by No II of the Federal Act of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). 
-[^transitional_provisions_on_title_xx658-2]: SR 631.0
-[^transitional_provisions_on_title_xx658-3]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567). 
+[^transitional_provisions_on_title_xx662-1]: Inserted by No II of the Federal Act of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). 
+[^transitional_provisions_on_title_xx662-2]: SR 631.0
+[^transitional_provisions_on_title_xx662-3]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567). 
 
 ## Final and Transitional Provisions on Titles XXIV-XXXIII[^final_and_transitional_provisions_on-1] 
 
@@ -16650,10 +16660,9 @@ For resolutions passed after this Act comes into force, the pro-visions of the n
 
 However, if a borrower has already been granted facilitations under the previous law by resolutions of the community of creditors that are equivalent or correspond to those provided for in Article 1170, appropriate account must be taken thereof in the application of this provision.
 
-In all other respects, the Final and Transitional Provisions of the Federal Act of 18 December 1936 on the Revision of Titles XXIV–XXXIII of the Code of Obligations apply.
+In all other respects, the Final and Transitional Provisions of the Federal Act of 18 December 1936 on the Revision of Titles XXIV–XXXIII of the Code of Obligations apply. 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^final_provisions_on_the_second_section_o-4]on the Community of Bond Creditors, are repealed.
 
-- 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^final_provisions_on_the_second_section_o-4]on the Community of Bond Creditors, are repealed.
-- 5. The Federal Council determines the commencement date of this Act.
+5\. The Federal Council determines the commencement date of this Act.
 
 [^final_provisions_on_the_second_section_o-1]: Inserted by No II of the Federal Act of 1. April 1949, in force since 1 Jan 1950 (AS 1949 I 791; BBl 1947 III 869). 
 [^final_provisions_on_the_second_section_o-2]: The amendments may be consulted under AS 1949 I 791.
@@ -16673,8 +16682,7 @@ I. Mutual expression of intent
 | 2. Secondary terms | Art. 2 |
 | II. Offer and acceptance 1. Offer subject to time limit 2. Offer without time limit a. In the parties’ presence b. In the parties’ absence 3. Implied acceptance 3a. Unsolicited goods 4. Non-binding offer, announcement of prices, display 5. Publicly promised remuneration 6. Withdrawal of offer and acceptance | Art. 3 Art. 4 Art. 5 Art. 6 Art. 6a Art. 7 Art. 8 Art. 9 |
 | III. Entry into effect of a contract concluded in the parties’ absence | Art. 10 |
-| B. Form of contracts I. Formal requirements and significance in general II. Written form 1. Form required by law a. Scope b. Effect c. Signature d. Mark in lieu of signature | Art. 11 Art. 12 Art. 13 Art. 14 Art. 15 |
-| 2. Form stipulated by contract | Art. 16 |
+| B. Form of contracts I. Formal requirements and significance in general II. Written form 1. Form required by law a. Scope b. Effect c. Signature d. Mark in lieu of signature 2. Form stipulated by contract | Art. 11 Art. 12 Art. 13 Art. 14 Art. 15 Art. 16 |
 
 ## C. Cause of obligation Art. 17 D. Interpretation of contracts, simulation Art. 18 E. Terms of the contract 
 
@@ -16682,9 +16690,7 @@ I. Definition of terms Art. 19
 
 II. Nullity Art. 20
 
-III. Unfair advantage Art. 21
-
-IV. Agreement to conclude a contract Art. 22
+III. Unfair advantage Art. 21 IV. Agreement to conclude a contract Art. 22
 
 ## F. Defect in consent
 
@@ -16716,10 +16722,7 @@ I. With authorisation
 | d. Time from which end of authority takes effect | Art. 37 |
 | II. Without authority 1. Ratification 2. Failure to ratify | Art. 38 Art. 39 |
 | III. Reservation of special provisions | Art. 40 |
-| H. Revocation in door-to-door sales and similar contracts I. Scope of application II. General principle | Art. 40a Art. 40b |
-| III. Exceptions | Art. 40c |
-| IV. Duty to inform | Art. 40d |
-| V. Revocation 1. Form and time limit 2. Consequences Repealed | Art. 40e Art. 40f Art. 40g |
+| H. Revocation in door-to-door sales and similar contracts I. Scope of application II. General principle III. Exceptions IV. Duty to inform V. Revocation 1. Form and time limit 2. Consequences Repealed | Art. 40a Art. 40b Art. 40c Art. 40d Art. 40e Art. 40f Art. 40g |
 
 ## Section Two: Obligations in Tort A. General principles 
 
@@ -16740,14 +16743,13 @@ I. With authorisation
 | II. Seizure of animals | Art. 57 |
 | E. Liability of property owners I. Damages II. Safety measures | Art. 58 Art. 59 |
 
-## F. Liability in respect of electronic signatures Art. 59a G. Time limits Art. 60 H. Liability of civil servants and public officials Art. 61 
-
-## Section Three: Obligations deriving from Unjust Enrichment A. Requirement 
+## F. Liability in respect of electronic signatures Art. 59a G. Time limits Art. 60 H. Liability of civil servants and public officials Art. 61 Section Three: Obligations deriving from Unjust Enrichment A. Requirement 
 
 | I. In general | Art. 62 |
 |---|---|
 | II. Payment in satisfaction of a non-existent obligation | Art. 63 |
-| B. Scope of restitution I. Obligations of the unjustly enriched party II. Rights in respect of expenditures | Art. 64 Art. 65 |
+| B. Scope of restitution I. Obligations of the unjustly enriched party | Art. 64 |
+| II. Rights in respect of expenditures | Art. 65 |
 
 ## C. Exclusion of restitution Art. 66 D. Time limits Art. 67 
 
@@ -16768,13 +16770,13 @@ I. With authorisation
 | IV. Extension of the time limit | Art. 80 |
 | V. Early performance | Art. 81 |
 | VI. In bilateral contracts 1. Order of performance 2. Allowance for unilateral insolvency | Art. 82 Art. 83 |
-| D. Payment I. National currency II. Allocation | Art. 84 |
-| 1. Of part payments | Art. 85 |
-| 2. In the case of multiple debts |  |
-| a. At the discretion of debtor or creditor | Art. 86 |
-| b. By law | Art. 87 |
-| III. Receipt and return of borrower’s note 1. Right of the debtor 2. Effect 3. Return of borrower’s note not possible | Art. 88 Art. 89 Art. 90 |
-| E. Default of obligee I. Requirement II. Effect 1. On obligations relating to objects a. Right to deposit object b. Right to sell c. Right to take back the object 2. On other obligations | Art. 91 Art. 92 Art. 93 Art. 94 Art. 95 |
+| D. Payment I. National currency II. Allocation 1. Of part payments 2. In the case of multiple debts a. At the discretion of debtor or creditor b. By law III. Receipt and return of borrower’s note 1. Right of the debtor 2. Effect 3. Return of borrower’s note not possible | Art. 84 Art. 85 Art. 86 Art. 87 Art. 88 Art. 89 Art. 90 |
+
+## E. Default of obligee
+
+| I. Requirement | Art. 91 |
+|---|---|
+| II. Effect 1. On obligations relating to objects a. Right to deposit object b. Right to sell c. Right to take back the object 2. On other obligations | Art. 92 Art. 93 Art. 94 Art. 95 |
 
 ## F. Performance prevented for other reasons Art. 96 Section Two: The Consequences of Non-Performance of Obligations A. Failure to perform 
 
@@ -16784,15 +16786,15 @@ I. Obligor’s duty to compensate
 |---|---|
 | 2. Obligation to act or refrain from action | Art. 98 |
 | II. Scope of liability and compensation 1. In general 2. Exclusion of liability 3. Liability for associates | Art. 99 Art. 100 Art. 101 |
-| B. Default of obligor I. Requirement II. Effect 1. Liability for accidental damage 2. Default interest a. In general b. Debtor in default on payments of interest, annuities and gifts 3. Excess damage 4. Withdrawal and damages a. Subject to time limit | Art. 102 Art. 103 Art. 104 Art. 105 Art. 106 Art. 107 |
-| b. Without time limit | Art. 108 |
-| c. Effect of withdrawal | Art. 109 |
+| B. Default of obligor I. Requirement II. Effect 1. Liability for accidental damage 2. Default interest a. In general b. Debtor in default on payments of interest, annuities and gifts 3. Excess damage 4. Withdrawal and damages a. Subject to time limit b. Without time limit c. Effect of withdrawal | Art. 102 Art. 103 Art. 104 Art. 105 Art. 106 Art. 107 Art. 108 Art. 109 |
 
-## Section Three: Obligations involving Third Parties A. Subrogation Art. 110 B. Guarantee of performance by third party Art. 111 C. Contracts conferring rights on third parties 
+## Section Three: Obligations involving Third Parties
 
-I. In general Art. 112
-
-II. In the case of liability insurance Art. 113
+| A. Subrogation | Art. 110 |
+|---|---|
+| B. Guarantee of performance by third party | Art. 111 |
+| C. Contracts conferring rights on third parties I. In general | Art. 112 |
+| II. In the case of liability insurance | Art. 113 |
 
 ## Title Three: Extinction of Obligations
 
@@ -16821,31 +16823,21 @@ IV. Waiver Art. 126
 
 I. Time limits
 
-- 1. Ten years Art. 127
-- 2. Five years Art. 128
-- 3. Mandatory limitation periods Art. 129
-- 4. Start of limitation period
-- a. In general Art. 130
-- b. For periodic obligations Art. 131
-- 5. Computation of limitation periods Art. 132
-
-II. Effect on accessory claims Art. 133
-
-III. Prevention and suspension of the limitation period Art. 134 IV. Interruption of limitation period
-
-- 1. Grounds for interruption Art. 135
-- 2. Effect of interruption on co-obligors Art. 136
-- 3. Start of new limitation period
-- a. In the event of acknowledgment or judgment Art. 137
-- b. By action of the creditor Art. 138
-
-V. … Art. 139
-
-VI. Limitation of liens on chattels Art. 140
-
-VII. Waiver of time limits Art. 141
-
-VIII. Assertion Art. 142
+| 1. Ten years | Art. 127 |
+|---|---|
+| 2. Five years | Art. 128 |
+| 3. Mandatory limitation periods | Art. 129 |
+| 4. Start of limitation period |  |
+| a. In general | Art. 130 |
+| b. For periodic obligations | Art. 131 |
+| 5. Computation of limitation periods | Art. 132 |
+| II. Effect on accessory claims | Art. 133 |
+| III. Prevention and suspension of the limitation period | Art. 134 |
+| IV. Interruption of limitation period 1. Grounds for interruption 2. Effect of interruption on co-obligors 3. Start of new limitation period a. In the event of acknowledgment or judgment b. By action of the creditor | Art. 135 Art. 136 Art. 137 Art. 138 |
+| V. … | Art. 139 |
+| VI. Limitation of liens on chattels | Art. 140 |
+| VII. Waiver of time limits | Art. 141 |
+| VIII. Assertion | Art. 142 |
 
 ## Title Four: Special Relationships relating to Obligations 
 
@@ -16878,9 +16870,7 @@ I. Rights of the creditor
 
 - 1. Relation between penalty and contractual performance Art. 160
 - 2. Relation between penalty and damage Art. 161
-- 3. Forfeiture of part payments Art. 162
-
-II. Amount, nullity and reduction of the penalty Art. 163
+- 3. Forfeiture of part payments Art. 162 II. Amount, nullity and reduction of the penalty Art. 163
 
 ## Title Five: Assignment of Claims and Assumption of Debt 
 
@@ -16896,12 +16886,7 @@ I. Requirements
 | 2. Assignment by law or court order | Art. 166 |
 | II. Effect of assignment 1. Position of the debtor a. Payment made in good faith b. Refusal of payment and deposit c. Objections raised by the debtor 2. Transfer of preferential and accessory rights, documents and evidence 3. Warranty a. In general b. In the case of assignment by way of satisfaction c. Scope of liability | Art. 167 Art. 168 Art. 169 Art. 170 Art. 171 Art. 172 Art. 173 |
 | III. Special provisions | Art. 174 |
-| B. Assumption of debt I. Debtor and debt acquirer II. Contract between debt acquirer and creditor 1. Offer and acceptance 2. Lapse of offer III. Effect of change of debtor 1. Accessory rights | Art. 175 Art. 176 Art. 177 Art. 178 |
-| 2. Objections | Art. 179 |
-| IV. Failure of debt assumption contract | Art. 180 |
-| V. Assignment of assets or a business with assets and liabilities | Art. 181 |
-| VI. … | Art. 182 |
-| VII. In relation to division of estate and land purchase | Art. 183 |
+| B. Assumption of debt I. Debtor and debt acquirer II. Contract between debt acquirer and creditor 1. Offer and acceptance 2. Lapse of offer III. Effect of change of debtor 1. Accessory rights 2. Objections IV. Failure of debt assumption contract V. Assignment of assets or a business with assets and liabilities VI. … VII. In relation to division of estate and land purchase | Art. 175 Art. 176 Art. 177 Art. 178 Art. 179 Art. 180 Art. 181 Art. 182 Art. 183 |
 
 ## Division Two: Types of Contractual Relationship Title Six: Sale and Exchange 
 
@@ -16916,12 +16901,7 @@ I. Transfer
 | a. Withdrawal from commercial transactions | Art. 190 |
 | b. Liability for and computation of damages | Art. 191 |
 | II. Warranty of title 1. Warranty obligation 2. Procedure a. Third-party notice b. Surrender of object without court decision 3. Rights of the buyer a. Full dispossession b. Partial dispossession c. Objects of cultural heritage | Art. 192 Art. 193 Art. 194 Art. 195 Art. 196 Art. 196a |
-| III. Warranty of quality and fitness 1. Object of the warranty a. In general b. In livestock trading 2. Exclusion of warranty 3. Defects known to the buyer 4. Notice of defects | Art. 197 Art. 198 Art. 199 Art. 200 |
-| a. In general | Art. 201 |
-| b. In livestock trading | Art. 202 |
-| 5. Intentional deceit | Art. 203 |
-| 6. Remote sale and purchase | Art. 204 |
-| 7. Types of action |  |
+| III. Warranty of quality and fitness 1. Object of the warranty a. In general b. In livestock trading 2. Exclusion of warranty 3. Defects known to the buyer 4. Notice of defects a. In general b. In livestock trading 5. Intentional deceit 6. Remote sale and purchase 7. Types of action | Art. 197 Art. 198 Art. 199 Art. 200 Art. 201 Art. 202 Art. 203 Art. 204 |
 | a. Rescission or reduction | Art. 205 |
 | b. Substitute performance | Art. 206 |
 | c. Rescission when the object is destroyed | Art. 207 |
@@ -16931,23 +16911,29 @@ I. Transfer
 | 9. Time limits | Art. 210 |
 | C. Obligations of the buyer I. Payment of the sale price and acceptance of the object II. Fixing the price III. Time when price falls due, interest IV. Buyer in default 1. Seller’s right of withdrawal 2. Liability for and computation of damages | Art. 211 Art. 212 Art. 213 Art. 214 Art. 215 |
 
-## Section Three: Sale of Immovable Property A. Formal requirements Art. 216 A<sup>bis</sup>. Duration and priority notice Art. 216a A<sup>ter</sup>. Inheritance and assignment Art. 216b A<sup>quater</sup>. Rights of pre-emption 
+## Section Three: Sale of Immovable Property
 
-I. Pre-emption events Art. 216c
-
-II. Effect of pre-emption, conditions Art. 216d
-
-III. Exercise, forfeiture Art. 216e
-
-## B. Conditional purchase and reservation of ownership Art. 217 C. Agricultural properties Art. 218 D. Warranty Art. 219 E. Benefits and risks Art. 220 F. Reference to chattel sale Art. 221 Section Four: Special Types of Sale A. Sale by sample Art. 222 B. Sale on approval or inspection 
-
-I. Effect Art. 223
-
-| II. Inspection on the seller’s premises | Art. 224 |
+| A. Formal requirements | Art. 216 |
 |---|---|
+| A<sup>bis</sup>. Duration and priority notice | Art. 216a |
+| A<sup>ter</sup>. Inheritance and assignment | Art. 216b |
+| A<sup>quater</sup>. Rights of pre-emption I. Pre-emption events II. Effect of pre-emption, conditions III. Exercise, forfeiture | Art. 216c Art. 216d Art. 216e |
+| B. Conditional purchase and reservation of ownership | Art. 217 |
+| C. Agricultural properties | Art. 218 |
+| D. Warranty | Art. 219 |
+| E. Benefits and risks | Art. 220 |
+| F. Reference to chattel sale | Art. 221 |
+
+## Section Four: Special Types of Sale A. Sale by sample Art. 222 B. Sale on approval or inspection 
+
+| I. Effect | Art. 223 |
+|---|---|
+| II. Inspection on the seller’s premises | Art. 224 |
 | III. Inspection on the buyer’s premises Repealed | Art. 225 Art. 226 |
 
-## C. … Art. 226a-228 D. Auctions 
+## C. … Art. 226a-228
+
+## D. Auctions
 
 | I. Conclusion of the purchase | Art. 229 |
 |---|---|
@@ -17019,13 +17005,7 @@ V. Duty of tolerance Art. 257h
 
 | I. Obligation of tenant to carry out minor cleaning and repairs | Art. 259 |
 |---|---|
-| II. Rights of the tenant 1. In general 2. Remedy of defects a. General principle b. Exception 3. Reduction of rent 4. Damages 5. Assumption of litigation | Art. 259a Art. 259b Art. 259c Art. 259d Art. 259e Art. 259f |
-
-- 6. Deposit of rent
-
-| a. General principle | Art. 259g |
-|---|---|
-| b. Release of deposited rent | Art. 259h |
+| II. Rights of the tenant 1. In general 2. Remedy of defects a. General principle b. Exception 3. Reduction of rent 4. Damages 5. Assumption of litigation 6. Deposit of rent a. General principle b. Release of deposited rent | Art. 259a Art. 259b Art. 259c Art. 259d Art. 259e Art. 259f Art. 259g Art. 259h |
 | c. Procedure | Art. 259i |
 | H. Renovations and modifications I. By the landlord II. By the tenant | Art. 260 Art. 260a |
 | J. Change of ownership I. Alienation of the object II. Conferral of limited rights in rem III. Entry under priority notice in the land register | Art. 261 Art. 261a Art. 261b |
@@ -17037,13 +17017,15 @@ V. Duty of tolerance Art. 257h
 | II. Notice of termination and termination dates 1. In general 2. Immovable and movable structures 3. Residential premises 4. Commercial premises 5. Furnished rooms and parking spaces 6. Chattels | Art. 266a Art. 266b Art. 266c Art. 266d Art. 266e Art. 266f |
 | III. Extraordinary notice 1. Good cause 2. Bankruptcy of the tenant or lessee 3. Death of the tenant or lessee 4. Chattels | Art. 266g Art. 266h Art. 266i Art. 266k |
 | IV. Required form of notice for residential and commercial premises 1. In general 2. Family residence a. Notice given by the tenant b. Notice given by the landlord 3. Void notice | Art. 266l Art. 266m Art. 266n Art. 266o |
+| P. Return of the object I. In general II. Inspection of object and notification of tenant or lessee | Art. 267 Art. 267a |
 
-## P. Return of the object
+## Q. Landlord’s special lien
 
-| I. In general | Art. 267 |
-|---|---|
-| II. Inspection of object and notification of tenant or lessee | Art. 267a |
-| Q. Landlord’s special lien I. Scope II. Objects belonging to third parties III. Exercise of lien | Art. 268 Art. 268a Art. 268b |
+I. Scope Art. 268
+
+II. Objects belonging to third parties Art. 268a
+
+III. Exercise of lien Art. 268b
 
 ## Section Two: Protection against Unfair Rents or other Unfair Claims by the Landlord in respect of Leases of Residential and Commercial Premises A. Unfair rent 
 
@@ -17069,7 +17051,9 @@ I. Request for rent reduction
 | II. Notice served by the landlord | Art. 271a |
 | B. Extension of the lease I. Tenant’s entitlement II. Exclusion of extension III. Length of extension IV. Continued validity of lease V. Notice given during extension | Art. 272 Art. 272a Art. 272b Art. 272c Art. 272d |
 
-## C. Time limits and procedure Art. 273 D. Family residence Art. 273a E. Sub-letting Art. 273b F. Mandatory provisions Art. 273c Section Four: … 
+## C. Time limits and procedure Art. 273 D. Family residence Art. 273a 
+
+## E. Sub-letting Art. 273b F. Mandatory provisions Art. 273c Section Four: … 
 
 ### Art. 274–274g <a id="art-274-2"></a>
 
@@ -17106,9 +17090,9 @@ I. By the lessor Art. 289
 
 II. By the lessee Art. 289a
 
-## G. Change of ownership Art. 290 H. Sub-letting Art. 291 J. Transfer of usufructuary lease to a third party Art. 292 
+## G. Change of ownership Art. 290 H. Sub-letting Art. 291 J. Transfer of usufructuary lease to a third party Art. 292 K. Early return of the object Art. 293 L. Set-off Art. 294 
 
-## K. Early return of the object Art. 293 L. Set-off Art. 294 M. End of usufructuary lease 
+## M. End of usufructuary lease
 
 | I. Expiry of agreed duration | Art. 295 |
 |---|---|
@@ -17135,13 +17119,10 @@ III. Termination Art. 304
 | III. Liability of joint borrowers | Art. 308 |
 | C. Termination I. Loan for designated use II. Loan for non-designated use III. Death of the borrower | Art. 309 Art. 310 Art. 311 |
 
-## Section Two: The Fixed-Term Loan A. Definition Art. 312 
+## Section Two: The Fixed-Term Loan A. Definition Art. 312 B. Effect 
 
-## B. Effect
+I. Interest 1. Liability for interest Art. 313
 
-I. Interest
-
-- 1. Liability for interest Art. 313
 - 2. Rules governing interest Art. 314
 
 II. Limitation period for claims for delivery and acceptance Art. 315
@@ -17171,10 +17152,14 @@ I. Salary
 | b. Statement | Art. 322c |
 | 4. Bonuses | Art. 322d |
 | II. Payment of salary 1. Payment terms and periods 2. Withholding of salary 3. Salary protection | Art. 323 Art. 323a Art. 323b |
-| III. Salary in the event work is not possible 1. Failure by employer to accept performance 2. Employee prevented from working a. General principle | Art. 324 Art. 324a |
-| b. Exceptions | Art. 324b |
+| III. Salary in the event work is not possible 1. Failure by employer to accept performance 2. Employee prevented from working a. General principle b. Exceptions | Art. 324 Art. 324a Art. 324b |
 | IV. Assignment and pledge of salary claims | Art. 325 |
-| V. Piece work 1. Work allocation 2. Piece work rates | Art. 326 Art. 326a |
+
+V. Piece work
+
+| 1. Work allocation | Art. 326 |
+|---|---|
+| 2. Piece work rates | Art. 326a |
 | VI. Work tools, materials and expenses 1. Work tools and materials 2. Expenses a. In general b. Motor vehicle c. Payment dates | Art. 327 Art. 327a Art. 327b Art. 327c |
 | VII. Protection of the employee’s personality rights 1. In general 2. Shared household 3. When handling personal data | Art. 328 Art. 328a Art. 328b |
 | VIII. Days off work, holidays, leave for youth work, maternity leave 1. Days off work 2. Holidays a. Annual entitlement b. Reduction c. Consecutive weeks, timing d. Salary 3. Leave for extracurricular youth work 4. Maternity leave | Art. 329 Art. 329a Art. 329b Art. 329c Art. 329d Art. 329e Art. 329f |
@@ -17191,10 +17176,13 @@ I. Salary
 |---|---|
 | 2. Consultation of employees’ organisation | Art. 333a |
 | 3. Transfer of the company on insolvency | Art. 333b |
-| G. End of the employment relationship I. Fixed-term employment relationship II. Open-ended employment relationship 1. Notice in general 2. Notice periods a. In general b. During the probation period c. After the probation period II<sup>bis</sup>. Mass redundancies 1. Definition 2. Scope of application 3. Consultation of employees’ organisation 4. Procedure 5. Social plan a. Definition and principles b. Duty to negotiate c. Preparation by an arbitral tribunal d. During bankruptcy or composition proceedings III. Protection from termination 1. Wrongful termination a. General principle b. Penalties c. Procedure 2. Termination at an inopportune juncture a. By the employer b. By the employee IV. Termination with immediate effect 1. Requirements a. For good cause b. Salary at risk 2. Consequences a. Termination for good cause | Art. 334 Art. 335 Art. 335a Art. 335b Art. 335c Art. 335d Art. 335e Art. 335f Art. 335g Art. 335h Art. 335i Art. 335j Art. 335k Art. 336 Art. 336a Art. 336b Art. 336c Art. 336d Art. 337 Art. 337a Art. 337b |
-| b. Termination without just cause | Art. 337c |
-| c. Failure to take up post and departure without just cause | Art. 337d |
-| V. Death of the employee or employer 1. Death of the employee 2. Death of the employer | Art. 338 Art. 338a |
+| G. End of the employment relationship I. Fixed-term employment relationship II. Open-ended employment relationship 1. Notice in general 2. Notice periods a. In general b. During the probation period c. After the probation period II<sup>bis</sup>. Mass redundancies 1. Definition 2. Scope of application 3. Consultation of employees’ organisation 4. Procedure 5. Social plan a. Definition and principles b. Duty to negotiate c. Preparation by an arbitral tribunal d. During bankruptcy or composition proceedings III. Protection from termination 1. Wrongful termination a. General principle b. Penalties c. Procedure 2. Termination at an inopportune juncture a. By the employer b. By the employee IV. Termination with immediate effect 1. Requirements a. For good cause b. Salary at risk 2. Consequences a. Termination for good cause b. Termination without just cause c. Failure to take up post and departure without just cause | Art. 334 Art. 335 Art. 335a Art. 335b Art. 335c Art. 335d Art. 335e Art. 335f Art. 335g Art. 335h Art. 335i Art. 335j Art. 335k Art. 336 Art. 336a Art. 336b Art. 336c Art. 336d Art. 337 Art. 337a Art. 337b Art. 337c Art. 337d |
+
+V. Death of the employee or employer
+
+| 1. Death of the employee | Art. 338 |
+|---|---|
+| 2. Death of the employer | Art. 338a |
 | VI. Consequences of termination of the employment relationship 1. Maturity of claims 2. Return 3. Severance allowance a. Requirements b. Amount and due date c. Benefits in lieu of allowance | Art. 339 Art. 339a Art. 339b Art. 339c Art. 339d |
 | VII. Prohibition of competition 1. Requirements 2. Restrictions 3. Consequences of infringement 4. Extinction | Art. 340 Art. 340a Art. 340b Art. 340c |
 | H. No right of waiver; time limits | Art. 341 |
@@ -17215,14 +17203,10 @@ I. Definition and conclusion
 
 I. Definition and conclusion
 
-- 1. Definition Art. 347
-- 2. Conclusion and content Art. 347a
-
-II. Obligations and authority of the commercial traveller
-
-| 1. Special obligations | Art. 348 |
+| 1. Definition | Art. 347 |
 |---|---|
-| 2. Del credere | Art. 348a |
+| 2. Conclusion and content | Art. 347a |
+| II. Obligations and authority of the commercial traveller 1. Special obligations 2. Del credere | Art. 348 Art. 348a |
 | 3. Authority | Art. 348b |
 | III. Special obligations of the employer 1. Area of activity 2. Salary a. In general b. Commission c. Prevention from travelling 3. Expenses 4. Special lien | Art. 349 Art. 349a Art. 349b Art. 349c Art. 349d Art. 349e |
 | IV. Termination 1. In special circumstances 2. Special consequences | Art. 350 Art. 350a |
@@ -17251,11 +17235,7 @@ I. Definition, content, form and duration
 | 2. Freedom of association and freedom to practise a profession | Art. 356a |
 | 3. Accession | Art. 356b |
 | 4. Form and duration | Art. 356c |
-
-II. Effects
-
-| 1. On participating employers and employees | Art. 357 |
-|---|---|
+| II. Effects 1. On participating employers and employees | Art. 357 |
 | 2. On the contracting parties | Art. 357a |
 | 3. Joint enforcement | Art. 357b |
 | III. Relationship to mandatory law | Art. 358 |
@@ -17279,12 +17259,7 @@ I. Contractor’s obligations
 | c. Customer’s liability | Art. 369 |
 | d. Approval of the work | Art. 370 |
 | e. Time limits | Art. 371 |
-| II. Customer’s obligations 1. Due date for payment | Art. 372 |
-
-- 2. Amount of payment
-
-| a. Firm commitment | Art. 373 |
-|---|---|
+| II. Customer’s obligations 1. Due date for payment 2. Amount of payment a. Firm commitment | Art. 372 Art. 373 |
 | b. By the value of the work | Art. 374 |
 | C. Termination I. Withdrawal because estimate exceeded II. Destruction of the work III. Withdrawal by the customer against indemnity IV. Impossibility of performance for reasons attributable to the customer V. Death or incapacity of the contractor | Art. 375 Art. 376 Art. 377 Art. 378 Art. 379 |
 
@@ -17307,13 +17282,13 @@ I. Contractor’s obligations
 
 ## Title Thirteen: The Agency Contract
 
-## Section One: The Simple Agency Contract A. Definition Art. 394 B. Conclusion of the contract Art. 395 C. Effects 
+## Section One: The Simple Agency Contract
 
-I. Scope of agency Art. 396 II. Obligations of the agent
-
-- 1. Compliance with instructions Art. 397
-
-1<sup>bis</sup>. Duty to notify Art. 397a
+| A. Definition | Art. 394 |
+|---|---|
+| B. Conclusion of the contract | Art. 395 |
+| C. Effects I. Scope of agency II. Obligations of the agent 1. Compliance with instructions | Art. 396 Art. 397 |
+| 1<sup>bis</sup>. Duty to notify | Art. 397a |
 
 - 2. Faithful performance
 - a. In general Art. 398
@@ -17350,9 +17325,7 @@ III. Payment extension granted on own authority Art. 410
 
 IV. Borrower and principal Art. 411
 
-## Section Three: The Brokerage Contract A. Definition and form Art. 412 
-
-## B. Broker’s fee
+## Section Three: The Brokerage Contract A. Definition and form Art. 412 B. Broker’s fee 
 
 I. When due Art. 413
 
@@ -17706,9 +17679,8 @@ I. Legal reserves
 - 2. Reserve for own shares Art. 671a
 - 3. Revaluation reserve Art. 671b
 
-II. Reserves pursuant to the articles of association
+II. Reserves pursuant to the articles of association 1. In general Art. 672
 
-- 1. In general Art. 672
 - 2. For staff welfare purposes Art. 673
 
 III. Ratio of the share in the profit to the reserves Art. 674
@@ -18039,7 +18011,7 @@ IV. Exclusion of new obligations Art. 925
 | V. … | Art. 953 |
 | VI. Change of name | Art. 954 |
 
-## B. Obligation to use business and other names Art. 954a C. Monitoring Art. 955 D. Protection of business names Art. 956 
+## B. Obligation to use business and other names Art. 954a C. Monitoring Art. 955 D. Reservation of others provisions of federal law Art. 995a E. Protection of business names Art. 956 
 
 ## Title Thirty-Two: Commercial Accounting and Financial Reporting 
 
@@ -18051,9 +18023,7 @@ IV. Exclusion of new obligations Art. 925
 | III. Recognised financial reporting principles | Art. 958c |
 | IV. Presentation, currency and language | Art. 958d |
 
-## D. Publication and inspection Art. 958e
-
-## E. Keeping and retaining accounting records Art. 958f Section Two: Annual Accounts A. Balance sheet 
+## D. Publication and inspection Art. 958e E. Keeping and retaining accounting records Art. 958f Section Two: Annual Accounts A. Balance sheet 
 
 I. Purpose of the balance sheet, duty to prepare a balance sheet
 
@@ -18084,14 +18054,13 @@ I. Purpose of the balance sheet, duty to prepare a balance sheet
 | II. Procedure, effect | Art. 972 |
 | F. Special provisions I. Collective custody of negotiable securities II. Global certificate III. Uncertificated securities | Art. 973 Art. 973a Art. 973b Art. 973c |
 
-## Section Two: Registered Securities
+## Section Two: Registered Securities A. Definition Art. 974 B. Evidence of creditor’s right 
 
-| A. Definition | Art. 974 |
-|---|---|
-| B. Evidence of creditor’s right I. As a general rule II. With qualified bearer securities | Art. 975 Art. 976 |
-| C. Cancellation | Art. 977 |
+I. As a general rule Art. 975
 
-## Section Three: Bearer Securities A. Definition Art. 978 B. Obligor’s defences 
+II. With qualified bearer securities Art. 976
+
+## C. Cancellation Art. 977 Section Three: Bearer Securities A. Definition Art. 978 B. Obligor’s defences 
 
 I. In general Art. 979
 
@@ -18103,8 +18072,7 @@ I. In general
 
 - 1. Application Art. 981
 - 2. Attachment order Art. 982
-- 3. Public call for presentation, time limit Art. 983
-- 4. Form of public notice Art. 984
+- 3. Public call for presentation, time limit Art. 983 4. Form of public notice Art. 984
 - 5. Effect
 - a. Where the security is presented Art. 985
 - b. Where the security is not presented Art. 986
@@ -18198,9 +18166,12 @@ III. In the case of banknotes and the like Art. 988
 
 ## XII. Time Limits
 
-| 1. Limitation periods | Art. 1069 |
-|---|---|
-| 2. Interruption a. Grounds b. Effects | Art. 1070 Art. 1071 |
+### 1. Limitation periods Art. 1069
+
+### 2. Interruption
+
+- a. Grounds Art. 1070
+- b. Effects Art. 1071
 
 ## XIII. Cancellation
 
@@ -18444,6 +18415,4 @@ I. Encroachment on creditors’ rights
 
 <sup>1992</sup> 288 Annex No 37 2350, 1995 511. AS 1995 1328 Annex No 1]
 
-<sup>1982</sup> 1676 Annex No 6, 1988 640, 1989 504 Art. 33 No c, 1991 362 No II 51 857 Annex No 25 2611, 1992 1860 Art. 75 No 5 1986 Art. 36 para. 1, 1993 1410 Art. 92 No 4 1571 2080 Annex No 11, 1994 28, 1995 1469 Art. 59 No 3 1837 3517 No I 2, 
-
-<sup>1996</sup> 2588 Annex No 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Annex No c]
+<sup>1982</sup> 1676 Annex No 6, 1988 640, 1989 504 Art. 33 No c, 1991 362 No II 51 857 Annex No 25 2611, 1992 1860 Art. 75 No 5 1986 Art. 36 para. 1, 1993 1410 Art. 92 No 4 1571 2080 Annex No 11, 1994 28, 1995 1469 Art. 59 No 3 1837 3517 No I 2, 1996 2588 Annex No 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Annex No c] 
