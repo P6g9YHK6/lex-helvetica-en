@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [231.1](231.1%20Federal%20Act%20on%20Copyright%20and%20Related%20Rights%20%28Copyright%20Act%2C%20CopA%29.md) | Federal Act of 9 October 1992 on Copyright and Related Rights (Copyright Act, CopA) | CopA | 1993-07-01 | 2011-01-01 ([AS 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
+| [231.1](231.1%20Federal%20Act%20on%20Copyright%20and%20Related%20Rights%20%28Copyright%20Act%2C%20CopA%29.md) | Federal Act of 9 October 1992 on Copyright and Related Rights (Copyright Act, CopA) | CopA | 1993-07-01 | 2017-01-01 ([AS 2015 3631](https://fedlex.data.admin.ch/eli/oc/2015/609)) |
