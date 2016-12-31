@@ -3,8 +3,8 @@ sr: "272"
 title: "Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20160101/en"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20170101/en"
+version_date: "2017-01-01"
 type: "Federal act"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 ## (Civil Procedure Code, CPC)
 
-of 19 December 2008 (Status as of 1 May 2013) Please note: this translation does not yet include the amendments of 1.1.2017 Please note: this translation does not yet include the amendments of 1.1.2018
+of 19 December 2008 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -77,16 +77,23 @@ Court of sole cantonal instance
 - d. disputes under the Unfair Competition Act of 19 December 1986[^art_5-1] if the amount in dispute exceeds 30,000 francs or if the Confederation exercises its right to file an action;
 - e. disputes under the Nuclear Energy Public Liability Act of 18 March 1983[^art_5-2];
 - f. claims against the Confederation;
-- g. the designation of a special comptroller by virtue of Article 697b of the Code of Obligations[^art_5-3] (CO);
-- h. disputes under the Federal Act of 23 June 2006[^art_5-4] on Collective Capital Investment Schemes and the Stock Exchange Act of 24 March 1995[^art_5-5].
+- g. the designation of a special comptroller by virtue of Article 697b of the Code of Obligations (CO)[^art_5-3];
+- h.[^art_5-4] disputes under the Collective Investment Schemes Act of 23 June 2006[^art_5-5], the Stock Exchange Act of 24 March 1995[^art_5-6] and the Financial Market Infrastructure Act of 19 June 2015[^art_5-7].
+- i.[^art_5-8] disputes under the Coat of Arms Protection Act of 21 June 2013[^art_5-9], the Federal Act of 25 March 1954[^art_5-10] on the Protection of the Emblem and Name of the Red Cross and the Federal Act of 15 December 1961[^art_5-11] on the Protection of the Names and Emblems of the United Nations Organization and other Intergovernmental Organisations.
 
 <sup>2</sup> This court is also competent to order interim measures before an action is pending.
 
 [^art_5-1]: SR 241 
 [^art_5-2]: SR 732.44 
 [^art_5-3]: SR 220 
-[^art_5-4]: SR 951.31 
-[^art_5-5]: SR 954.1 
+[^art_5-4]: Amended by Annex No 3 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483). 
+[^art_5-5]: SR 951.31 
+[^art_5-6]: SR 954.1 
+[^art_5-7]: SR 958.1 
+[^art_5-8]: Inserted by Annex 3 No II 3 of the Coat of Arms Protection Act of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3679; BBl 2009 8533). 
+[^art_5-9]: SR 232.21 
+[^art_5-10]: SR 232.22 
+[^art_5-11]: SR 232.23 
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -96,7 +103,8 @@ Commercial Court
 
 <sup>2</sup> A dispute is considered commercial, if:
 
-- a. it concerns the commercial activity of at least one party; b. the decision is subject to an objection in civil matters to the Federal Supreme Court; and
+- a. it concerns the commercial activity of at least one party;
+- b. the decision is subject to an objection in civil matters to the Federal Supreme Court; and
 - c. the parties are registered in the Swiss Commercial Registry or in an equivalent foreign registry.
 
 <sup>3</sup> If only the defendant is registered in the Swiss Commercial Register or in an equivalent foreign register, but all the other conditions are met, the plaintiff may choose between the Commercial Court and the ordinary court.
@@ -147,7 +155,7 @@ Domicile and registered office
 - c. for actions against the Confederation: the Supreme Court of the Canton of Bern or the supreme court of the canton where the plaintiff's domicile, registered office or habitual residence is located;
 - d. for actions against a canton: a court in the canton's capital.
 
-<sup>2</sup> Domicile is determined in accordance with the Civil Code[^art_10-1] (CC). Article 24 CC does not apply.
+<sup>2</sup> Domicile is determined in accordance with the Civil Code (CC)[^art_10-1]. Article 24 CC does not apply.
 
 [^art_10-1]: SR 210 
 
@@ -173,8 +181,7 @@ Interim measures
 
 Unless the law provides otherwise, the following court has mandatory jurisdiction to order interim measures:
 
-- a. the court that has jurisdiction to decide the main action; or
-- b. the court at the place where the measure is to be enforced.
+- a. the court that has jurisdiction to decide the main action; or b. the court at the place where the measure is to be enforced.
 
 ### Art. 14 <a id="art-14"></a>
 
@@ -623,7 +630,7 @@ Effects of pendency
 
 <sup>1</sup> The pendency of an action has in particular the following effects:
 
-a the subject matter of the dispute may not be made pending elsewhere between the same parties.
+a the subject matter of the dispute may not be made pending elsewhere between the same parties;
 
 - b. the territorial jurisdiction of the court is maintained.
 
@@ -651,7 +658,7 @@ Capacity to take legal action
 
 <sup>2</sup> A person without capacity to act may act through his legal representative.
 
-<sup>3</sup> Provided a person without the capacity to act has the capacity to consent, he or she may
+<sup>3</sup> Provided a person without the capacity to act has the capacity to consent, he or she may:
 
 - a. independently exercise those rights conferred by virtue of his or her personality;
 - b. temporarily take the acts necessary in cases of imminent danger.
@@ -686,7 +693,7 @@ Inability to appear
 
 <sup>2</sup> The court shall notify the Adult and Child Protection Authority if protective measures are deemed necessary.[^art_69-1]
 
-[^art_69-1]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_69-1]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739, 2011 725; BBl 2006 7221, 2006 7001). 
 
 ### Chapter 3 Joinder of Parties
 
@@ -1070,7 +1077,7 @@ Allocation in the event of a settlement
 
 <sup>1</sup> If a case is settled in court, the costs are charged to the parties according to the terms of the settlement.
 
-<sup>2</sup> The costs are allocated according to Articles 106-108:
+<sup>2</sup> The costs are allocated according to Articles 106–108:
 
 a if the settlement does not provide for the allocation of costs; or
 
@@ -1292,21 +1299,26 @@ The proceedings shall be held in the official language of the canton in which th
 
 ## Section 2 Party Submissions
 
-### Art. 130 <a id="art-130"></a>
+### Art. 130[^art_130-1] <a id="art-130"></a>
 
 Form
 
 <sup>1</sup> Submissions must be filed with the court in the form of paper documents or electronically. They must be signed.
 
-<sup>2</sup> In the case of electronic transmission, the document containing the submission and its enclosures must be certified by the recognised electronic signature of the sender. The Federal Council shall determine the format for transmission.
+<sup>2</sup> In the case of electronic submission, the submission and its enclosures must bear a qualified electronic signature in accordance with the Federal Act of 18 March 2016[^art_130-2] on Electronic Signatures. The Federal Council shall regulate
 
-<sup>3</sup> The court may request that the electronically transmitted submission and its annexes be subsequently filed in paper form.
+- a. the format for submissions and their attachments;
+- b. the method of transmission;
+- c. the requirements for requesting the submission of documents in paper form in the event of technical problems.
+
+[^art_130-1]: Amended by Annex No II 5 of the Federal Act of 18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001). 
+[^art_130-2]: SR 943.03 
 
 ### Art. 131 <a id="art-131"></a>
 
 Number of copies
 
-Submissions and their annexes in paper form must be filed once for the court and once for each opposing party, failing which the court may set a period of grace or make the copies at the defaulting party's expense.
+Submissions and their attachments in paper form must be filed once for the court and once for each opposing party, failing which the court may set a period of grace or make the copies at the defaulting party's expense.
 
 ### Art. 132 <a id="art-132"></a>
 
@@ -1382,13 +1394,21 @@ Form
 
 <sup>4</sup> Other documents may be served by regular mail.
 
-### Art. 139 <a id="art-139"></a>
+### Art. 139[^art_139-1] <a id="art-139"></a>
 
 Electronic service
 
-<sup>1</sup> With the consent of the person concerned, service may be effected electronically.
+<sup>1</sup> With the consent of the person concerned, summonses, rulings and decisions may be served electronically. They must bear an electronic signature in accordance with the Federal Act of 18 March 2016[^art_139-2] on Electronic Signatures.
 
-<sup>2</sup> The Federal Council shall regulate the details.
+<sup>2</sup> The Federal Council regulates:
+
+- a. the signature to be used;
+- b. the format for summonses, rulings and decisions and their attachments;
+- c. the method of transmission;
+- d. the point in time at which the summons, ruling or decision is deemed to have been served.
+
+[^art_139-1]: Amended by Annex No II 5 of the Federal Act of 18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001). 
+[^art_139-2]: SR 943.03 
 
 ### Art. 140 <a id="art-140"></a>
 
@@ -1428,9 +1448,11 @@ Compliance
 
 <sup>1</sup> Submissions must be filed no later than the last day of the limitation period, either by filing with the court or by handing over to Swiss Post or a diplomatic mission or consular office of Switzerland for forwarding on to the court.
 
-<sup>2</sup> In case of electronic transmission, the deadline is met if the host system at the official electronic address of the court confirms the receipt no later than on the last day of the limitation period.
+<sup>2</sup> In case of electronic submission, the relevant time for compliance with a deadline is that at which the receipt is issued that confirms that all the steps have been completed that the party must carry out for transmission.[^art_143-1]
 
 <sup>3</sup> Payment to the court is made within the deadline if the funds are handed over to Swiss Post in favour of the court or debited from a postal or bank account in Switzerland no later than on the last day of the limitation period.
+
+[^art_143-1]: Amended by Annex No II 5 of the Federal Act of 18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001). 
 
 ### Art. 144 <a id="art-144"></a>
 
@@ -1527,7 +1549,7 @@ Taking of evidence ex officio
 
 <sup>1</sup> The court takes evidence ex officio whenever it must ascertain the facts ex officio.
 
-<sup>2</sup> It may take evidence ex officio if serious doubts exist as to the truth of an undisputed fact.
+<sup>2</sup> It may take evidence ex officio if serious doubts exist as to the truth of an undisput- ed fact.
 
 #### Art. 154 <a id="art-154"></a>
 
@@ -1584,7 +1606,8 @@ Duty to cooperate
 
 <sup>1</sup> Parties and third parties have a duty to cooperate in the taking of evidence. In particular, they have the duty:
 
-- a. to make a truthful deposition as a party or a witness; b.[^art_160-1] to produce the physical records, with the exception of documents forming correspondence between a party or a third party and a lawyer who is entitled to act as a professional representative, or with a patent attorney as defined in Article 2 of the Patent Attorney Act of 20 March 2009[^art_160-2]
+- a. to make a truthful deposition as a party or a witness;
+- b.[^art_160-1] to produce the physical records, with the exception of documents forming correspondence between a party or a third party and a lawyer who is entitled to act as a professional representative, or with a patent attorney as defined in Article 2 of the Patent Attorney Act of 20 March 2009[^art_160-2]
 - c. to allow an examination of their person or property by an expert.
 
 <sup>2</sup> The court has free discretion to decide on the duty of minors to cooperate.[^art_160-3] It shall take account of the child's welfare.
@@ -1593,7 +1616,7 @@ Duty to cooperate
 
 [^art_160-1]: Amended by No I 4 of the Federal Act of 28 Sept. 2012 on the Amendment of Procedural Provisions on Lawyers' Professional Secrecy, in force since 1 May 2013 (AS 2013 847; BBl 2011 8181). 
 [^art_160-2]: SR 935.62 
-[^art_160-3]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_160-3]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739, 2011 725; BBl 2006 7221, 2006 7001). 
 
 ### Art. 161 <a id="art-161"></a>
 
@@ -1648,7 +1671,7 @@ Absolute right to refuse
 
 <sup>3</sup> Step-siblings are deemed equivalent to siblings.
 
-[^art_165-1]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_165-1]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739, 2011 725; BBl 2006 7221, 2006 7001). 
 
 ### Art. 166 <a id="art-166"></a>
 
@@ -1656,17 +1679,18 @@ Limited right to refuse
 
 <sup>1</sup> Any third party may refuse to cooperate:
 
-- a. in establishing facts that would expose him or her or a close associate as defined in Article 165 to criminal prosecution or civil liability;
-- b. to the extent that the revelation of a secret would be punishable by virtue of Article 321 SCC[^art_166-1]; auditors excepted; however, with the exception of lawyers and clerics, third parties must cooperate if they are subject to a disclosure duty or if they have been released from duty of secrecy, unless they show credibly that the interest in keeping the secret takes precedence over the interest in finding the truth;
+- a. in establishing facts that would expose him or her or a close associate as defined in Article 165 to criminal prosecution or civil liability; b. to the extent that the revelation of a secret would be punishable by virtue of Article 321 SCC[^art_166-1]; auditors excepted; however, with the exception of lawyers and clerics, third parties must cooperate if they are subject to a disclosure duty or if they have been released from duty of secrecy, unless they show credibly that the interest in keeping the secret takes precedence over the interest in finding the truth;
 - c. in establishing facts that have been confided in him or her in his or her official capacity as public official as defined in Article 110 paragraph 3[^art_166-2] SCC or as a member of a public authority, or facts that have come to his or her attention in exercising his or her office; he or she must cooperate if he or she is subject to a disclosure duty or if he or she has been authorised to testify by his or her superior authority;
-- d. when asked to testify as an ombudsperson or mediator on facts that have come to his or her attention in the course of his or her activities; e. when asked in his or her capacity as professional or auxiliary person engaged in the publication of information in the editorial part of a periodical to reveal the identity of the author or the content or source of his or her information.
+- d.[^art_166-3] when asked to testify as an ombudsperson, marriage or family counsellor or mediator on facts that have come to his or her attention in the course of his or her activities;
+- e. when asked in his or her capacity as professional or auxiliary person engaged in the publication of information in the editorial part of a periodical to reveal the identity of the author or the content or source of his or her information.
 
 <sup>2</sup> The confidants of other legally protected secrets may refuse to cooperate if they show credibly that the interest in keeping the secret outweighs the interest in establishing the truth.
 
 <sup>3</sup> The special provisions of social security law concerning the disclosure of data are reserved.
 
 [^art_166-1]: SR 311.0 
-[^art_166-2]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA ‒ SR 171.10). 
+[^art_166-2]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10). 
+[^art_166-3]: Amended by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ### Art. 167 <a id="art-167"></a>
 
@@ -1965,9 +1989,12 @@ Conciliation proceedings are not held:
 
 - a. in summary proceedings;
 - b. in proceedings on civil status;
+
+b<sup>bis</sup>.[^art_198-1] in proceedings on child maintenance and other child-related issues if a parent has requested the child protection authority to intervene before the proceedings (Art. 298b and 298d CC[^art_198-2]);
+
 - c. in divorce proceedings;
 - d. in proceedings for the dissolution of a registered partnership;
-- e. for the following actions arising from the DEBA[^art_198-1]: 1. action for release from a debt (Art. 83 para. 2 DEBA)
+- e. for the following actions arising from the DEBA[^art_198-3]: 1. action for release from a debt (Art. 83 para. 2 DEBA),
 - 2. action for a declaratory judgment (Art. 85a DEBA),
 - 3. third party action (Art. 106-109 DEBA),
 - 4. action for participation (Art. 111 DEBA),
@@ -1979,7 +2006,9 @@ Conciliation proceedings are not held:
 - g. for principal intervention, counterclaim and third party actions;
 - h. if the court has set a deadline for filing the action.
 
-[^art_198-1]: SR 281.1 
+[^art_198-1]: Inserted by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_198-2]: SR 210 
+[^art_198-3]: SR 281.1 
 
 #### Art. 199 <a id="art-199"></a>
 
@@ -2069,7 +2098,7 @@ Default
 
 <sup>1</sup> If the plaintiff is in default, the application for conciliation is deemed to have been withdrawn; the proceedings shall be dismissed as groundless.
 
-<sup>2</sup> If the defendant is in default, the conciliation authority shall proceed as if no agreement has been achieved (Art. 209-212).
+<sup>2</sup> If the defendant is in default, the conciliation authority shall proceed as if no agreement has been achieved (Art. 209–212).
 
 <sup>3</sup> If both parties are in default, the proceedings shall be dismissed as groundless.
 
@@ -2110,7 +2139,8 @@ Authorisation to proceed
 - b. the plaintiff's prayers for relief, a description of the matter in dispute, and any counterclaim;
 - c. the date of the initiation of the conciliation proceedings;
 - d. the decision on the costs of the conciliation proceedings;
-- e. the date of the authorisation to proceed; f. the seal of the conciliation authority.
+- e. the date of the authorisation to proceed;
+- f. the seal of the conciliation authority.
 
 <sup>3</sup> The plaintiff is entitled to file the action in court within three months of authorisation to proceed being granted.
 
@@ -2203,11 +2233,14 @@ Costs of mediation
 
 <sup>1</sup> The parties shall bear the costs of mediation.
 
-<sup>2</sup> In non-financial matters of child law, the parties are entitled to cost-free mediation if:
+<sup>2</sup> In matters of child law, the parties are entitled to cost-free mediation if:[^art_218-1]
 
-- a. they do not have the necessary financial resources; and b. the court recommends mediation.
+- a. they do not have the necessary financial resources; and
+- b. the court recommends mediation.
 
 <sup>3</sup> Cantonal law may provide for further exemptions from costs.
+
+[^art_218-1]: Amended by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ### Title 3 Ordinary Proceedings Chapter 1 Scope of Application 
 
@@ -2469,8 +2502,8 @@ Scope of application
 
 <sup>2</sup> They apply regardless of the amount in dispute to:
 
-- a. disputes under the Gender Equality Act of 24 Mach 1995[^art_243-1];
-- b. disputes concerning violence, threats or stalking under Article 28b Civil Code[^art_243-2];
+- a. disputes under the Gender Equality Act of 24 March 1995[^art_243-1];
+- b. disputes concerning violence, threats or stalking under Article 28b CC[^art_243-2];
 - c. disputes concerning the tenancy and lease of residential and business property or the lease of agricultural property if they concern the deposit of rent, protection against abusive rent, protection against termination, or the extension of the rental relationship;
 - d. disputes concerning the right of access to personal data provided by the Federal Act of 19 June 1992[^art_243-3] on Data Protection;
 - e. disputes concerning the Participation Act of 17 December 1993[^art_243-4];
@@ -2529,7 +2562,7 @@ Establishment of facts
 <sup>2</sup> In the following cases, the court shall establish the facts ex officio:
 
 - a. in matters under Article 243 paragraph 2;
-- b. if the value in dispute does not exceed 30,000 francs: 1. in other disputes concerning the tenancy and lease of residential and business property or the lease of agricultural property;
+- b. if the value in dispute does not exceed 30,000 francs: 1. in other disputes concerning the tenancy and lease of residential and business property or the lease of agricultural property,
 - 2. in other employment law disputes.
 
 ### Title 5 Summary Proceedings Chapter 1 Scope of Application 
@@ -2552,29 +2585,31 @@ Civil Code
 
 Summary proceedings may be brought in particular in the following cases:
 
-- a.[^art_249-1] Law of persons: 1. fixing a time limit for legal transactions by minors or persons subject to a general deputyship (Art. 19a CC)
+- a.[^art_249-1] Law of persons: 1. fixing a time limit for legal transactions by minors or persons subject to a general deputyship (Art. 19a CC[^art_249-2]),
 - 2. right of reply (Art. 28l CC),
-- 2. declaration of presumed death (Art. 35–38 CC),
-- 3. rectification of the civil status registry (Art. 42 CC);
-- b. …[^art_249-2]
+- 3. declaration of presumed death (Art. 35–38 CC),
+- 4. rectification of the civil status registry (Art. 42 CC);
+- b.[^art_249-3] …
 - c. Law of succession: 1. acceptance of an oral will (Art. 507 CC),
 - 2. provision of security when inheriting from a person presumed dead (Art. 546 CC),
 - 3. deferring the division of the estate and ordering measures to secure the claims of the co-heirs towards an insolvent heir (Art. 604 para. 2 and 3 CC);
 - d. Property law: 1. measures to preserve the value and the serviceability of an object in joint property (Art. 647 para. 2 no. 1 CC),
 - 2. registration of real titles in case of extraordinary adverse possession (Art. 662 CC),
-- 3. dismissal of an objection to the disposal of a condominium unit (Art. 712c para. 3 CC), 4. appointment and removal of the condominium administrator (Art. 712q and 712r CC),
+- 3. dismissal of an objection to the disposal of a condominium unit (Art. 712c para. 3 CC),
+- 4. appointment and removal of the condominium administrator (Art. 712q and 712r CC),
 - 5. provisional registration of statutory mortgages (Art. 712i, 712d, 779k and 837–839 CC),
 - 6. setting a deadline to provide security and order the dispossession in case of usufruct (Art. 760 and 762 CC),
 - 7. ordering the liquidation of debts in a usufructuary estate (Art. 766 CC),
 - 8. measures in favour of the creditor to protect the value of the real estate security interest (Art. 808 para. 1 and 2 and Art. 809–811 CC),
-- 9.[^art_249-3] appointing an authorised agent on the issue of a mortgage certificate (Art. 850 para. 3 CC),
-- 10.[^art_249-4] cancellation of a mortgage certificate (Art. 856 and 865 CC),
+- 9.[^art_249-4] appointing an authorised agent on the issue of a mortgage certificate (Art. 850 para. 3 CC),
+- 10.[^art_249-5] cancellation of a mortgage certificate (Art. 856 and 865 CC),
 - 11. noting of restrictions on powers of disposal and provisional entries in disputed cases (Art. 960 para. 1 sec. 1, 961 para. 1 sec. 1 and 966 para. 2 CC).
 
-[^art_249-1]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
-[^art_249-2]: Repealed by Annex 2 No 3, with effect from 1 Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
-[^art_249-3]: Amended in accordance with No II 3 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificate and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
+[^art_249-1]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739, 2011 725; BBl 2006 7221, 2006 7001). 
+[^art_249-2]: SR 210 
+[^art_249-3]: Repealed by Annex 2 No 3, with effect from 1 Jan. 2013 (AS 2010 1739, 2011 725; BBl 2006 7221, 2006 7001). 
 [^art_249-4]: Amended in accordance with No II 3 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificate and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
+[^art_249-5]: Amended in accordance with No II 3 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificate and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
 
 #### Art. 250 <a id="art-250"></a>
 
@@ -2590,8 +2625,7 @@ Summary proceedings may be brought in particular in the following cases:
 - 6. deposit of an amount in dispute (Art. 168 para. 1 CO);
 - b. Specific contracts: 1. designation of an expert to verify the calculation of the profit share or commissions (Art. 322a para. 2 and 322c para. 2 CO),
 - 2. setting a deadline to provide security in the event that a salary is at risk (Art. 337a CO),
-- 3. setting a time limit in the case of non-contractual performance of work (Art. 366 para. 2 CO),
-- 4. appointment of an expert to inspect the work (Art. 367 CO),
+- 3. setting a time limit in the case of non-contractual performance of work (Art. 366 para. 2 CO), 4. appointment of an expert to inspect the work (Art. 367 CO),
 - 5. setting a time limit for the publication of a new edition of a literary or artistic work (Art. 383 para. 3 CO),
 - 6. return of an object held by an official receiver (Art. 480 CO),
 - 7. assessing the extent of cover by pledge in the case of joint and several surety (Art. 496 para. 2 CO),
@@ -2605,7 +2639,7 @@ c. Company law: 1. provisional withdrawal of the authority to represent (Art 565
 - 4. sale at an overall sale price and modalities of sale of immovable property (Art. 585 para. 3 and 619 CO),
 - 5. appointment of an expert to verify the profit and loss account and the balance sheet of the limited partnership (Art. 600 para. 3 CO),
 - 6. allowing a period of time in the case of insufficient number of members or lack of corporate bodies (Art. 731b, 819 and 908 CO),
-- 7. disclosure of information to shareholders and creditors of a company limited by shares, the members of a limited liability company and members of a cooperative (Art. 697 para. 4, 697h para. 2, 802 para. 4 and 857 para. 3 CO),
+- 7. disclosure of information to shareholders and creditors of a company limited by shares, the members of a limited liability company and members of a cooperative (Art. 697 para. 4, 697h para. 2[^art_250-3], 802 para. 4 and 857 para. 3 CO),
 - 8. special audit of a company limited by shares (Art. 697a to 697g CO),
 - 9. convening a general meeting of the shareholders of a company limited by shares or the members of a cooperative, putting an item on the agenda and calling the assembly of the members of a limited liability company (Art. 699 para. 4, 805 para. 5 sec. 2 and 881 para. 3 CO),
 - 10. designation of a representative of the company or the cooperative in the event of a resolution of the general meeting being challenged by the management (Art. 706a para. 2, 808c and 891 para. 1 CO),
@@ -2613,13 +2647,16 @@ c. Company law: 1. provisional withdrawal of the authority to represent (Art 565
 - 12. deposit of amounts of claims in case of liquidation (Art. 744, 770, 826 para. 2 and 913 CO),
 - 13. removal of the directors and auditors of a cooperative (Art. 890 para. 2 CO);
 
-d. Securities law: 1. cancellation of securities (Art. 981 CO), 2. prohibition of paying a bill of exchange and deposit of the amount payable under the bill (Art. 1072 CO),
+d. Securities law:
 
+- 1. cancellation of securities (Art. 981 CO),
+- 2. prohibition of paying a bill of exchange and deposit of the amount payable under the bill (Art. 1072 CO),
 - 3. lapse of the authority conferred by the creditors meeting on the representative of the community of creditors (Art. 1162 para. 4 CO),
 - 4. convening a creditors meeting on the application by the bond creditors (Art. 1165 para. 3 and 4 CO).
 
 [^art_250-1]: SR 220 
 [^art_250-2]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA – SR 171.10). 
+[^art_250-3]: This article has been repealed. See now: Art. 958e para. 2 CO. 
 
 #### Art. 251 <a id="art-251"></a>
 
@@ -2798,9 +2835,10 @@ Modification and revocation
 
 Reservation
 
-The following provisions are reserved: a. the provisions of the DEBA[^art_269-1] on protective measures when enforcing monetary claims;
+The following provisions are reserved:
 
-- b. the provisions of the Civil Code[^art_269-2] on protective measures in succession;
+- a. the provisions of the DEBA[^art_269-1] on protective measures when enforcing monetary claims;
+- b. the provisions of the CC[^art_269-2] on protective measures in succession;
 - c. the provisions of the Patents Act of 25 June 1954[^art_269-3] on the action relating to the granting of a licence.
 
 [^art_269-1]: SR 281.1 
@@ -2832,8 +2870,7 @@ Subject to Articles 272 and 273, summary procedure applies to measures for prote
 - b. the extension of a spouse's power to represent the marital union (Art. 166 para. 2 sec. 1 CC);
 - c. the authorisation of a spouse to dispose of the family home (Art. 169 para. 2 CC);
 - d. the duty of a spouse to provide information on his or her income, assets and debts (Art. 170 para. 2 CC);
-- e. the separation of property and the reinstatement of the prior property regime (Art. 185, 187 para. 2, 189 and 191 CC);
-- f. the obligation of spouses to cooperate in drawing up an inventory (Art. 195a CC);
+- e. the separation of property and the reinstatement of the prior property regime (Art. 185, 187 para. 2, 189 and 191 CC); f. the obligation of spouses to cooperate in drawing up an inventory (Art. 195a CC);
 - g. the determination of payment deadlines and the provision of security between the spouses outside proceedings on the division of the marital property (Art. 203 para. 2, 218, 235 para. 2 and 250 para. 2 CC);
 - h. the spouse's consent to the renunciation or acceptance of an inheritance (Art. 230 para. 2 CC);
 - i. directions to debtors and the provision of security for post-matrimonial maintenance outside proceedings on post-matrimonial maintenance (Art. 132 CC).
@@ -2910,33 +2947,43 @@ Approval of the agreement
 
 Agreement on occupational pension benefits
 
-<sup>1</sup> The court shall approve an agreement on the division of the withdrawal benefits from the occupational pension fund provided:
+<sup>1</sup> The court shall approve an agreement on the equitable division of claims to the occupational pensions provided:[^art_280-1]
 
-- a. the spouses have agreed on the shares and the modalities of the division;
-- b. the occupational pension schemes concerned confirm the amount of the entitlements and that the agreement is practicable;
+- a.[^art_280-2] the spouses have agreed on the equitable division and its modalities;
+- b.[^art_280-3] the spouses provide confirmation from the occupational pension schemes concerned on the practicability of the arrangement and of the amount of the entitlements or pensions;
 - c. the court is persuaded that the agreement conforms to the law.
 
 <sup>2</sup> The court shall inform the pension schemes concerned about the relevant parts of the final decision, including the details required in order to transfer of the agreed amounts. The decision is binding on the pension schemes.
 
-<sup>3</sup> If the agreement provides for one of the spouses to wholly or partly renounce his or her entitlement, the court shall examine ex officio whether the renouncing spouse is guaranteed equivalent financial security for age or invalidity through other means.
+<sup>3</sup> If the spouses agree not to divide their pensions equally or if they decline to divide their pensions, the court shall examine ex officio whether appropriate financial security for age or invalidity remains guaranteed.[^art_280-4]
+
+[^art_280-1]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_280-2]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_280-3]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_280-4]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
 
 ### Art. 281 <a id="art-281"></a>
 
-Failure to agree on the division of withdrawal benefits
+Failure to agree on an equitable division of pensions[^art_281-1]
 
-<sup>1</sup> In the absence of an agreement, and if the relevant withdrawal benefits have been determined, the court shall decide on the apportionment of the shares according to the provisions of the Civil Code[^art_281-1] (Art. 122 and 123 CC in conjunction with Art. 22 and 22a of the Vested Benefits Act of 17 December 1993[^art_281-2]), determine the amount to be transferred and set a deadline for the pension funds concerned to confirm the practicability of the planned arrangement.
+<sup>1</sup> In the absence of an agreement, and if the relevant entitlements and pensions have been determined, the court shall decide on the apportionment of the shares according to the provisions of the CC[^art_281-2] and the Vested Benefits Act of 17 December 1993[^art_281-3] (VBA) (Art. 122 and 123 CC in conjunction with Art. 22–22f VBA), determine the amount to be transferred and set a deadline for the pension funds concerned to confirm the practicability of the planned arrangement.[^art_281-4]
 
 <sup>2</sup> Article 280 paragraph 2 applies by analogy.
 
-<sup>3</sup> In the other cases, after the final decision on the apportionment of the shares, the court shall refer the matter to the competent court under the Vested Benefits Act of 17 December 1993, advising it in particular of:
+<sup>3</sup> In other cases in which no agreement is reached, after the final decision on the apportionment of the shares, the court shall refer the matter to the competent court under the VBA, advising it in particular of:[^art_281-5]
 
 - a. the decision on the apportionment of the shares;
 - b. the date of marriage and the date of divorce;
-- c. the pension funds against which the spouses are likely to have entitlements;
-- d. the amount of the spouses' entitlements that these funds have reported.
+- c.[^art_281-6] the pension funds against which the spouses are likely to have entitlements, and the amount of these entitlements;
+- d.[^art_281-7] the occupational pension funds that pay the spouses pensions, the amount of those pensions and the shares of the pensions paid.
 
-[^art_281-1]: SR 210 
-[^art_281-2]: SR 831.42 
+[^art_281-1]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_281-2]: SR 210 
+[^art_281-3]: SR 831.42 
+[^art_281-4]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_281-5]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_281-6]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_281-7]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
 
 ### Art. 282 <a id="art-282"></a>
 
@@ -2959,17 +3006,22 @@ Unity of decision
 
 <sup>2</sup> Where there is good cause, the division of the marital property may be referred to separate proceedings.
 
+<sup>3</sup> The equitable division of claims to occupational pension assets may be referred in their entirety to separate proceedings if claims to pension assets abroad are involved and a decision can be obtained in the state concerned on their equitable division. The court may suspend the separate proceedings until the foreign decision has been taken; it may already determine the shares on division.[^art_283-1]
+
+[^art_283-1]: Inserted by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+
 ### Art. 284 <a id="art-284"></a>
 
 Adjusting the binding effects of divorce
 
-<sup>1</sup> The conditions and the material jurisdiction for adjusting a decision are governed by Articles 129 and 134 CC[^art_284-1].
+<sup>1</sup> The conditions and the material jurisdiction for adjusting a decision are governed by Articles 124e paragraph 2, 129 and 134 CC[^art_284-1].[^art_284-2]
 
-<sup>2</sup> Non-contentious modifications may be agreed in a simple written agreement, subject to the provisions of the Civil Code concerning matters relating to children (Art. 134 para. 3 CC).
+<sup>2</sup> Non-contentious modifications may be agreed in a simple written agreement, subject to the provisions of the CC concerning matters relating to children (Art. 134 para. 3 CC).
 
 <sup>3</sup> The provisions on the divorce action apply by analogy to the proceedings for contentious modifications.
 
-[^art_284-1]: SR 210 
+[^art_284-1]: SR 210
+[^art_284-2]: Amended by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
 
 ## Section 2 Divorce at Joint Request
 
@@ -3000,10 +3052,10 @@ Submission in the case of partial agreement
 
 Hearing of the parties
 
-If the submission is complete, the court shall summon the parties to a hearing. The conduct of the hearing is governed by the provisions of the Civil Code[^art_287-2].
+If the submission is complete, the court shall summon the parties to a hearing. The conduct of the hearing is governed by the provisions of the CC[^art_287-2].
 
 [^art_287-1]: Amended in accordance with No II of the Federal Act of 25 Sept. 2009 (Period for reflection in Divorce Proceedings on Joint Application), in force since 1 Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975). 
-[^art_287-2]: SR 210 
+[^art_287-2]: SR 210
 
 ### Art. 288 <a id="art-288"></a>
 
@@ -3039,7 +3091,7 @@ An action for divorce may be filed without a written statement of the grounds. I
 - e. the necessary documents;
 - f. the date and signatures.
 
-[^art_290-1]: SR 210 
+[^art_290-1]: SR 210
 
 ### Art. 291 <a id="art-291"></a>
 
@@ -3055,8 +3107,9 @@ Conciliation hearing
 
 Change to divorce at joint request
 
-<sup>1</sup> The proceedings shall continue according to the provisions on divorce at joint request if the spouses: a. have been separated for less than two years at the time the case becomes pending; and
+<sup>1</sup> The proceedings shall continue according to the provisions on divorce at joint request if the spouses:
 
+- a. have been separated for less than two years at the time the case becomes pending; and
 - b. agree to the divorce.
 
 <sup>2</sup> If the grounds for divorce claimed are established, no change to proceedings for divorce at joint request is made.
@@ -3093,8 +3146,6 @@ Principles of ex-officio investigation and assessment
 
 <sup>3</sup> The court decides without being bound by the requests of the parties.
 
-### Chapter 2 Proceedings in Marital law
-
 #### Art. 297 <a id="art-297"></a>
 
 Hearing of the parents and mediation
@@ -3121,25 +3172,37 @@ Appointing a representative for the child
 
 <sup>2</sup> The court shall consider appointing a representative in particular if:
 
-- a. the parents submit different prayers for relief regarding allocation of custody or care or other important questions concerning their personal relations with the child;
-- b.[^art_299-1] the child protection authority or one of the parents so requests;
-- c. based on hearing with the parents or the child or based on other reasons, the court:
-- 1. has serious doubts about the parents' joint applications relating to the allocation of custody or care or the manner in which the personal relations should be dealt with, or
+- a.[^art_299-1] the parents submit different applications regarding: 1. allocation of parental responsibility,
+- 2. allocation of residence,
+- 3. important questions concerning their personal relations with the child,
+- 4. sharing responsibilities for care,
+- 5. maintenance payments;
+- b.[^art_299-2] the child protection authority or one of the parents so requests;
+- c. based on hearing with the parents or the child or based on other reasons, the court:[^art_299-3]
+- 1.[^art_299-4] has serious doubts about the parents' joint applications relating to the issues listed under letter a, or
 - 2. is considering ordering measures for the protection of the child.
 
 <sup>3</sup> If the child with the capacity to consent so requests, a representative must be appointed. The child may challenge the rejection of his or her request by filing an objection.
 
-[^art_299-1]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_299-1]: Amended by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_299-2]: Amended by Annex 2 No 3, in force since 1 Jan. 2013 (AS 2010 1739, 2011 725; BBl 2006 7221, 2006 7001). 
+[^art_299-3]: Amended by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_299-4]: Amended by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
 
-#### Art. 300 <a id="art-300"></a>
+#### Art. 300[^art_300-1] <a id="art-300"></a>
 
 Competence of the representative
 
 The child's representative may file applications and appellate remedies to the extent they concern:
 
-- a. the allocation of the custody or care;
-- b. important questions of personal relations;
-- c. measures for the protection of the child.
+- a. the allocation of the parental responsibility;
+- b. the allocation of residence;
+- c. important questions of personal relations;
+- d. sharing responsibilities for care;
+- e. maintenance payments;
+- f. measures for the protection of the child.
+
+[^art_300-1]: Amended by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 #### Art. 301 <a id="art-301"></a>
 
@@ -3147,29 +3210,55 @@ Notice of the decision
 
 Notice is the decision is given:
 
-- a. to the parents; b. to the child, if he or she is at least 14 years old;
-- c. to the welfare agent, if any, to the extent the decision concerns the allocation of custody or care or important questions of personal relations or measures for the protection of the child.
+- a. to the parents;
+- b. to the child, if he or she is at least 14 years old;
+- c.[^art_301-1] to the welfare agent, if any, to the extent the decision concerns the following issues:
+- 1. the allocation of the parental responsibility,
+- 2. the allocation of residence,
+- 3. important questions of personal relations,
+- 4. sharing responsibilities for care,
+- 5. maintenance payments, 6. measures for the protection of the child.
 
-### Chapter 3 Summary Procedure
+[^art_301-1]: Amended by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+
+#### Art. 301a[^art_301a-1] <a id="art-301a"></a>
+
+Maintenance payments
+
+If maintenance payments are agreed in a maintenance agreement or in the decision, the agreement or decision must indicate:
+
+- a. the income and assets of each parent on which the agreement or decision is based;
+- b. the amount determined for each child;
+- c. any shortfall in the amount to cover the reasonable maintenance of each child;
+- d. whether and to what extent the maintenance payments are modified to reflect changes in living costs.
+
+[^art_301a-1]: Inserted by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+
+### Chapter 2 Summary Procedure: Scope of Application[^chapter_2_summary_procedure_scope_of_app-1]
+
+[^chapter_2_summary_procedure_scope_of_app-1]: Amended by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 #### Art. 302 <a id="art-302"></a>
 
-Scope of application
+…[^art_302-1]
 
 <sup>1</sup> Summary procedure applies in particular in the case of:
 
-- a. decisions under the Hague Convention of 25 October 1980[^art_302-1] on the Civil Aspects of International Child Abduction and under the European Convention of 20 May 1980[^art_302-2] on Recognition and Enforcement of Decisions concerning Custody of Children and on Restoration of Custody of Children;
-- b. the payment of an special financial contribution to cover unforeseen extraordinary needs of the child (Art. 286 para. 3 CC[^art_302-3]);
+- a. decisions under the Hague Convention of 25 October 1980[^art_302-2] on the Civil Aspects of International Child Abduction and under the European Convention of 20 May 1980[^art_302-3] on Recognition and Enforcement of Decisions concerning Custody of Children and on Restoration of Custody of Children;
+- b. the payment of an special financial contribution to cover unforeseen extraordinary needs of the child (Art. 286 para. 3 CC[^art_302-4]);
 - c. notice to debtors and the provision of security for child support outside proceedings on the parents' maintenance obligations (Art. 291 and 292 CC).
 
-<sup>2</sup> The provisions of the Federal Act of 21 December 2007[^art_302-4] on International Child Abduction and the Hague Conventions on the Protection of Children and Adults are reserved.
+<sup>2</sup> The provisions of the Federal Act of 21 December 2007[^art_302-5] on International Child Abduction and the Hague Conventions on the Protection of Children and Adults are reserved.
 
-[^art_302-1]: SR 0.211.230.02 
-[^art_302-2]: SR 0.211.230.01 
-[^art_302-3]: SR 210 
-[^art_302-4]: SR 211.222.32 
+[^art_302-1]: Repealed by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), with effect from 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_302-2]: SR 0.211.230.02
+[^art_302-3]: SR 0.211.230.01
+[^art_302-4]: SR 210
+[^art_302-5]: SR 211.222.32
 
-### Chapter 4 Maintenance and Paternity Actions
+### Chapter 3 Maintenance and Paternity Actions[^chapter_3_maintenance_and_paternity_acti-1]
+
+[^chapter_3_maintenance_and_paternity_acti-1]: Amended by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 #### Art. 303 <a id="art-303"></a>
 
@@ -3186,7 +3275,11 @@ Interim measures
 
 Jurisdiction
 
-The court that has jurisdiction to decide the paternity action shall also decide on the deposit, the advance payment, the disbursement of deposited amounts and the refund of advances.
+<sup>1</sup> The court that has jurisdiction to decide the paternity action shall also decide on the deposit, the advance payment, the disbursement of deposited amounts and the refund of advances.
+
+<sup>2</sup> In the case of an action for maintenance, the court shall also decide on parental responsibility and other child-related issues.[^art_304-1]
+
+[^art_304-1]: Inserted by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ### Title 8 Proceedings relating to Same-Sex Partnerships Chapter 1 Summary Procedure 
 
@@ -3196,16 +3289,15 @@ Scope of application
 
 Summary procedure applies to:
 
-- a. the determination of monetary contributions to the maintenance of the partnership and the notice to debtors (Art. 13 para. 2 and 3 of the Same-Sex Partnerships Act of 18 June 2004[^art_305-1], SSPA);
-- b. the authorisation of a partner to dispose of the common home (Art. 14 para. 2 SSPA);
-- c. the expansion and revocation of a partner's power to represent the partnership (Art. 15 para. 2 lt. a and para. 4 SSPA);
-- d. the obligation of a partner to provide information on his or her income, assets and debts (Art. 16 para. 2 SSPA);
-- e. the determination, adjustment or cancellation of monetary contributions and the regulation of the use of the home and the household effects (Art. 17 para. 2 and 4 SSPA);
-- f. the obligation of the partners to cooperate in taking an inventory (Art. 20 para. 1 SSPA);
-- g. the restriction of a partner's power to dispose of certain assets (Art. 22 para. 1 SSPA);
+- a. the determination of monetary contributions to the maintenance of the partnership and the notice to debtors (Art. 13 para. 2 and 3 of the Same-Sex Partnerships Act of 18 June 2004[^art_305-1], SSPA),
+- b. the authorisation of a partner to dispose of the common home (Art. 14 para. 2 SSPA),
+- c. the expansion and revocation of a partner's power to represent the partnership (Art. 15 para. 2 lt. a and para. 4 SSPA),
+- d. the obligation of a partner to provide information on his or her income, assets and debts (Art. 16 para. 2 SSPA), e. the determination, adjustment or cancellation of monetary contributions and the regulation of the use of the home and the household effects (Art. 17 para. 2 and 4 SSPA),
+- f. the obligation of the partners to cooperate in taking an inventory (Art. 20 para. 1 SSPA),
+- g. the restriction of a partner's power to dispose of certain assets (Art. 22 para. 1 SSPA),
 - h. the granting of deadlines for the repayment of debts between the partners (Art. 23 para. 1 SSPA).
 
-[^art_305-1]: SR 211.231 
+[^art_305-1]: SR 211.231
 
 #### Art. 306 <a id="art-306"></a>
 
@@ -3241,15 +3333,15 @@ Exceptions
 An appeal is not admissible:
 
 - a. against decisions of the enforcement court;
-- b. in the following matters under the DEBA[^art_309-1]: 1. revocation of the stay of enforcement (Art. 57d DEBA);
-- 2. admission of a time-barred objection (Art. 77 para. 3 DEBA);
-- 3. clearance to proceed (Art. 80–84 DEBA);
-- 4. revocation or suspension of the debt enforcement proceedings (Art. 85 DEBA);
-- 5. admission of the objection in the collection of bills of exchange (Art. 181 DEBA);
+- b. in the following matters under the DEBA[^art_309-1]: 1. revocation of the stay of enforcement (Art. 57d DEBA),
+- 2. admission of a time-barred objection (Art. 77 para. 3 DEBA),
+- 3. clearance to proceed (Art. 80–84 DEBA),
+- 4. revocation or suspension of the debt enforcement proceedings (Art. 85 DEBA),
+- 5. admission of the objection in the collection of bills of exchange (Art. 181 DEBA),
 - 6.[^art_309-2] attachment (Art. 272 and 278 DEBA);
 - 7.[^art_309-3] decisions falling under the jurisdiction of the bankruptcy or composition court under the DEBA.
 
-[^art_309-1]: SR 281.1 
+[^art_309-1]: SR 281.1
 [^art_309-2]: Amended in accordance with Art. 3 No 1 of the Federal Decree of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
 [^art_309-3]: Inserted by Art. 3 No 1 of the Federal Decree of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
 
@@ -3289,8 +3381,7 @@ Cross appeal
 <sup>2</sup> The cross appeal lapses if:
 
 - a. the appellate court declares the principal appeal inadmissible;
-- b. the principal appeal is dismissed because it is obviously unfounded;
-- c. the principal appeal is withdrawn before the beginning of deliberations.
+- b. the principal appeal is dismissed because it is obviously unfounded; c. the principal appeal is withdrawn before the beginning of deliberations.
 
 ### Art. 314 <a id="art-314"></a>
 
@@ -3351,7 +3442,7 @@ Decision
 
 - a. confirm the challenged decision;
 - b. make a new decision; or
-- c. remit the case to the first instance if: 1. an essential part of the claim was not considered; or
+- c. remit the case to the first instance if: 1. an essential part of the claim was not considered, or
 - 2. essential issues of fact must still be established.
 
 <sup>2</sup> The appellate court shall give notice of its decision to the parties with a written statement of grounds.
@@ -3457,7 +3548,7 @@ Enforcement declaration under the Lugano Convention
 
 [^art_327a-1]: Inserted by Art. 3 No 1 of the Federal Decree of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
 [^art_327a-2]: SR 0.275.12 
-[^art_327a-3]: SR 281.1 
+[^art_327a-3]: SR 281.1
 
 ### Chapter 3 Review
 
@@ -3477,7 +3568,7 @@ Grounds for review
 - b. compensation is not an appropriate remedy for the effects of the violation; and
 - c. the review is necessary to remedy the violation.
 
-[^art_328-1]: SR 0.101 
+[^art_328-1]: SR 0.101
 
 #### Art. 329 <a id="art-329"></a>
 
@@ -3541,8 +3632,8 @@ Scope of application
 
 <sup>3</sup> The recognition, the declaration of enforceability and the enforcement of foreign decisions are governed by this chapter, unless an international treaty or the IPLA[^art_335-2] provides otherwise.
 
-[^art_335-1]: SR 281.1 
-[^art_335-2]: SR 291 
+[^art_335-1]: SR 281.1
+[^art_335-2]: SR 291
 
 #### Art. 336 <a id="art-336"></a>
 
@@ -3578,8 +3669,7 @@ Jurisdiction and procedure
 <sup>1</sup> Mandatory jurisdiction to order the measures of enforcement or to suspend the enforcement lies with the court:
 
 - a. at the domicile or registered office of the unsuccessful party;
-- b. at the place where the measures are to be taken; or
-- c. at the place where the decision to be enforced was made.
+- b. at the place where the measures are to be taken; or c. at the place where the decision to be enforced was made.
 
 <sup>2</sup> The court decides in summary proceedings.
 
@@ -3623,7 +3713,7 @@ Obligation to act, refrain from acting or to tolerate
 
 <sup>3</sup> The person entrusted with enforcement may request the assistance of the competent authorities.
 
-[^art_343-1]: SR 311.0 
+[^art_343-1]: SR 311.0
 
 #### Art. 344 <a id="art-344"></a>
 
@@ -3670,15 +3760,14 @@ Exceptions
 
 Official records are not directly enforceable if they concern performance:
 
-- a. under the Gender Equality Act of 24 March 1995[^art_348-1];
-- b. arising from the tenancy and lease of residential and business property or the lease of agricultural property;
+- a. under the Gender Equality Act of 24 March 1995[^art_348-1]; b. arising from the tenancy and lease of residential and business property or the lease of agricultural property;
 - c. under the Participation Act of 17 December 1993[^art_348-2];
 - d. arising from employment relations or under the Recruitment Act of 6 October 1989[^art_348-3];
 - e. arising from consumer contracts (Art. 32).
 
-[^art_348-1]: SR 151.1 
-[^art_348-2]: SR 822.14 
-[^art_348-3]: SR 823.11 
+[^art_348-1]: SR 151.1
+[^art_348-2]: SR 822.14
+[^art_348-3]: SR 823.11
 
 #### Art. 349 <a id="art-349"></a>
 
@@ -3847,8 +3936,7 @@ Term of office
 
 <sup>2</sup> The term of office within which the arbitral tribunal must issue its award may be extended:
 
-- a. by agreement of the parties;
-- b. at the request of a party or of the arbitral tribunal: by the ordinary court with jurisdiction under Article 356 paragraph 2.
+- a. by agreement of the parties; b. at the request of a party or of the arbitral tribunal: by the ordinary court with jurisdiction under Article 356 paragraph 2.
 
 ### Title 4 Challenge, Removal and Replacement of Arbitrators
 
@@ -3927,9 +4015,8 @@ Pendency
 
 General rules of procedure
 
-<sup>1</sup> The parties may regulate the arbitration procedure:
+<sup>1</sup> The parties may regulate the arbitration procedure: a. themselves;
 
-- a. themselves;
 - b. by referring to a set of arbitration rules;
 - c. according to a procedural law of their choice.
 
@@ -4045,7 +4132,8 @@ Content of the award
 
 <sup>1</sup> The award contains details of:
 
-- a. the composition of the arbitral tribunal; b. the location where the arbitral tribunal sits;
+- a. the composition of the arbitral tribunal;
+- b. the location where the arbitral tribunal sits;
 - c. the parties and their representatives;
 - d. the parties' prayers for relief or, if none, the question to be decided;
 - e. unless the parties have explicitly dispensed with this requirement: a statement of the facts, the legal considerations and, if applicable, the considerations in equity;
@@ -4135,7 +4223,8 @@ An arbitral award may be contested on the following grounds:
 - b. the arbitral tribunal wrongly declared itself to have or not to have jurisdiction;
 - c. the arbitral tribunal decided issues that were not submitted to it or failed to decide on a prayer for relief;
 - d. the principles of equal treatment of the parties or the right to be heard were violated;
-- e. the award is arbitrary in its result because it is based on findings that are obviously contrary to the facts as stated in the case files or because it constitutes an obvious violation of law or equity; f. the costs and compensation fixed by the arbitral tribunal are obviously excessive.
+- e. the award is arbitrary in its result because it is based on findings that are obviously contrary to the facts as stated in the case files or because it constitutes an obvious violation of law or equity;
+- f. the costs and compensation fixed by the arbitral tribunal are obviously excessive.
 
 #### Art. 394 <a id="art-394"></a>
 
@@ -4269,9 +4358,9 @@ Arbitration
 
 <sup>4</sup> Judicial proceedings under Article 356 that are pending on the commencement of this Code are governed by the previous law.
 
-### Chapter 2[^chapter_2105-1]
+### Chapter 2[^chapter_2143-1]
 
-[^chapter_2105-1]: Inserted by No I 1 of the Federal Act of 28 Sept. 2012 (Transcription Regulations), in force since 1 May 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^chapter_2143-1]: Inserted by No I 1 of the Federal Act of 28 Sept. 2012 (Transcription Regulations), in force since 1 May 2013 (AS 2013 851; BBl 2012 5707 5719). 
 
 ### Transitional Provision to the Amendment of 28 September 2012
 
@@ -4279,13 +4368,39 @@ Arbitration
 
 In proceedings that are pending when the Amendment of 28 September 2012 to this Code comes into force, the new law applies to procedural acts from the date on which the Amendment comes into force
 
+### Chapter 3[^chapter_3144-1]
+
+[^chapter_3144-1]: Inserted by Annex No 2 of the Federal Act of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+
+### Transitional Provision to the Amendment of 20 March 2015
+
+#### Art. 407b <a id="art-407b"></a>
+
+<sup>1</sup> The new law applies to proceedings that are pending when the Amendment of 20 March 2015 comes into force.
+
+<sup>2</sup> New prayers for relief that are filed as a result of the change in the law applicable are permitted; uncontested parts of a decision remain binding unless they are so closely materially connected with prayers for relief that have yet to be judged that it is reasonable to judge the entire matter.
+
+### Chapter 4[^chapter_4145_transitional_provision_to_t-1] Transitional Provision to the Amendment of 19 June 2015
+
+[^chapter_4145_transitional_provision_to_t-1]: Inserted by Annex No 2 of the Federal Act of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+
+#### Art. 407c <a id="art-407c"></a>
+
+<sup>1</sup> The new law applies to divorce proceedings that are pending when the Amendment of 19 June 2015 comes into force.
+
+<sup>2</sup> New prayers for relief that are filed as a result of the change in the law applicable are permitted; uncontested parts of a decision remain binding unless they are so closely materially connected with prayers for relief that have yet to be judged that it is reasonable to judge the entire matter.
+
 ### Title 4 Referendum and Commencement
 
 #### Art. 408 <a id="art-408"></a>
 
 <sup>1</sup> This Code is subject to an optional referendum.
 
-<sup>2</sup> The Federal Council shall determine the commencement date. Annex 1 (Art. 402)
+<sup>2</sup> The Federal Council shall determine the commencement date.
+
+Commencement Date: 1 January 2011<sup>146</sup>
+
+<sup>146</sup> Federal Council Decree of 31 March 2010 Annex 1 (Art. 402)
 
 ### Repeal and Amendment of Current Legislation
 
@@ -4335,36 +4450,6 @@ Irrespective of whether the new NEPLA[^2_coordination_of_number_19_of_annex_1_w-
 #### 19 December 2008 (Protection of Adults, Law of Persons and Law on Children) 
 
 Irrespective of whether the amendment of the CC of 19 December 2008[^19_december_2008_protection_of_adults_la-1] (protection of adults, law of persons and law on children) of the CPC comes into force first, on commencement of the enactment that comes into force later or if both enactments come into force on the same date, the CPC shall be amended as follows:
-
-Art. 69 para. 2
-
-<sup>2</sup> The court shall notify the adult and child protection authority if it regards protective measures as being required.
-
-Art. 160 para. 2 first sentence
-
-<sup>2</sup> The court has free discretion to decide on the duty of minors to cooperate. ...
-
-Art. 165 para. 1 let. e
-
-<sup>1</sup> A decision against any cooperation may be taken by:
-
-- e. the person appointed as a party's guardian or welfare advocate.
-
-Art. 249 let. a and b
-
-Summary procedure applies in particular in the following cases:
-
-- a. Law of persons: 1. Setting time limits for the approval of legal transactions by minors or persons in respect of whom a welfare advocate with full powers has been appointed (Art. 19a CC),
-- 2. Right of reply (Art. 28l CC),
-- 3. Declaration of presumed death (Art. 35–38 CC),
-- 4. Rectification of an entry in the civil register (Art. 42 CC);
-- b. Repealed
-
-Art. 299 para. 2 let. b
-
-<sup>2</sup> It shall review the ordering of a representative in particular if:
-
-- b. the child protection authority or a parent requests a representative;
 
 [^19_december_2008_protection_of_adults_la-1]: SR 210; BBl 2009 141
 
@@ -4472,7 +4557,7 @@ Incidental civil claim .........................................................
 
 Company law ................................................................................ Art. 40
 
-Actions for the suspension of voting rights .................................. Art. 41
+Repealed ....................................................................................... Art. 41
 
 Mergers, demergers, transformations, transfers of assets and liabilities ................................................................................ Art. 42
 
@@ -4762,7 +4847,7 @@ Subject of evidence ............................................................
 
 Known facts ................................................................................ Art. 151
 
-Right to evidence ........................................................................ Art. 152 Taking of evidence ex officio .................................................... Art. 153
+Right to evidence ........................................................................ Art. 152 Taking of evidence ex officio ..................................................... Art. 153
 
 Ruling on evidence .................................................................... Art. 154
 
@@ -5090,7 +5175,7 @@ Approval of the agreement ......................................................
 
 Agreement on occupational pension benefits ............................ Art. 280
 
-Failure to agree on the division of withdrawal benefits ............ Art. 281
+Failure to agree on an equitable division of pensions ................ Art. 281
 
 Maintenance payments .............................................................. Art. 282
 
@@ -5130,8 +5215,6 @@ Principle ......................................................................
 
 Principles of ex-officio investigation and assessment ................ Art. 296
 
-### Chapter 2 Proceedings in Marital law
-
 Hearing of the parents and mediation ......................................... Art. 297
 
 Hearing the child ........................................................................ Art. 298
@@ -5142,11 +5225,13 @@ Competence of the representative ...............................................
 
 Notice of the decision ................................................................. Art. 301
 
-### Chapter 3 Summary Procedure
+Maintenance payments ............................................................. Art. 301a
 
-Scope of application ................................................................... Art. 302
+### Chapter 2 Summary Procedure: Scope of Application
 
-### Chapter 4 Maintenance and Paternity Actions
+.................................................................................................... Art. 302
+
+### Chapter 3 Maintenance and Paternity Actions
 
 Interim measures ........................................................................ Art. 303
 
@@ -5404,6 +5489,8 @@ Coordination provisions ........................................................
 
 ### Title 3 Transitional Provisions
 
+### Chapter 1 Transitional Provisions of 19 December 2008
+
 Continued application of the previous law ................................. Art. 404
 
 Appellate remedies ..................................................................... Art. 405
@@ -5412,6 +5499,24 @@ Agreement on jurisdiction ......................................................
 
 Arbitration .................................................................................. Art. 407
 
+### Chapter 2 Transitional Provision to the Amendement of
+
+#### 28 September 2012
+
+.................................................................................................. Art. 407a
+
+### Chapter 3 Transitional Provision to the Amendement of
+
+#### 20 March 2015
+
+.................................................................................................. Art. 407b
+
+### Chapter 4 Transitional Provision to the Amendement of
+
+#### 19 June 2015
+
+.................................................................................................. Art. 407c
+
 ### Title 4 Referendum and Commencement
 
-.................................................................................................... Art. 408
+................................................................................................... Art. 408
