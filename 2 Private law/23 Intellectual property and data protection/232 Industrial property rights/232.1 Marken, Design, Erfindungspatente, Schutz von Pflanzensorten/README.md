@@ -2,12 +2,13 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 3](https://img.shields.io/badge/Acts-3-A3261F)
+![Acts: 4](https://img.shields.io/badge/Acts-4-A3261F)
 
 ## Acts
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [232.11](232.11%20Federal%20Act%20on%20the%20Protection%20of%20Trade%20Marks%20and%20Indications%E2%80%A6%20%28Trade%20Mark%20Protection%20Act%2C%20TmPA%29.md) | Federal Act of 28 August 1992  on the Protection of Trade Marks and Indications of Source (Trade Mark Protection Act, TmPA) | TmPA | 1993-04-01 | 2017-01-01 ([AS 2015 3631](https://fedlex.data.admin.ch/eli/oc/2015/609)) |
+| [232.112.2](232.112.2%20Ordinance%20on%20the%20Register%20for%20Appellations%20of%20Origin%20and%20Geographical%20Indications%E2%80%A6.md) | Ordinance of 2 September 2017 on the Register for Appellations of Origin and Geographical Indications for Non-Agricultural Products (PAO/PGI Ordinance for Non-Agricultural Products) |  | 2017-01-01 | 2017-01-01 ([AS 2015 3669](https://fedlex.data.admin.ch/eli/oc/2015/612)) |
 | [232.12](232.12%20Federal%20Act%20on%20the%20Protection%20of%20Designs%20%28Designs%20Act%2C%20DesA%29.md) | Federal Act of 5 October 2001 on the Protection of Designs (Designs Act, DesA) | DesA | 2002-07-01 | 2017-01-01 ([AS 2015 3631](https://fedlex.data.admin.ch/eli/oc/2015/609)) |
 | [232.14](232.14%20Federal%20Act%20on%20Patents%20for%20Inventions%20%28Patents%20Act%2C%20PatA%29.md) | Federal Act of 25 June 1954 on Patents for Inventions (Patents Act, PatA) | PatA | 1956-01-01 | 2017-01-01 ([AS 2015 3631](https://fedlex.data.admin.ch/eli/oc/2015/609)) |
