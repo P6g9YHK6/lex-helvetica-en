@@ -2,48 +2,43 @@
 sr: "454"
 title: "Federal Act of 19 December 1980 on the Swiss National Park in the Canton of Graubünden (National Park Act)"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/236_236_236"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/236_236_236/20070101/en"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/236_236_236/20170101/en"
+version_date: "2017-01-01"
 type: "Federal act"
 adopted: "1980-12-19"
 in_force_since: "1981-04-15"
-source_format: "pdf-a"
+source_format: "xml"
 ---
+
+# Federal Act on the Swiss National Park in the Canton of Graubünden
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-# Federal Act on the Swiss National Park in the Canton of Graubünden 
+(National Park Act)
 
-## (National Park Act)
-
-of 19 December 1980 (Status as at 13 June 2006) Please note: this translation does not yet include the amendments of 1.1.2017
+of 19 December 1980 (Status as at 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
 
-on the basis of Article 24<sup>sexies</sup> paragraphs 3 and 4 of the Federal Constitution[^national_park_act-1], and having considered the Dispatch of the Federal Council dated 12 September 1979[^national_park_act-2]
+on the basis of Article 78 paragraphs 3 and 4 of the Federal Constitution[^preamble-1],[^preamble-2] <br>and having considered the Dispatch of the Federal Council dated 12 September 1979[^preamble-3],
 
 decrees:
 
-[^national_park_act-1]: [AS 1962 749]. The said provisions are now Art. 78 paras. 3 and 4 of the Federal Constitution of 18 April 1999 (SR 101). 
-[^national_park_act-2]: BBl 1979 III 705 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: Amended by Annex No 1 of the FA of 18 March 2016, in force since 1 Jan. 2017 ([AS **2016** 3207](https://fedlex.data.admin.ch/eli/oc/2016/538); [BBl **2014** 4909](https://fedlex.data.admin.ch/eli/fga/2014/1078)).
+[^preamble-3]: [BBl **1979** III 705](https://fedlex.data.admin.ch/eli/fga/1979/3_705_701_669)
 
-### Art. 1 <a id="art-1"></a>
-
-Nature and purpose
+## Art. 1 Nature and purpose <a id="art-1"></a>
 
 <sup>1</sup> The Swiss National Park in the Engadin and Münstertal in the Canton of Graubünden is a reserve where nature is protected against any human intrusions and in particular where all flora and fauna is allowed to develop naturally. Intrusions shall be permitted only if they directly serve the upkeep of the Park.
 
 <sup>2</sup> The National Park shall be open to the general public to the extent permitted by the Park Regulations. The Park shall be the subject of continuous scientific research.
 
-### Art. 2 <a id="art-2"></a>
+## Art. 2 Park authority <a id="art-2"></a>
 
-Park authority
+The authority responsible for the National Park is the «Swiss National Park» public-law foundation («the Foundation») with registered office in Bern.
 
-The authority responsible for the National Park is the “Swiss National Park” publiclaw foundation (“the Foundation”) with registered office in Bern.
-
-### Art. 3 <a id="art-3"></a>
-
-Funding
+## Art. 3 Funding <a id="art-3"></a>
 
 <sup>1</sup> The original assets of the Foundation shall comprise the National Park Fund established by the Swiss Nature Protection League.
 
@@ -55,9 +50,7 @@ Funding
 
 <sup>5</sup> The Foundation assets may only be used in exceptional cases. They must not fall below 1,000,000 francs.
 
-### Art. 4 <a id="art-4"></a>
-
-Federal National Park Commission
+## Art. 4 Federal National Park Commission <a id="art-4"></a>
 
 <sup>1</sup> The supreme governing body of the Foundation is the Federal National Park Commission. It comprises nine members, who are appointed by the Federal Council.
 
@@ -65,52 +58,42 @@ Federal National Park Commission
 
 <sup>3</sup> The Federal Council shall appoint the president of the Federal National Park Commission. Otherwise the Commission shall constitute itself. It shall appoint the secretary, the accountant and other administrative personnel.
 
-### Art. 5 <a id="art-5"></a>
+## Art. 5 Tasks <a id="art-5"></a>
 
-Tasks
-
-<sup>1</sup> The Federal National Park Commission shall ensure the upkeep and promotion of the National Park. It shall in particular
+<sup>1</sup> The Federal National Park Commission shall ensure the upkeep and promotion of the National Park. It shall in particular:
 
 - a. cooperate with the canton and the communes;
 - b. manage, supervise and maintain the Park and its facilities;
 - c. inform the general public about the nature and purpose of the National Park as well as about the regulations for visitors;
 - d. encourage cooperation between Park managers and research scientists.
 
-<sup>2</sup> The Federal National Park Commission shall ensure the legal protection of the territory of the Park. It shall enter into contracts for the fulfillment of the objects of the Foundation. Contracts on the safeguarding of the Park territory, its reduction or expansion, together with any payments required in connection therewith shall require the approval of the Federal Council.
+<sup>2</sup> The Federal National Park Commission shall ensure the legal protection of the territory of the Park. It shall enter into contracts for the fulfilment of the objects of the Foundation. Contracts on the safeguarding of the Park territory, its reduction or expansion, together with any payments required in connection therewith shall require the approval of the Federal Council.
 
 <sup>3</sup> The Federal National Park Commission in consultation with the Federal Department of the Environment, Transport, Energy and Communications[^art_5-1] shall issue regulations on the management and supervision of the Park.
 
-[^art_5-1]: The title of the administrative unit was modified in accordance with Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1). This modification has been made throughout the text. 
+[^art_5-1]: The name of this administrative unit was modified by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (([SR **170.512.1**](https://fedlex.data.admin.ch/eli/cc/2015/670)). This modification has been made throughout the text.
 
-### Art. 6 <a id="art-6"></a>
+## Art. 6 Legal succession <a id="art-6"></a>
 
-Legal succession
-
-<sup>1</sup> The Foundation shall assume the rights and obligations that relate to the National Park and which were held by the Confederation prior to the commencement of this Act. National Park Act
+<sup>1</sup> The Foundation shall assume the rights and obligations that relate to the National Park and which were held by the Confederation prior to the commencement of this Act.
 
 <sup>2</sup> It shall in particular become party to the contracts between the Confederation and the persons with rights to the land.
 
 <sup>3</sup> The participation of the Swiss Academy of Sciences and of the Swiss Nature Protection League shall be regulated in an agreement with the Swiss Confederation.
 
-### Art. 7 <a id="art-7"></a>
-
-Park regulations
+## Art. 7 Park regulations <a id="art-7"></a>
 
 After consulting the Federal National Park Commission, the Canton of Graubünden shall issue the Park Regulations, which require the approval of the Federal Council.
 
-### Art. 8 <a id="art-8"></a>
+## Art. 8 Criminal provisions <a id="art-8"></a>
 
-Criminal provisions
-
-<sup>1</sup> Anyone who infringes the provisions of the Park Regulations that state that they carry a penalty in accordance with this Article shall be liable to a fine.
+<sup>1</sup> Any person who infringes the provisions of the Park Regulations that state that they carry a penalty in accordance with this Article shall be liable to a fine.
 
 <sup>2</sup> The cantons are responsible for the prosecution of offences.
 
 <sup>3</sup> The Park management bodies may order the forfeiture of articles that persons have acquired in infringement of the Park Regulations.
 
-### Art. 9 <a id="art-9"></a>
-
-Supervision and appeals
+## Art. 9 Supervision and appeals <a id="art-9"></a>
 
 <sup>1</sup> The National Park shall be subject to the supervision of the Federal Department of the Environment, Transport, Energy and Communications. The Federal National Park Commission shall submit a report to the Department each year that shall require the approval of the Federal Council and the Federal Assembly.
 
@@ -118,11 +101,9 @@ Supervision and appeals
 
 <sup>3</sup> Decisions made by the Federal National Park Commission shall be subject to a right of appeal in accordance with the general provisions on the administration of federal justice.[^art_9-1]
 
-[^art_9-1]: Amended in accordance with Annex No. 44 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (SR 173.32). 
+[^art_9-1]: Amended by Annex No 44 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### Art. 10 <a id="art-10"></a>
-
-Final provisions
+## Art. 10 Final provisions <a id="art-10"></a>
 
 <sup>1</sup> The Federal Decree of 7 October 1959[^art_10-1] on the Swiss National Park in the Canton of Graubünden is repealed.
 
@@ -130,4 +111,7 @@ Final provisions
 
 <sup>3</sup> The Federal Council shall determine the commencement date.
 
-[^art_10-1]: [AS 1961 882] 
+Commencement date: 15 April 1981[^art_10-2]
+
+[^art_10-1]: [[AS **1961** 882](https://fedlex.data.admin.ch/eli/oc/1961/882_895_915)]
+[^art_10-2]: FCD of 28 Jan. 1981..
