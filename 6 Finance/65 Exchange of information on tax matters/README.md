@@ -2,7 +2,13 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
+
+## Areas
+
+| SR | Area | Acts |
+|---|---|---|
+| [653](653%20Automatic%20exchange%20of%20information/) | Automatic exchange of information | <details><summary>1 acts, show contents</summary>📄 <a href="653%20Automatic%20exchange%20of%20information/653.1%20Federal%20Act%20on%20the%20International%20Automatic%20Exchange%20of%20Information%20in%20Tax%20Matters%20%28AEOIA%29.md">653.1</a> Federal Act of 18 December 2015 on the International Automatic Exchange of Information in Tax Matters (AEOIA)</details> |
 
 ## Acts
 
