@@ -2,7 +2,7 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
+![Acts: 3](https://img.shields.io/badge/Acts-3-A3261F)
 
 ## Acts
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [420.1](420.1%20Federal%20Act%20on%20the%20Promotion%20of%20Research%20and%20Innovation%20%28RIPA%29.md) | Federal Act of 14 December 2012 on the Promotion of Research and Innovation (RIPA) | RIPA | 2014-01-01 | 2018-01-01 ([AS 2017 131](https://fedlex.data.admin.ch/eli/oc/2017/39)) |
 | [420.2](420.2%20Federal%20Act%20on%20the%20Swiss%20Innovation%20Agency%20%28Innosuisse%20Act%2C%20SIAA%29.md) | Federal Act of 17 June 2016 on the Swiss Innovation Agency (Innosuisse Act, SIAA) | SIAA | 2017-01-01 | 2018-01-01 ([AS 2016 4259](https://fedlex.data.admin.ch/eli/oc/2016/712)) |
+| [420.231](420.231%20Ordinance%20of%20the%20Swiss%20Innovation%20Promotion%20Agency%20on%20its%20Funding%20and%20Other%20Support%20Measures%E2%80%A6%20%282017%29.md) | Ordinance of 20 September 2017 of the Swiss Innovation Promotion Agency on its Funding and Other Support Measures Innosuisse Funding Ordinance) |  | 2018-01-01 | 2018-01-01 ([AS 2017 6615](https://fedlex.data.admin.ch/eli/oc/2017/734)) |
