@@ -2,10 +2,11 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
 
 ## Acts
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [420.1](420.1%20Federal%20Act%20on%20the%20Promotion%20of%20Research%20and%20Innovation%20%28RIPA%29.md) | Federal Act of 14 December 2012 on the Promotion of Research and Innovation (RIPA) | RIPA | 2014-01-01 | 2017-03-01 ([AS 2017 163](https://fedlex.data.admin.ch/eli/oc/2017/46)) |
+| [420.2](420.2%20Federal%20Act%20on%20the%20Swiss%20Innovation%20Agency%20%28Innosuisse%20Act%2C%20SIAA%29.md) | Federal Act of 17 June 2016 on the Swiss Innovation Agency (Innosuisse Act, SIAA) | SIAA | 2017-01-01 | 2018-01-01 ([AS 2016 4259](https://fedlex.data.admin.ch/eli/oc/2016/712)) |
