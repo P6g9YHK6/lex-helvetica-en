@@ -8,5 +8,5 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [732.1](732.1%20Nuclear%20Energy%20Act%20%28NEA%29.md) | Nuclear Energy Act of 21 March 2003 (NEA) | NEA | 2005-01-01 | 2017-09-01 ([AS 2017 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)) |
+| [732.1](732.1%20Nuclear%20Energy%20Act%20%28NEA%29.md) | Nuclear Energy Act of 21 March 2003 (NEA) | NEA | 2005-01-01 | 2018-01-01 ([AS 2017 6839](https://fedlex.data.admin.ch/eli/oc/2017/762)) |
 | [732.11](732.11%20Nuclear%20Energy%20Ordinance%20%28NEO%29.md) | Nuclear Energy Ordinance of 10 December 2004 (NEO) | NEO | 2005-02-01 | 2018-01-01 ([AS 2017 4261](https://fedlex.data.admin.ch/eli/oc/2017/502)) |
