@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [172.021](172.021%20Federal%20Act%20on%20Administrative%20Procedure%20%28Administrative%20Procedure%20Act%2C%20APA%29.md) | Federal Act of 20 December 1968 on Administrative Procedure (Administrative Procedure Act, APA) | APA | 1969-10-01 | 2017-01-01 ([AS 2016 4651](https://fedlex.data.admin.ch/eli/oc/2016/752)) |
+| [172.021](172.021%20Federal%20Act%20on%20Administrative%20Procedure%20%28Administrative%20Procedure%20Act%2C%20APA%29.md) | Federal Act of 20 December 1968 on Administrative Procedure (Administrative Procedure Act, APA) | APA | 1969-10-01 | 2018-01-01 ([AS 2017 3575](https://fedlex.data.admin.ch/eli/oc/2017/396)) |
