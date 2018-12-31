@@ -14,4 +14,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [210](210%20Swiss%20Civil%20Code%20%28CC%29.md) | Swiss Civil Code of 10 December 1907 | CC | 1912-01-01 | 2018-01-01 ([AS 2017 3699](https://fedlex.data.admin.ch/eli/oc/2017/425)) |
+| [210](210%20Swiss%20Civil%20Code%20%28CC%29.md) | Swiss Civil Code of 10 December 1907 | CC | 1912-01-01 | 2019-01-01 ([AS 2018 2801](https://fedlex.data.admin.ch/eli/oc/2018/423)) |
