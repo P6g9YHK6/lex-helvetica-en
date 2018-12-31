@@ -3,8 +3,8 @@ sr: "210"
 title: "Swiss Civil Code of 10 December 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20180101/en"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20190101/en"
+version_date: "2019-01-01"
 type: "Federal act"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 # Swiss Civil Code
 
-of 10 December 1907 (Status as of 1 January 2018)
+of 10 December 1907 (Status as of 1 January 2019)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -23,7 +23,7 @@ based on Article 64 of the Federal Constitution[^preamble-1],[^preamble-2] and h
 
 decrees:
 
-[^preamble-1]: [CCFL 1 3]. This provision corresponds to Art. 122 of the Federal Constitution of 18 April 1999 (SR 101). 
+[^preamble-1]: [BS 1 3]. This provision corresponds to Art. 122 of the Federal Constitution of 18 April 1999 (SR 101). 
 [^preamble-2]: Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829). 
 [^preamble-3]: BBl 1904 IV 1, 1907 VI 367 
 
@@ -53,7 +53,7 @@ decrees:
 
 ### III. Judicial[^iii_judicial_discretion-1] discretion
 
-[^iii_judicial_discretion-1]: Term in accordance with No I 1 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 
+[^iii_judicial_discretion-1]: Term in accordance with No I 1 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). This amendment is taken into consideration throughout the Code. 
 
 #### Art. 4 <a id="art-4"></a>
 
@@ -145,7 +145,7 @@ A person is of age if he or she has reached the age of 18.
 
 ###### Art. 15[^art_15-1] <a id="art-15"></a>
 
-[^art_15-1]: Repealed by No I of the FA of 7 Oct. 1994 (AS 1995 1126; BBl 1993 I 1169). 
+[^art_15-1]: Repealed by No I of the FA of 7 Oct. 1994, with effect from 1 Jan. 1996 (AS 1995 1126; BBl 1993 I 1169). 
 
 ###### d. Capacity of judgement
 
@@ -212,7 +212,7 @@ A person who is incapable of judgement cannot create legal effect by his or her 
 
 <sup>1</sup> Persons capable of judgement but lacking capacity to act exercise their strictly personal rights independently; cases where the law requires the consent of the legal representative are reserved.
 
-<sup>2</sup> The legal representative acts for a person lacking capacity of judgements unless a right is so strictly personal that any form of representation is excluded.
+<sup>2</sup> The legal representative acts for a person lacking capacity of judgement unless a right is so strictly personal that any form of representation is excluded.
 
 #### IIIbis. Restriction of the capacity to act
 
@@ -425,10 +425,11 @@ Adults subject to a general deputyship are domiciled at the location of the adul
 
 <sup>2</sup> …[^art_28l-1]
 
-<sup>3</sup> and <sup>4</sup> …[^art_28l-2]
+<sup>3</sup> and [^art_28l-2] …[^art_28l-3]
 
 [^art_28l-1]: Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829). 
-[^art_28l-2]: Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
+[^art_28l-2]: b. …
+[^art_28l-3]: Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
 #### III. Right to use one’s name
 
@@ -551,21 +552,20 @@ If the missing person comes forward within the set period or if news of the miss
 
 #### I. In general
 
-##### Art. 39 <a id="art-39"></a>
+##### Art. 39[^art_39-1] <a id="art-39"></a>
 
-<sup>1</sup> Civil status is recorded in electronic registers.[^art_39-1]
+<sup>1</sup> Civil status is recorded in an electronic register (civil register).
 
 <sup>2</sup> Civil status includes in particular:
 
-- 1. a person’s particulars, such as those relating to birth, marriage and death; 2.[^art_39-2] a person’s status under the law of persons and family law, such as majority, parentage and marriage;
+- 1. a person’s particulars, such as those relating to birth, marriage, registered civil partnership and death; 2. a person’s status under the law of persons and family law, such as majority, parentage, marriage or registered civil partnership;
 - 3. names;
 - 4. cantonal and communal citizenship;
 - 5. nationality.
 
-[^art_39-1]: Amended by No I of the FA of 5 Oct. 2001 (Electronic civil register), in force since 1 July 2004 (AS 2004 2911; BBl 2001 1639). 
-[^art_39-2]: Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+[^art_39-1]: Amended by No I 1 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2019 (AS 2018 4017; BBl 2014 3551). 
 
-#### II. Duty to notify52
+#### II. Duty to notify51
 
 ##### Art. 40 <a id="art-40"></a>
 
@@ -619,17 +619,25 @@ The register authorities must of their own accord rectify mistakes resulting fro
 - 2.[^art_43a-4] the federal agency responsible for operating the computerised police search system under Article 15 of the Federal Act of 13 June 2008[^art_43a-5] on the Federal Police Information Systems and the filtering agencies of the cantonal and communal police forces linked into the search system;
 - 3. the federal agency responsible for keeping the computerised register of convictions under Art. 359 of the Criminal Code[^art_43a-6];
 - 4. the federal agency responsible for investigations regarding missing persons[^art_43a-7];
-- 5.[^art_43a-8] the Federal Intelligence Service for the early detection and prevention of threats to internal or external security in accordance with Article 6 paragraph 1 letter a of the Intelligence Service Act of 25 September 2015[^art_43a-9].
+- 5.[^art_43a-8] the Federal Intelligence Service for the early detection and prevention of threats to internal or external security in accordance with Article 6 paragraph 1 letter a of the Intelligence Service Act of 25 September 2015[^art_43a-9]; 6.[^art_43a-10] the authorities responsible for keeping the cantonal and communal registers of residents in accordance with the Register Harmonisation Act of 23 June 2006[^art_43a-11];
+- 7. [^art_43a-12] the federal agencies responsible for keeping the central registers of insured persons in accordance with Article 71 paragraph 4 letter a of the Federal Act of 20 December 1946[^art_43a-13] on Old-Age and Survivors Insurance;
+- 8. [^art_43a-14] the federal agencies at the Federal Department of Foreign Affairs responsible for keeping the register of Swiss living abroad in accordance with Article 4 paragraph 1 of the Federal Act of 24 March 2000[^art_43a-15] on the Processing of Personal Data.
 
 [^art_43a-1]: Introduced by No I of the FA of 5 Oct. 2001 (Electronic civil register), in force since 1 July 2004 (AS 2004 2911; BBl 2001 1639). 
 [^art_43a-2]: Inserted by No. I 3 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185). 
 [^art_43a-3]: SR 143.1 
-[^art_43a-4]: Amended by Annex 1 No. 4 of the FA of 13 June 2008 on the Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4980; BBl 2006 5061). 
+[^art_43a-4]: Amended by Annex 1 No. 4 of the FA of 13 June 2008 on the Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061). 
 [^art_43a-5]: SR 361 
 [^art_43a-6]: Now: Art. 365. 
 [^art_43a-7]: Currently the Federal Office of Police. 
 [^art_43a-8]: Inserted by Annex No II 4 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
 [^art_43a-9]: SR 121 
+[^art_43a-10]: Inserted by No I 1 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2019 (AS 2018 4017; BBl 2014 3551). 
+[^art_43a-11]: SR 431.02 
+[^art_43a-12]: Inserted by No I 1 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2019 (AS 2018 4017; BBl 2014 3551). 
+[^art_43a-13]: SR 831.10 
+[^art_43a-14]: Inserted by No I 1 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2019 (AS 2018 4017; BBl 2014 3551). 
+[^art_43a-15]: SR 235.2 
 
 ### B. Organisation
 
@@ -666,22 +674,30 @@ The register authorities must of their own accord rectify mistakes resulting fro
 
 [^art_45-1]: Amended by No I of the FA of 5 Oct. 2001 (Electronic civil register), in force since 1 July 2004 (AS 2004 2911; BBl 2001 1639). 
 
-###### Ia. Central database
+###### Ia. Central civil information system
 
 ###### Art. 45a[^art_45a-1] <a id="art-45a"></a>
 
-<sup>1</sup> The Confederation shall operate a central database for the cantons.
+<sup>1</sup> The Confederation shall operate and develop a central civil information system for running a centralised civil register.
 
-<sup>2</sup> The database is financed by the cantons. The costs are allocated according to population.
+<sup>2</sup> The Confederation bears the operating and development costs.
 
-<sup>3</sup> Within the limits of the law and in co-operation with the cantons, the Federal Council regulates:
+<sup>3</sup> The cantons shall pay the Confederation an annual fee for the use of the system for the purposes of managing the register of civil status.
 
-- 1. the method of co-operation;
-- 2. the rights of access of the civil register authorities;
-- 3. the organisational and technical measures necessary to safeguard data protection and data security;
-- 4. archiving.
+<sup>4</sup> The Confederation shall involve the cantons in the development of the system and provide technical support in its use.
 
-[^art_45a-1]: Inserted by No I of the FA of 5 Oct. 2001 (Electronic civil register), in force since 1 July 2004 (AS 2004 2911; BBl 2001 1639). 
+<sup>5</sup> In cooperation with the cantons, the Federal Council regulates:
+
+- 1. the details of the cantons’ involvement in developing the system;
+- 2. the amount to be paid by the cantons for its use;
+- 3. the rights of access of the civil register authorities and other agencies with access rights;
+- 4. how the Confederation and cantons cooperate over running the system;
+- 5. the organisational and technical measures necessary to safeguard data protection and data security;
+- 6. data archiving.
+
+<sup>6</sup> It may provide for the costs of services for third parties for purposes unrelated to civil status matters to be charged to these third parties.
+
+[^art_45a-1]: Inserted by No I of the FA of 5 Oct. 2001 (Electronic civil register) (AS 2004 2911; BBl 2001 1639). Inserted by No I 1 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2019 (AS 2018 4017; BBl 2014 3551). 
 
 #### II. Liability
 
@@ -716,7 +732,7 @@ The register authorities must of their own accord rectify mistakes resulting fro
 <sup>2</sup> In particular it regulates:
 
 - 1. the registers to be maintained and the information to be recorded;
-- 2.  the use of the OASI number in accordance with Article 50c of the Federal Act of 20 December 1946[^art_48-1] on the Old-Age and Survivors' Insurance for the purpose of electronic data exchange between official registers of persons;
+- 2. the use of the OASI number in accordance with Article 50c of the Federal Act of 20 December 1946[^art_48-1] on the Old-Age and Survivors' Insurance for the purpose of electronic data ex-change between official registers of persons;
 - 3. the maintenance of the register;
 - 4. supervision.[^art_48-2]
 
@@ -730,8 +746,8 @@ The register authorities must of their own accord rectify mistakes resulting fro
 - 2. to make declarations concerning civil status;
 - 3. to make notifications and provide extracts from the civil register.[^art_48-3]
 
-[^art_48-1]: SR 831.10; AS 2006 5259 (BBl 2006 5777) 
-[^art_48-2]: Amended by Annex No. 2 of the Register Harmonisation Act of 23 June 2006, in force since 1 Jan. 2008 (SR 431.02). 
+[^art_48-1]: SR 831.10 
+[^art_48-2]: Amended by Annex No. 2 of the Register Harmonisation Act of 23 June 2006, in force since 1 Jan. 2008 (AS 2006 4165; BBl 2006 427). 
 [^art_48-3]: Inserted by No I of the FA of 5 Oct. 2001 (Electronic Civil Register), in force since 1 July 2004 (AS 2004 2911; BBl 2001 1639). 
 
 #### II. Cantonal law
@@ -770,9 +786,7 @@ Legal entities have all the rights and duties other than those which presuppose 
 
 ### C. Capacity to act
 
-#### I. Requirements
-
-##### Art. 54 <a id="art-54"></a>
+#### Art. 54 <a id="art-54"></a>
 
 Legal entities have capacity to act once the governing bodies required by law and their articles of association have been appointed.
 
@@ -853,7 +867,7 @@ The procedure for liquidating the assets of the legal entity is governed by the 
 
 [^art_61-1]: Amended by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
-#### III. Associations lacking legal
+#### III. Associations lacking legal personality
 
 ##### Art. 62 <a id="art-62"></a>
 
@@ -933,7 +947,7 @@ The committee is entitled and obliged as defined under the articles of associati
 
 The committee shall maintain the association’s business ledgers. The provisions of the Code of Obligations[^art_69a-2] on commercial bookkeeping and accounting apply mutatis mutandis.
 
-[^art_69a-1]: Inserted by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names; AS 2007 4791; BBl 2002 3148, 2004 3969). Amended by Annex No. 1 of the FA of 23 Dec. 2011 (Accounting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589). 
+[^art_69a-1]: Inserted by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names) (AS 2007 4791; BBl 2002 3148, 2004 3969). Amended by Annex No. 1 of the FA of 23 Dec. 2011 (Accounting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589). 
 [^art_69a-2]: SR 220 
 
 #### III. Auditors
@@ -1101,7 +1115,7 @@ The foundation charter shall stipulate the foundation’s governing bodies and t
 
 <sup>1</sup> The supreme governing body of the foundation shall maintain its business ledgers. The provisions of the Code of Obligations[^art_83a-2] on commercial bookkeeping and accounting apply mutatis mutandis.
 
-[^art_83a-1]: Inserted by No I of the FA of 8 Oct. 2004 (Law on Foundations; AS 2005 4545; BBl 2003 8153 8191). Amended by Annex No. 1 of the FA of 23 Dec. 2011 (Accounting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).  
+[^art_83a-1]: Inserted by No I of the FA of 8 Oct. 2004 (Law on Foundations) (AS 2005 4545; BBl 2003 8153 8191). Amended by Annex No. 1 of the FA of 23 Dec. 2011 (Accounting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).  
 [^art_83a-2]: SR 220 
 
 #### III. Auditors
@@ -1118,7 +1132,7 @@ The foundation charter shall stipulate the foundation’s governing bodies and t
 
 <sup>4</sup> If the foundation has a duty to carry out a limited audit, the supervisory authority may require a full audit where necessary for a reliable assessment of the foundation’s financial situation.
 
-[^art_83b-1]: Inserted by No I of the FA of 8 Oct. 2004 (Law on Foundations; AS 2005 4545; BBl 2003 8153 8191). Amended by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 
+[^art_83b-1]: Inserted by No I of the FA of 8 Oct. 2004 (Law on Foundations) (AS 2005 4545; BBl 2003 8153 8191). Amended by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 [^art_83b-2]: SR 220 
 
 ##### 2. Supervisory authority
@@ -1133,9 +1147,8 @@ The external auditors must provide the supervisory authority with a copy of the 
 
 ##### Art. 83d[^art_83d-1] <a id="art-83d"></a>
 
-<sup>1</sup> If the planned system of organisation proves inadequate or if the foundation lacks one of the prescribed governing bodies or one such body is not lawfully constituted, the supervisory authority must take the necessary measures. In particular it may:
+<sup>1</sup> If the planned system of organisation proves inadequate or if the foundation lacks one of the prescribed governing bodies or one such body is not lawfully constituted, the supervisory authority must take the necessary measures. In particular it may: 1. set a time limit within which the foundation must restore the legally required situation; or
 
-- 1. set a time limit within which the foundation must restore the legally required situation; or
 - 2. appoint the body which is lacking or an administrator.
 
 <sup>2</sup> In the event that the foundation is unable to organise itself effectively, the supervisory authority shall transfer its assets to another foundation with as similar objects as possible.
@@ -1174,7 +1187,7 @@ The external auditors must provide the supervisory authority with a copy of the 
 
 #### Art. 84b[^art_84b-1] <a id="art-84b"></a>
 
-[^art_84b-1]: Inserted by No I of the FA of 8 Oct. 2004 (Law on Foundations; AS 2005 4545; BBl 2003 8153 8191). Repealed by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^art_84b-1]: Inserted by No I of the FA of 8 Oct. 2004 (Law on Foundations) (AS 2005 4545; BBl 2003 8153 8191). Repealed by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ### D. Modification of the foundation
 
@@ -1215,7 +1228,7 @@ At the request of the supervisory authority and having heard the board of truste
 <sup>5</sup> The probate authority shall inform the competent authority of any testamentary disposition concerning the amendment of the foundation’s objects.
 
 [^art_86a-1]: Inserted by No I of the FA of 8 Oct. 2004 (Law of Foundations), in force since 1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191). 
-[^art_86a-2]: SR 642.11 
+[^art_86a-2]: SR 642.11
 
 #### III. Minor amendments to the charter
 
@@ -1264,7 +1277,7 @@ Having heard the board of trustees, the supervisory authority may make minor ame
 
 ### G. Employee benefits schemes[^g_employee_benefits_schemes-1]
 
-[^g_employee_benefits_schemes-1]: Amended by No II Art. 2 No 1 of the FA of 25 June 1971, in force since 1 Jan. 1972 (AS 
+[^g_employee_benefits_schemes-1]: Amended by No II Art. 2 No 1 of the FA of 25 June 1971, in force since 1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241). 
 
 #### Art. 89a[^art_89a-1] <a id="art-89a"></a>
 
@@ -1280,47 +1293,45 @@ Having heard the board of trustees, the supervisory authority may make minor ame
 
 <sup>6</sup> For employee benefits schemes providing old age, survivors’ and invalidity pensions which are subject to the Vested Benefits Act of 17 December 1993[^art_89a-6] (VBA), the provisions of the Federal Act of 25 June 1982 on Occupational Old Age, Survivors’ and Invalidity Pension Provision (OPA)[^art_89a-7] on the following matters apply:[^art_89a-8]
 
-- 1.[^art_89a-9] the definition and principles of occupational pension arrangements and the insurable salary or income (Art. 1, 33a and 33b),
+- 1.[^art_89a-9] the definition and principles of occupational pension arrangements and the insurable salary or income (Art. 1, 33a and 33b); 2.[^art_89a-10] the requirement of being subject to OASI (Art. 5 para. 1);
 
-2.[^art_89a-10] the requirement of being subject to OASI (Art. 5 para. 1),
+<sup>3.</sup> the beneficiaries in the case of survivors’ benefits (Art. 20a);
 
-3\. the beneficiaries in the case of survivors’ benefits (Art. 20a),
+3a.[^art_89a-11] the adjustment of the invalidity pension following the equitable division of occupational pensions (Art. 24 para. 5);
 
-3a.[^art_89a-11] the adjustment of the invalidity pension following the equitable division of occupational pensions (Art. 24 para. 5),
+3b.[^art_89a-12] the provisional continuation of insurance and of the entitlement to benefits on the reduction or termination of the invalidity pension (Art. 26a);
 
-3b.[^art_89a-12] the provisional continuation of insurance and of the entitlement to benefits on the reduction or termination of the invalidity pension (Art. 26a),
+4.[^art_89a-13] the adjustment of plan benefits to inflation (Art. 36 para. 2–4);
 
-4.[^art_89a-13] the adjustment of plan benefits to inflation (Art. 36 para. 2–4),
+4a.[^art_89a-14] the agreement on a lump sum payment (Art. 37a);
 
-4a.[^art_89a-14] the agreement on a lump sum payment (Art. 37a),
+<sup>5.</sup> the limitation period for entitlements and the safekeeping of insurance documents (Art. 41);
 
-5\. the limitation period for entitlements and the safekeeping of insurance documents (Art. 41),
+5a.[^art_89a-15]  the use, processing and disclosure of the OASI number for the Old Age and Survivors’ Insurance (Art. 48 para. 4, Art. 85a lit. f and Art. 86a para. 2 lit. b<sup>bis</sup>);
 
-5a.[^art_89a-15]  the use, processing and disclosure of the OASI number for the Old Age and Survivors’ Insurance (Art. 48 para. 4, Art. 85a lit. f and Art. 86a para. 2 lit. b<sup>bis</sup>)
+<sup>6.</sup> liability (Art. 52);
 
-6\. liability (Art. 52),
+7.[^art_89a-16] the licensing and duties of the supervisory bodies (Art. 52a–52e);
 
-7.[^art_89a-16] the licensing and duties of the supervisory bodies (Art. 52a–52e),
+8.[^art_89a-17] the integrity and loyalty of the persons responsible, transactions with close associates and conflicts of interest (Art. 51b, 51c and 53a);
 
-8.[^art_89a-17] the integrity and loyalty of the persons responsible, transactions with close associates and conflicts of interest (Art. 51b, 51c and 53a),
+<sup>9.</sup> partial or total liquidation (Art. 53b–53d);
 
-9\. partial or total liquidation (Art. 53b–53d),
+10.[^art_89a-18] termination of contracts (Art. 53e);
 
-10.[^art_89a-18] termination of contracts (Art. 53e),
+<sup>11.</sup> the guarantee fund (Art. 56 para. 1 lit. c and para. 2–5, Art. 56a, 57 and 59);
 
-11\. the guarantee fund (Art. 56 para. 1 lit. c and para. 2–5, Art. 56a, 57 and 59),
-
-12.[^art_89a-19] supervision and oversight (Art. 61–62a and 64–64c), 13.[^art_89a-20] …
-
-- 14.[^art_89a-21] financial security (Art. 65 para. 1, 3 and 4, Art. 66 para. 4, Art. 67 and Art. 72a–72g),
-- 15. transparency (Art. 65a),
-- 16. reserves (Art. 65b),
-- 17. insurance contracts between occupational benefits schemes and insurance institutions (Art. 68 para. 3 and 4),
-- 18. asset management (Art. 71),
-- 19. legal recourse (Art. 73 and 74),
-- 20. criminal provisions (Art. 75–79),
-- 21. buy-in (Art. 79b),
-- 22. insurable salary and income (Art. 79c),
+- 12.[^art_89a-19] supervision and oversight (Art. 61–62a and 64–64c);
+- 13.[^art_89a-20] …
+- 14.[^art_89a-21] financial security (Art. 65 para. 1, 3 and 4, Art. 66 para. 4, Art. 67 and Art. 72a–72g);
+- 15. transparency (Art. 65a);
+- 16. reserves (Art. 65b);
+- 17. insurance contracts between occupational benefits schemes and insurance institutions (Art. 68 para. 3 and 4);
+- 18. asset management (Art. 71);
+- 19. legal recourse (Art. 73 and 74);
+- 20. criminal provisions (Art. 75–79);
+- 21. buy-in (Art. 79b);
+- 22. insurable salary and income (Art. 79c);
 - 23. provision of information to insured persons (Art. 86b).[^art_89a-22]
 
 <sup>7</sup> For employee benefits schemes providing old age, survivors’ and invalidity pensions but which are not subject to the VBA, such as employer-sponsored welfare funds with discretionary benefits and financing foundations, only the following provisions of the OPA apply:
@@ -1330,8 +1341,7 @@ Having heard the board of trustees, the supervisory authority may make minor ame
 - 3. liability (Art. 52);
 - 4. the licensing and duties of the auditors (Art. 52a, 52b and 52c para. 1 let. a–d and g, 2 and 3);
 - 5. the integrity and loyalty of the persons responsible, transactions with close associates and conflicts of interest (Art. 51b, 51c and 53a);
-- 6. total liquidation (Art. 53c);
-- 7. supervision and oversight (Art. 61–62a and 64–64b);
+- 6. total liquidation (Art. 53c); 7. supervision and oversight (Art. 61–62a and 64–64b);
 - 8. legal recourse (Art. 73 and 74);
 - 9. criminal provisions (Art. 75–79);
 - 10. tax treatment (Art. 80, 81 para. 1 and 83).[^art_89a-23]
@@ -1344,15 +1354,15 @@ Having heard the board of trustees, the supervisory authority may make minor ame
 
 [^art_89a-1]: Inserted by No II of the FA of 21 March 1958, in force since 1 July 1958 (AS 1958 379; BBl 1956 II 825). Originally Art. 89bis, until the entry into force of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
 [^art_89a-2]: SR 220 
-[^art_89a-3]: Amended by No II Art. 2 No 1 of the FA of 25 June 1971, in force since 1 Jan. 1972 (AS 
-[^art_89a-4]: Amended by No II Art. 2 No 1 of the FA of 25 June 1971, in force since 1 Jan. 1972 (AS 
+[^art_89a-3]: Amended by No II Art. 2 No 1 of the FA of 25 June 1971, in force since 1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241). 
+[^art_89a-4]: Amended by No II Art. 2 No 1 of the FA of 25 June 1971, in force since 1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241). 
 [^art_89a-5]: Repealed by No III of the FA of 21 June 1996, with effect from 1 Jan. 1997 (AS 1996 3067; BBl 1996 I 564 580). 
 [^art_89a-6]: SR 831.42
 [^art_89a-7]: SR 831.40
 [^art_89a-8]: Amended by No I of the FA of 25 Sept. 2015 (Employee Benefits Schemes), in force since 1 April 2016 (AS 2016 935; BBl 2014 6143 6649). 
 [^art_89a-9]: Amended by No II 1 of the FA of 11 Dec. 2009 (Measures to Facilitate the Employment of Older Persons), in force since 1 Jan. 2011 (AS 2010 4427; BBl 2007 5669). 
 [^art_89a-10]: Amended by No I of the FA of 25 Sept. 2015 (Employee Benefits Schemes), in force since 1 April 2016 (AS 2016 935; BBl 2014 6143 6649). 
-[^art_89a-11]: Inserted by Annex No 2 of the FA of 18 March 2011 (6th InvI Revision, first set of measures (AS 2011 5659; BBl 2010 1817). Amended by No I of the FA of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_89a-11]: Inserted by Annex No 2 of the FA of 18 March 2011 (6th InvI Revision, first set of measures) (AS 2011 5659; BBl 2010 1817). Amended by No I of the FA of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
 [^art_89a-12]: Inserted by No I of the FA of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
 [^art_89a-13]: Amended by Annex No 1 of the FA of 18 June 2004, in force since 1 Jan. 2005 (AS 2004 4635; BBl 2003 6399). 
 [^art_89a-14]: Inserted by No I of the FA of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
@@ -1363,14 +1373,14 @@ Having heard the board of trustees, the supervisory authority may make minor ame
 [^art_89a-19]: Amended by No II 1 of the FA of 19 March 2010 (OPA Structural Reform), in force since 1 Jan. 2012 (AS 2011 3393; BBl 2007 5669). 
 [^art_89a-20]: Repealed by No. II 1 of the FA of 19 March 2010 (OPA Structural Reform), with effect from 1 Jan. 2012 (AS 2011 3393; BBl 2007 5669). 
 [^art_89a-21]: Amended by No II 1 of the FA of 17 Dec. 2010 (Funding of benefits schemes for public corporations), in force since 1 Jan. 2012 (AS 2011 3385; BBl 2008 8411). 
-[^art_89a-22]: Inserted by Annex No 1 of the FA of 25 June 1982 on Old Age, Survivors’ and Disability Insurance (AS 1983 797; BBl 1976 I 149). Amended by Annex No 1 of the FA of 3 Oct. 2003 (1st revision of OPA), No. 6, 7, 10-12, 14 (with the exception of Art. 66 para. 4), 15, 17-20 and 23 in force since 1 April 2004, No. 3-5, 8, 9, 13, 14 (Art. 66 para. 4) and 16 in force since 1 Jan. 2005, No. 1, 21 and 22 in force since 1 Jan. 2006 (AS 2004 1677; BBl 
+[^art_89a-22]: Inserted by Annex No 1 of the FA of 25 June 1982 on Old Age, Survivors’ and Disability Insurance (AS 1983 797; BBl 1976 I 149). Amended by Annex No 1 of the FA of 3 Oct. 2003 (1st revision of OPA), No. 6, 7, 10-12, 14 (with the exception of Art. 66 para. 4), 15, 17-20 and 23 in force since 1 April 2004, No. 3-5, 8, 9, 13, 14 (Art. 66 para. 4) and 16 in force since 1 Jan. 2005, No. 1, 21 and 22 in force since 1 Jan. 2006 (AS 2004 1677; BBl 2000 2637). 
 [^art_89a-23]: Inserted by No I of the FA of 25 Sept. 2015 (Employee Benefits Schemes), in force since 1 April 2016 (AS 2016 935; BBl 2014 6143 6649). 
 [^art_89a-24]: Inserted by No I of the FA of 25 Sept. 2015 (Employee Benefits Schemes), in force since 1 April 2016 (AS 2016 935; BBl 2014 6143 6649). 
 
-## Title Two<sup>bis</sup>:[^title_twobis_129_130_collective_assets-1] [^title_twobis_129_130_collective_assets-2] Collective Assets
+## Title Two<sup>bis</sup>:[^title_twobis_134_135_collective_assets-1] [^title_twobis_134_135_collective_assets-2] Collective Assets
 
-[^title_twobis_129_130_collective_assets-1]: Corrected by the Federal Assembly Drafting Committee (Art. 58 Abs. 1 ParlA; SR 171.10). 
-[^title_twobis_129_130_collective_assets-2]: Inserted by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+[^title_twobis_134_135_collective_assets-1]: Corrected by the Federal Assembly Drafting Committee (Art. 58 Abs. 1 ParlA; SR 171.10). 
+[^title_twobis_134_135_collective_assets-2]: Inserted by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
 
 ### A. No management
 
@@ -1567,7 +1577,8 @@ A marriage contracted before a civil registrar may be annulled only on one of th
 
 Grounds for annulment are:
 
-- 1. that one of the spouses[^art_105-1] was already married at the time of the wedding and the previous marriage had not been dissolved by divorce or by the death of the previous spouse; 2. that one of the spouses lacked capacity of judgement at the time of the wedding and has not regained such capacity since;
+- 1. that one of the spouses[^art_105-1] was already married at the time of the wedding and the previous marriage had not been dissolved by divorce or by the death of the previous spouse;
+- 2. that one of the spouses lacked capacity of judgement at the time of the wedding and has not regained such capacity since;
 - 3.[^art_105-2] that the marriage was prohibited due to kinship;
 - 4.[^art_105-3] one of the spouses has no intention of living with the other, but wishes to circumvent the provisions on the admission and residence of foreign nationals;
 - 5.[^art_105-4] a spouse has not married of his or her own free will;
@@ -1600,9 +1611,8 @@ Grounds for annulment are:
 A spouse may seek a declaration of annulment if he or she:
 
 - 1. temporarily lacked capacity of judgement at the time of the wedding;
-- 2. married in error, whether because he or she did not wish to marry at all or did not wish to marry the other person;
-- 3. contracted the marriage because he or she was intentionally deceived with regard to essential personal attributes of the other spouse;
-- 4.<sup>147</sup> …
+- 2. married in error, whether because he or she did not wish to marry at all or did not wish to marry the other person; 3. contracted the marriage because he or she was intentionally deceived with regard to essential personal attributes of the other spouse;
+- 4.<sup>152</sup> …
 
 #### II. Action for annulment
 
@@ -1620,23 +1630,21 @@ A spouse may seek a declaration of annulment if he or she:
 
 <sup>2</sup> The provisions governing divorce apply mutatis mutandis to the effects of a court declaration of annulment on the spouses and their children.
 
-<sup>3</sup> The presumption of paternity in favour of the husband does not apply if the marriage is annulled because it served to circumvent the provisions on the admission and residence of foreign nationals.<sup>148</sup>
+<sup>3</sup> The presumption of paternity in favour of the husband does not apply if the marriage is annulled because it served to circumvent the provisions on the admission and residence of foreign nationals.<sup>153</sup>
 
-#### Art. 110<sup>149</sup> <a id="art-110"></a>
+#### Art. 110<sup>154</sup> <a id="art-110"></a>
 
-## Title Four:[^title_four_150_divorce_and_separation-1] Divorce and Separation
+## Title Four:[^title_four_155_divorce_and_separation-1] Divorce and Separation
 
-[^title_four_150_divorce_and_separation-1]: Amended by No I 3 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 
+[^title_four_155_divorce_and_separation-1]: Amended by No I 3 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 
 
 ## Chapter One: Requirements for Divorce
 
 ### A. Divorce by joint request
 
-#### I. Comprehensive agreement
+#### I. Comprehensive agreement 152 Repealed by No I 3 of the FA of 15 June 2012 on Measures against Forced- Marriages, with effect from 1 July 2013 (AS 2013 1035; BBl 2011 2185). 153 Inserted by Annex No II 4 of the FA of 16 Dec. 2005 on Foreign Nationals, in force since 1 Jan. 2008 (AS 2007 5437; BBl 2002 3709). 154 Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
-##### 147 Repealed by No I 3 of the FA of 15 June 2012 on Measures against Forced- Marriages, with effect from 1 July 2013 (AS 2013 1035; BBl 2011 2185). 148 Inserted by Annex No II 4 of the FA of 16 Dec. 2005 on Foreign Nationals, in force since 1 Jan. 2008 (AS 2007 5437; BBl 2002 3709). 149 Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-###### Art. 111[^art_111-1] <a id="art-111"></a>
+##### Art. 111[^art_111-1] <a id="art-111"></a>
 
 <sup>1</sup> Where the spouses jointly request divorce and submit a comprehensive agreement on the consequences of the divorce along with any necessary documents and with joint applications in respect of the children, the court shall hear the spouses both separately and together. The hearing may comprise two or more sessions.
 
@@ -1836,8 +1844,7 @@ If, having considered the pension requirements of both spouses, an equitable div
 
 <sup>2</sup> In deciding whether such a contribution is to be made and, if so, in what amount and for how long, the following factors in particular must be considered:
 
-- 1. the division of duties during the marriage;
-- 2. the duration of the marriage;
+- 1. the division of duties during the marriage; 2. the duration of the marriage;
 - 3. the standard of living during the marriage;
 - 4. the age and health of the spouses;
 - 5. the income and assets of the spouses;
@@ -1915,7 +1922,7 @@ The court may direct that the maintenance contribution will automatically increa
 
 [^art_131a-1]: Inserted by No I of the FA of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
 
-##### 3. Directions to debtors and posting security171
+##### 3. Directions to debtors and posting security176
 
 ###### Art. 132 <a id="art-132"></a>
 
@@ -1966,9 +1973,9 @@ The court may direct that the maintenance contribution will automatically increa
 
 Repealed
 
-## Title Five:[^title_five_177_general_effects_of_marria-1] General Effects of Marriage
+## Title Five:[^title_five_182_general_effects_of_marria-1] General Effects of Marriage
 
-[^title_five_177_general_effects_of_marria-1]: Amendment of Title Five in accordance with No I 1 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). See also Art. 8–8b of the Final Title below. 
+[^title_five_182_general_effects_of_marria-1]: Amendment of Title Five in accordance with No I 1 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). See also Art. 8–8b of the Final Title below. 
 
 ### A. Marital union; rights and duties of spouses
 
@@ -2197,9 +2204,9 @@ Repealed
 
 [^art_180-1]: Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829). 
 
-## Title Six:[^title_six_189_marital_property_law-1] Marital Property Law
+## Title Six:[^title_six_194_marital_property_law-1] Marital Property Law
 
-[^title_six_189_marital_property_law-1]: Amended of Title Six in accordance with No I 1 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). See also Art. 9–11a of the Final Title below. 
+[^title_six_194_marital_property_law-1]: Amended of Title Six in accordance with No I 1 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). See also Art. 9–11a of the Final Title below. 
 
 ## Chapter One: General Provisions
 
@@ -2337,7 +2344,7 @@ Whenever the separation of property regime comes into effect, the liquidation of
 
 #### Art. 195a <a id="art-195a"></a>
 
-<sup>1</sup> Each spouse may at any time require the other’s co-operation in drawing up an inventory of their joint assets in the form of a public deed.
+<sup>1</sup> Each spouse may at any time require the other’s cooperation in drawing up an inventory of their joint assets in the form of a public deed.
 
 <sup>2</sup> Such an inventory is deemed accurate if made within one year of the inclusion of such assets under the regime.
 
@@ -2361,8 +2368,7 @@ The marital property regime of participation in acquired property comprises the 
 
 - 1. the proceeds from his or her employment;
 - 2. benefits received from staff welfare schemes, social security and social welfare institutions;
-- 3. compensation for inability to work;
-- 4. income derived from his or her own property;
+- 3. compensation for inability to work; 4. income derived from his or her own property;
 - 5. property acquired to replace acquired property.
 
 #### III. Individual property
@@ -2609,7 +2615,7 @@ The marital property regime of community of property comprises the common proper
 
 ##### 2. Limited community of property
 
-###### a. Community restricted to acquired property
+###### a. Community
 
 ###### Art. 223 <a id="art-223"></a>
 
@@ -2663,7 +2669,7 @@ All assets are presumed to be common property unless proven to be the individual
 
 <sup>3</sup> The provisions governing representation of the marital union are reserved.
 
-##### 3. Use of common property for
+##### 3. Use of common property for professional or business purposes
 
 ###### Art. 229 <a id="art-229"></a>
 
@@ -2792,7 +2798,7 @@ For the purpose of valuing the common property at hand at the time of the dissol
 
 If the community of property is dissolved by the death of a spouse, the surviving spouse may request that such property as would have been his or her individual property under the participation in acquired property regime be allocated to him or her and count toward his or her share of the estate.
 
-##### 2. Home and household effects
+##### 2. Home and household
 
 ###### Art. 244 <a id="art-244"></a>
 
@@ -2856,9 +2862,9 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 
 [^division_two_kinship-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 
-## Chapter One: General Provisions[^chapter_one_general_provisions199-1]
+## Chapter One: General Provisions[^chapter_one_general_provisions204-1]
 
-[^chapter_one_general_provisions199-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
+[^chapter_one_general_provisions204-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 
 ### A. Formation of parent-child relationship in general
 
@@ -2882,9 +2888,9 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 
 [^art_254-1]: Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
-## Chapter Two: Paternity of the Husband[^chapter_two_paternity_of_the_husband203-1]
+## Chapter Two: Paternity of the Husband[^chapter_two_paternity_of_the_husband208-1]
 
-[^chapter_two_paternity_of_the_husband203-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
+[^chapter_two_paternity_of_the_husband208-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 
 ### A. Presumption
 
@@ -2916,7 +2922,7 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 [^art_256-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 [^art_256-2]: Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
 [^art_256-3]: SR 810.11
-[^art_256-4]: Amended by Art. 39 of the Federal Act on Medically Assisted Reproduction of 18 Dec. 1998 in force since 1 Jan. 2001 (AS 2000 3055; BBl 1996 III 205). 
+[^art_256-4]: Amended by Art. 39 of the Federal Act on Medically Assisted Reproduction of 18 Dec. 1998, in force since 1 Jan. 2001 (AS 2000 3055; BBl 1996 III 205). 
 
 #### II. Grounds for challenge
 
@@ -2931,7 +2937,7 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 [^art_256a-1]: Inserted by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 [^art_256a-2]: Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 
 
-##### 2. In the case of conception before marriage
+##### 2. In the case of conception before marriage or while spouses were living apart
 
 ###### Art. 256b[^art_256b-1] <a id="art-256b"></a>
 
@@ -3093,9 +3099,9 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 [^art_263-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 [^art_263-2]: Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
 
-## Chapter Four:[^chapter_four_230_adoption-1] Adoption
+## Chapter Four:[^chapter_four_235_adoption-1] Adoption
 
-[^chapter_four_230_adoption-1]: Originally Chapter Three. 
+[^chapter_four_235_adoption-1]: Originally Chapter Three. 
 
 ### A. Adoption of minors
 
@@ -3107,7 +3113,7 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 
 <sup>2</sup> Adoption is only possible, if the persons wishing to adopt the child are able to provide for the child up to the child’s majority on the basis of their age and their personal circumstances.
 
-[^art_264-1]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_264-1]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 #### II. Joint adoption
 
@@ -3117,7 +3123,7 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 
 <sup>2</sup> Exceptions from the minimum age may be made if this is necessary for the welfare of the child. The spouses must justify the exception.
 
-[^art_264a-1]: Inserted by No I 1 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_264a-1]: Inserted by No I 1 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877) 
 
 #### III. Adoption by a single person
 
@@ -3127,11 +3133,11 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 
 <sup>2</sup> A married person who is at least 28 years old is permitted to adopt alone where the other spouse permanently lacks capacity of judgement or has been of unknown whereabouts for more than 2 years or if the spouses have been separated by court order for more than 3 years.
 
-<sup>3</sup> A person living in a registered partnership who is at least 28 old is permitted to adopt a child alone if his or her registered partner permanently lacks capacity of judgement or has been of unknown whereabouts for more than 2 years.
+<sup>3</sup> A person living in a registered partnership who is at least 28 years old is permitted to adopt a child alone if his or her registered partner permanently lacks capacity of judgement or has been of unknown whereabouts for more than 2 years.
 
 <sup>4</sup> Exceptions from the minimum age may be made if this is necessary for the welfare of the child. The person wishing to adopt must justify the exception.
 
-[^art_264b-1]: Inserted by No I 1 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_264b-1]: Inserted by No I 1 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877) 
 
 #### IV. Adoption of a stepchild
 
@@ -3147,7 +3153,7 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 
 <sup>3</sup> Persons who cohabit are not permitted to be married or to be bound by a registered partnership.
 
-[^art_264c-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_264c-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 #### V. Difference in age
 
@@ -3157,7 +3163,7 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 
 <sup>2</sup> Exceptions may be made if this is necessary for the welfare of the child. The person wishing to adopt must justify the exception.
 
-[^art_264d-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_264d-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 #### VI. Consent of the child and the child protection authority
 
@@ -3167,11 +3173,11 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 
 <sup>2</sup> Where the child has a legal guardian or a legal representative, adoption requires the consent of the child protection authority even if the child is capable of judgement.
 
-[^art_265-1]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_265-1]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 #### VII. Parents’ consent[^vii_parents_consent-1]
 
-[^vii_parents_consent-1]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^vii_parents_consent-1]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 ##### 1. Form
 
@@ -3184,7 +3190,7 @@ Where one spouse shows an overriding interest in gaining sole possession of an o
 <sup>3</sup> Such consent is valid even if the persons wishing to adopt are not named or not yet determined.[^art_265a-2]
 
 [^art_265a-1]: Inserted by No I 1 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
-[^art_265a-2]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_265a-2]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 ##### 2. Time of consent
 
@@ -3219,7 +3225,7 @@ The consent of a parent may be dispensed with if the identity of that parent is 
 <sup>3</sup> …[^art_265d-3]
 
 [^art_265d-1]: Inserted by No I 1 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
-[^art_265d-2]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_265d-2]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 [^art_265d-3]: Repealed by No I of the FA of 17 June 2016 (Adoption), with effect from 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 ### B. Adoption of an adult
@@ -3236,7 +3242,7 @@ The consent of a parent may be dispensed with if the identity of that parent is 
 
 [^art_266-1]: Amended by No I 1 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
 
-### C. Effect
+### C. Effects
 
 #### I. In general
 
@@ -3250,7 +3256,7 @@ The consent of a parent may be dispensed with if the identity of that parent is 
 
 - 1. is married to;
 - 2. lives in a registered partnership with;
-- 3. cohabits with.
+- 3. cohabits with;
 
 the adopting person is not extinguished.
 
@@ -3328,7 +3334,7 @@ The citizenship of a minor is determined by provisions governing the legal effec
 
 #### IV. Representation for the child
 
-##### Art. 268a<sup>ter 258</sup> <a id="art-268ater"></a>
+##### Art. 268a<sup>ter 263</sup> <a id="art-268ater"></a>
 
 <sup>1</sup> The cantonal authority responsible for the adoption procedure shall order the child to be represented and appoint a person experienced in welfare and legal matters as the child's deputy.
 
@@ -3338,7 +3344,7 @@ The citizenship of a minor is determined by provisions governing the legal effec
 
 #### V. Taking account of the attitude of family members
 
-##### Art. 268a<sup>quater 259</sup> <a id="art-268aquater"></a>
+##### Art. 268a<sup>quater 264</sup> <a id="art-268aquater"></a>
 
 <sup>1</sup> Where the persons wishing to adopt have issue of their own, the latter’s attitude to the adoption must be taken into account.
 
@@ -3350,7 +3356,7 @@ The citizenship of a minor is determined by provisions governing the legal effec
 
 <sup>3</sup> These persons shall, if possible, be notified of the adoption decision.
 
-### Dbis.Confidential ity of adoption information
+### Dbis. Confidentiality of adoption information
 
 #### Art. 268b[^art_268b-1] <a id="art-268b"></a>
 
@@ -3372,7 +3378,7 @@ The citizenship of a minor is determined by provisions governing the legal effec
 
 <sup>3</sup> An adult child may at any time request that the personal details of his or her biological parents and further information about them be disclosed to him or her. The adult child may also request that information about the direct descendants of his or her biological parents be disclosed to him or her if the descendants are of age and have consented to the disclosure.
 
-[^art_268c-1]: Inserted by Annex No. 2 of the FA of 22 June 2001 on the Hague Adoption Convention and Measures to Protect Children in respect of Inter-Country Adoption, in force since 1 Jan. 2003 (AS 2002 3988; BBl 1999 5795). 
+[^art_268c-1]: Inserted by Annex No. 2 of the FA of 22 June 2001 on the Hague Adoption Convention and Measures to Protect Children in respect of Inter-Country Adoption (AS 2002 3988; BBl 1999 5795). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 ### Dquater. Cantonal information centre and tracing services
 
@@ -3386,7 +3392,7 @@ The citizenship of a minor is determined by provisions governing the legal effec
 
 <sup>4</sup> The cantons shall designate a body to provide advice to the biological parents, their direct descendants or the child on request.
 
-[^art_268d-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_268d-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 ### Dquinquies. Contact with the biological parents
 
@@ -3398,7 +3404,7 @@ The citizenship of a minor is determined by provisions governing the legal effec
 
 <sup>3</sup> The child may refuse contact with its biological parents at any time. The adoptive parents may not pass on information to the biological parents against the child’s will.
 
-[^art_268e-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_268e-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 ### E. Challenge
 
@@ -3446,7 +3452,7 @@ An action to challenge the adoption must be brought within six months of discove
 
 [^art_269c-1]: Inserted by No I 3 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by Annex No. 2 of the FA of 22 June 2001 on the Hague Adoption Convention and Measures to Protect Children in respect of Inter-Country Adoption, in force since 1 Jan. 2003 (AS 2002 3988; BBl 1999 5795). 
 [^art_269c-2]: Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
-[^art_269c-3]: Repealed by Annex No. 15 of the Federal Administrative Court Law of 17 June 2005, in effect since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
+[^art_269c-3]: Repealed by Annex No. 15 of the Federal Administrative Court Law of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
 
 ## Title Eight: Effects of the Parent-Child Relationship[^title_eight_effects_of_the_parent_child_-1]
 
@@ -3458,7 +3464,7 @@ An action to challenge the adoption must be brought within six months of discove
 
 ### A. Family surname
 
-#### I. Child of married parents
+#### I. Child of
 
 ##### Art. 270[^art_270-1] <a id="art-270"></a>
 
@@ -3482,7 +3488,7 @@ An action to challenge the adoption must be brought within six months of discove
 
 <sup>4</sup> A change in the allocation of parental responsibility has no effect on names. The provisions on changing names are reserved.
 
-[^art_270a-1]: Inserted by No I of the FA of 30 Sept. 2011 (Name and Citizenship; AS 2012 2569; BBl 2009 7573 7581). Amended by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077). 
+[^art_270a-1]: Inserted by No I of the FA of 30 Sept. 2011 (Name and Citizenship) (AS 2012 2569; BBl 2009 7573 7581). Amended by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077). 
 
 #### III. Consent of the child
 
@@ -3516,9 +3522,9 @@ Parents and children owe each other such support, consideration and respect as t
 
 ##### 1. Principle
 
-###### Art. 273<sup>277</sup> <a id="art-273"></a>
+###### Art. 273<sup>282</sup> <a id="art-273"></a>
 
-<sup>1</sup> Parents not granted parental responsibility or whose children are not resident with them are entitled to reasonable contact with their minor children, and their children are entitled to contact with them.<sup>278</sup>
+<sup>1</sup> Parents not granted parental responsibility or whose children are not resident with them are entitled to reasonable contact with their minor children, and their children are entitled to contact with them.<sup>283</sup>
 
 <sup>2</sup> The child protection authority may remind parents, foster parents or the child of their duties and issue them with instructions where the exercise or failure to exercise contact entitlements is detrimental to the child or where such reminder or direction is required for some other reason.
 
@@ -3526,7 +3532,7 @@ Parents and children owe each other such support, consideration and respect as t
 
 ##### 2. Restrictions
 
-###### Art. 274<sup>279</sup> <a id="art-274"></a>
+###### Art. 274<sup>284</sup> <a id="art-274"></a>
 
 <sup>1</sup> The father and the mother must refrain from any conduct that impairs the child’s relationship with the other parent or makes the task of the person with custody more difficult.[^art_274-1]
 
@@ -3538,7 +3544,7 @@ Parents and children owe each other such support, consideration and respect as t
 
 #### II. Third parties
 
-##### 277 Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 278 Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 279 Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+##### 282 Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 283 Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 284 Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 
 ###### Art. 274a[^art_274a-1] <a id="art-274a"></a>
 
@@ -3730,7 +3736,7 @@ Where maintenance contributions are set in a maintenance agreement, the agreemen
 
 #### III. Final settlement[^iii_final_settlement-1]
 
-[^iii_final_settlement-1]: Ursprünglich No II.
+[^iii_final_settlement-1]: Originally No II.
 
 ##### Art. 288[^art_288-1] <a id="art-288"></a>
 
@@ -3821,9 +3827,9 @@ If the parents are persistently neglectful in their duty of maintenance, or if t
 [^art_295-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 [^art_295-2]: Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
-## Section Three: Parental Responsibility[^section_three_parental_responsibility318-1]
+## Section Three: Parental Responsibility[^section_three_parental_responsibility323-1]
 
-[^section_three_parental_responsibility318-1]: Inserted by No I 1 of the FA of 25 June 1976 (AS 1977 237; BBl 1974 II 1). Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 
+[^section_three_parental_responsibility323-1]: Inserted by No I 1 of the FA of 25 June 1976 (AS 1977 237; BBl 1974 II 1). Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 
 
 ### A. Principles
 
@@ -3884,7 +3890,7 @@ If the parents are persistently neglectful in their duty of maintenance, or if t
 
 <sup>5</sup> Unless and until the declaration has been made, the mother has sole parental responsibility.
 
-[^art_298a-1]: Inserted by No I 4 of the FA of 26 June 1998 (AS 1999 1118; BBl 1996 I 1). Amended by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 
+[^art_298a-1]: Inserted by No I 4 of the FA of 26 June 1998 (AS 1999 1118; BBl 1996 I 1). Amended by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077). 
 
 #### II. Decision of the child protection authority
 
@@ -3934,11 +3940,11 @@ If the court upholds a paternity action, it shall order joint parental responsib
 
 If the person who adopts the child cohabits with the child’s mother or father, and there is a substantial change in the circumstances, the provision on the change of circumstances applies mutatis mutandis in the case of recognition and judgement of paternity.
 
-[^art_298e-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 
+[^art_298e-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 #### Asexies. Stepparents[^asexies_stepparents-1]
 
-[^asexies_stepparents-1]: Amended by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077). 
+[^asexies_stepparents-1]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 ##### Art. 299[^art_299-1] <a id="art-299"></a>
 
@@ -3948,7 +3954,7 @@ Each spouse must give the other reasonable support in exercising parental respon
 
 #### Asepties. Foster parents[^asepties_foster_parents-1]
 
-[^asepties_foster_parents-1]: Amended by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077). 
+[^asepties_foster_parents-1]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 ##### Art. 300[^art_300-1] <a id="art-300"></a>
 
@@ -3988,7 +3994,8 @@ Each spouse must give the other reasonable support in exercising parental respon
 
 <sup>2</sup> If parents exercise joint parental responsibility and if one parent wishes to change the child's place of residence, this requires the consent of the other parent or a decision of the court or the child protection authority if:
 
-- a. the new place of residence is outside Switzerland; or b. the change of place of residence has serious consequences for the ability of the other parent to exercise parental responsibility and have contact.
+- a. the new place of residence is outside Switzerland; or
+- b. the change of place of residence has serious consequences for the ability of the other parent to exercise parental responsibility and have contact.
 
 <sup>3</sup> If one parent has sole parental responsibility and if he or she wishes to change the child's place of residence, he must inform the other parent of this in good time.
 
@@ -4145,8 +4152,9 @@ Each spouse must give the other reasonable support in exercising parental respon
 
 ###### Art. 312[^art_312-1] <a id="art-312"></a>
 
-The child protection authority shall withdraw parental responsibility:[^art_312-2] 1. if the parents so request for good cause;
+The child protection authority shall withdraw parental responsibility:[^art_312-2]
 
+- 1. if the parents so request for good cause;
 - 2. if the parents have consented to having the child adopted in future by unnamed third parties.
 
 [^art_312-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
@@ -4186,11 +4194,11 @@ The child protection authority shall withdraw parental responsibility:[^art_312-
 
 <sup>3</sup> A child capable of judgement may appeal against a decision to refuse a hearing.
 
-[^art_314a-1]: Inserted by No II of the FA of 6 Oct. 1978 (AS 1980 31 35; BBl 1977 III 1). Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+[^art_314a-1]: Inserted by No II of the FA of 6 Oct. 1978 (AS 1980 31; BBl 1977 III 1). Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
 
 ##### 3. Representation for the child
 
-###### Art. 314a<sup>bis 373</sup> <a id="art-314abis"></a>
+###### Art. 314a<sup>bis 378</sup> <a id="art-314abis"></a>
 
 <sup>1</sup> If necessary, the child protection authority shall order the child to be represented and appoint a person experienced in welfare and legal matters as the child's deputy.
 
@@ -4210,6 +4218,49 @@ The child protection authority shall withdraw parental responsibility:[^art_312-
 <sup>2</sup> If the child is capable of judgement, he or she may petition the court directly.
 
 [^art_314b-1]: Inserted by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+
+##### 5. Right to notify
+
+###### Art. 314c[^art_314c-1] <a id="art-314c"></a>
+
+<sup>1</sup> Any person may notify the child protection authorities if a child’s physical, mental or sexual integrity appears to be at risk.
+
+<sup>2</sup> If a report is in the interest of the child, persons who are subject to professional confidentiality under the Swiss Criminal Code[^art_314c-2] are also entitled to notify the authorities. This provision does not apply to auxiliary persons bound by professional confidentiality under the Criminal Code.
+
+[^art_314c-1]: Inserted by No I of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431). 
+[^art_314c-2]: SR 311.0
+
+##### 6. Duty to notify
+
+###### Art. 314d[^art_314d-1] <a id="art-314d"></a>
+
+<sup>1</sup> The following persons, provided they are not subject to professional confidentiality under the Swiss Criminal Code[^art_314d-2], are obliged to report if there are clear indications that the physical, psychological or sexual integrity of a child is at risk and that they cannot remedy the threat as part of their professional activities:
+
+- 1. specialists from the fields of medicine, psychology, care services, childcare, education, counselling, religion and sport who have regular contact with children;
+- 2. persons who learn of such a case in their official capacity.
+
+<sup>2</sup> The duty to notify is fulfilled when a person notifies a superior.
+
+<sup>3</sup> The cantons may provide for further notification obligations.
+
+[^art_314d-1]: Inserted by No I of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431). 
+[^art_314d-2]: SR 311.0
+
+##### 7. Cooperation and administrative assistance
+
+###### Art. 314e[^art_314e-1] <a id="art-314e"></a>
+
+<sup>1</sup> The persons and third parties involved in the proceedings are obliged to cooperate in ascertaining the facts of the case. The child protection authority issues the necessary orders to protect any interests worthy of protection. If necessary, it shall issue an order for the compulsory enforcement of the duty to cooperate.
+
+<sup>2</sup> Persons bound by professional confidentiality in accordance with the Swiss Criminal Code[^art_314e-2] are entitled to cooperate without having to be released from this confidentiality requirement beforehand. This provision does not apply to auxiliary persons bound by professional confidentiality under the Criminal Code.
+
+<sup>3</sup> Persons bound by professional confidentiality in accordance with the Swiss Criminal Code are obliged to cooperate if the person entitled to confidentiality has authorised them to do so or if the superior authority or the supervisory authority has released them from professional confidentiality at the request of the child protection authority. Article 13 of the Lawyers Act of 23 June 2000[^art_314e-3] remains reserved.
+
+<sup>4</sup> Administrative authorities and courts shall pass on the necessary documentation, reports and information, provided there is no conflict with interests worthy of protection.
+
+[^art_314e-1]: Inserted by No I of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431). 
+[^art_314e-2]: SR 311.0
+[^art_314e-3]: SR 935.61
 
 #### VII. Jurisdiction
 
@@ -4275,17 +4326,17 @@ The child protection authority shall withdraw parental responsibility:[^art_312-
 [^art_316-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 [^art_316-2]: Inserted by Annex No. 2 of the FA of 22 June 2001 on the Hague Adoption Convention and Measures to Protect Children in respect of Inter-Country Adoption, in force since 1 Jan. 2003 (AS 2002 3988; BBl 1999 5795). 
 
-#### IX. Co-operation in youth support
+#### IX. Cooperation in youth support
 
 ##### Art. 317[^art_317-1] <a id="art-317"></a>
 
-The cantons issue such regulations as are required to ensure effective co-operation between the authorities and official bodies in the areas of child protection under civil law, the criminal law relating to young offenders and other youth support activities.
+The cantons issue such regulations as are required to ensure effective cooperation between the authorities and official bodies in the areas of child protection under civil law, the criminal law relating to young offenders and other youth support activities.
 
 [^art_317-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 
-## Section Four: Property of the Child[^section_four_property_of_the_child386-1]
+## Section Four: Property of the Child[^section_four_property_of_the_child398-1]
 
-[^section_four_property_of_the_child386-1]: Inserted by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
+[^section_four_property_of_the_child398-1]: Inserted by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978(AS 1977 237; BBl 1974 II 1). 
 
 ### A. Management
 
@@ -4343,7 +4394,7 @@ The cantons issue such regulations as are required to ensure effective co-operat
 
 [^art_322-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 
-#### III. Employment income, professional and business assets
+#### III. Employment income, professional and
 
 ##### Art. 323[^art_323-1] <a id="art-323"></a>
 
@@ -4401,9 +4452,9 @@ On termination of parental responsibility or the parents’ management, the pare
 
 [^art_327-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1). 
 
-## Section Five:[^section_five_399_minors_subject_to_guard-1] Minors subject to Guardianship
+## Section Five:[^section_five_411_minors_subject_to_guard-1] Minors subject to Guardianship
 
-[^section_five_399_minors_subject_to_guard-1]: Inserted by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+[^section_five_411_minors_subject_to_guard-1]: Inserted by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
 
 ### A. Principle
 
@@ -4478,8 +4529,8 @@ A child subject to guardianship has the same legal status as a child subject to 
 
 <sup>2</sup> The authority extends over all persons living in the household, whether relatives by blood[^art_331-1] or by marriage or employees or persons in a similar position based on a contractual relationship.[^art_331-2]
 
-[^art_331-1]: Amended by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
-[^art_331-2]: Amended by No II Art. 2 No. 2 of the FA of 25 June 1971, in force since 1 Jan. 1972 (AS 
+[^art_331-1]: Term amended by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
+[^art_331-2]: Amended by No II Art. 2 No. 2 of the FA of 25 June 1971, in force since 1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241). 
 
 ### B. Effect
 
@@ -4521,7 +4572,7 @@ A child subject to guardianship has the same legal status as a child subject to 
 
 ##### 2. Asserting claims
 
-###### Art. 334<sup>bis 412</sup> <a id="art-334bis"></a>
+###### Art. 334<sup>bis 424</sup> <a id="art-334bis"></a>
 
 <sup>1</sup> The compensation due to children or grandchildren may be claimed on the debtor’s death.
 
@@ -4577,7 +4628,9 @@ The agreement establishing joint ownership in undivided shares is valid only if 
 
 <sup>3</sup> For the duration of their joint ownership in undivided shares, they may neither seek a division of the property nor dispose of their own share.
 
-##### 2. Management and representa-
+##### 2. Management and representation
+
+###### a. In general
 
 ###### Art. 340 <a id="art-340"></a>
 
@@ -4671,9 +4724,9 @@ Joint ownership in undivided shares is dissolved:
 
 [^art_359-1]: Repealed by No II 21 of the FA of 15 Dec. 1989 on Approval of Cantonal Decrees by the Federal Government, with effect from 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).  
 
-## Division Three:[^division_three_415_the_protection_of_adu-1] The Protection of Adults
+## Division Three:[^division_three_427_the_protection_of_adu-1] The Protection of Adults
 
-[^division_three_415_the_protection_of_adu-1]: Amended by No I 1 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
+[^division_three_427_the_protection_of_adu-1]: Amended by No I 1 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
 
 ## Title Ten: Own Arrangements for Care and Statutory Measures Section One: Own Arrangements for Care Subsection One: The Advance Care Directive 
 
@@ -4817,8 +4870,7 @@ The appointee may request the adult protection authority to interpret the advanc
 <sup>1</sup> Any person closely related to the patient may contact the adult protection authority in writing and claim that:
 
 - 1. the patient decree is not being complied with;
-- 2. the interests of the patient are being endangered or no longer safeguarded;
-- 3. the patient decree is not based on the patient's free will.
+- 2. the interests of the patient are being endangered or no longer safeguarded; 3. the patient decree is not based on the patient's free will.
 
 <sup>2</sup> The provision on intervention by the adult protection authority in the case of an advance care directive applies mutatis mutandis.
 
@@ -4877,7 +4929,7 @@ The exercise of the right to act as representative is governed by the provisions
 - 1. a person appointed in a patient decree or in an advance care directive;
 - 2. a deputy with a right to act as representative in relation to medical procedures;
 - 3. any person who as a spouse or registered partner cohabits with the person lacking capacity of judgement or who regularly and personally provides him or her with support;
-- 4. any person who cohabits with the person lacking capacity of judgement or who regularly and personally provides him or her with support;
+- 4. any person who cohabits with the person lacking capacity of judgement and who regularly and personally provides him or her with support;
 - 5. issue who regularly and personally provide the person lacking capacity of judgement with support;
 - 6. the parents, if they regularly and personally provide the person lacking capacity of judgement with support;
 - 7. siblings, if they regularly and personally provide the person lacking capacity of judgement with support.
@@ -5107,9 +5159,11 @@ Assistance, representative and advisory deputyships may be combined with each ot
 
 <sup>1</sup> The adult protection authority shall appoint as deputy a natural person who has the personal aptitude and knowledge to carry out the planned tasks, who has the time required to do so and who can carry out the tasks in person. Where circumstances require, it may appoint two or more persons.
 
-<sup>2</sup> The appointed person is obliged to accept the deputyship unless there is good cause for not doing so.
+<sup>2</sup> The person may only be appointed with their consent.[^art_400-1]
 
 <sup>3</sup> The adult protection authority shall ensure that the deputy receives the instructions, advice and support that he or she requires
+
+[^art_400-1]: Inserted by No I 1 of the FA of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 2801; BBl 2017 1811 3205). 
 
 #### II. Wishes of the client or his or her closely associated persons
 
@@ -5549,7 +5603,12 @@ Measures restricting the patient's freedom of movement in the institution are go
 
 <sup>1</sup> Any person may notify the adult protection authority if a person appears to be in need of assistance. The provisions on professional confidentiality are reserved.
 
-<sup>2</sup> Any person who while acting in an official capacity learns that a person needs assistance is required to notify the adult protection authority. The cantons may provide for further notification obligations.
+<sup>2</sup> Any person who while acting in an official capacity learns that a person needs assistance and is unable to provide this assistance in the context of their professional activities is required to notify the adult protection authority. The provisions on professional confidentiality remain reserved.[^art_443-1]
+
+<sup>3</sup> The cantons may provide for further notification obligations.[^art_443-2]
+
+[^art_443-1]: Inserted by No I of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431). 
+[^art_443-2]: Inserted by No I of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431). 
 
 ### B. Verification of jurisdiction
 
@@ -5599,11 +5658,13 @@ Measures restricting the patient's freedom of movement in the institution are go
 
 <sup>1</sup> The persons participating in the proceedings and third parties are obliged to cooperate in the enquiries into the circumstances. The adult protection authority shall make the arrangements required to safeguard legitimate interests. If necessary, it shall order the enforcement of the duty to cooperate.
 
-<sup>2</sup> Doctors, dentists, pharmacists and midwives, together with their auxiliary personnel are only obliged to cooperate if the person entitled to confidentiality has authorised them to do so or if their superior has relieved them of the obligation of professional secrecy at the request of the adult protection authority.
+<sup>2</sup> Doctors, dentists, pharmacists, midwives and birth assistants, chiropractors and psychologists and their auxiliary personnel are only obliged to cooperate if the person entitled to confidentiality has au-thorised them to do so or if a superior authority or the supervisory authority has relieved them of the obligation of professional confidentiality at their own request or at the request of the adult protection authority.[^art_448-1]
 
 <sup>3</sup> Members of the clergy, lawyers, defence agents, mediators and former welfare deputies appointed in the case are not subject to the obligation to cooperate.
 
 <sup>4</sup> Administrative authorities and courts shall hand over the required files, draw up reports and provide information unless legitimate inter-ests require otherwise.
+
+[^art_448-1]: Amended by No I of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431). 
 
 ### G. Assessment in an institution
 
@@ -5720,7 +5781,7 @@ In addition, the provisions of the Civil Procedure Ordinance apply mutatis mutan
 
 ## Section Three: Relationship with Third parties and Duty of Cooperation 
 
-### A. Duty of confidentiality and information
+### A. Duty of confidentiality
 
 #### Art. 451 <a id="art-451"></a>
 
@@ -5744,7 +5805,7 @@ In addition, the provisions of the Civil Procedure Ordinance apply mutatis mutan
 
 <sup>1</sup> If there is a serious risk that a person in need will endanger himself or herself or commit a felony or misdemeanour that seriously damages another person physically or mentally or causes them material loss, the adult protection authority shall cooperate with the agencies concerned and the police.
 
-<sup>2</sup> In such cases, persons subject to official or professional secrecy are entitled to notify the adult protection authority.
+<sup>2</sup> In such cases, persons subject to official or professional confidentiality are entitled to notify the adult protection authority.
 
 ## Section Four: Accountability
 
@@ -5782,7 +5843,7 @@ The liability of a person entrusted with another's care as well as that of a spo
 
 ### A. Related[^a_related_heirs-1] heirs
 
-[^a_related_heirs-1]: Amended by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
+[^a_related_heirs-1]: Term amended by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
 
 #### I. Issue
 
@@ -5846,7 +5907,7 @@ Surviving spouses and registered partners receive:
 
 #### Art. 463–464[^art_463-1] <a id="art-463"></a> <a id="art-464"></a>
 
-[^art_463-1]: Repealed by No I 2 of the FA of 5 Oct. 1984, with effect from 1 Jan 1988 (AS 1986 122; BBl 1979 II 1191). 
+[^art_463-1]: Repealed by No I 2 of the FA of 5 Oct. 1984, with effect from 1 Jan 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). 
 
 #### C…
 
@@ -5921,7 +5982,7 @@ The statutory entitlement is:
 
 ##### Art. 472[^art_472-1] <a id="art-472"></a>
 
-[^art_472-1]: Repealed by No I 2 of the FA of 5 Oct. 1984 (AS 1986 122; BBl 1979 II 1191). 
+[^art_472-1]: Repealed by No I 2 of the FA of 5 Oct. 1984 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). 
 
 #### IV. Dispositions in favour of the spouse
 
@@ -5931,11 +5992,10 @@ The statutory entitlement is:
 
 <sup>2</sup> This usufruct shall replace the statutory succession right due to the spouse where the common issue are co-heirs with the spouse. In addition to this usufruct, the disposable part is one-quarter of the estate.[^art_473-2]
 
-<sup>3</sup> If the surviving spouse remarries, the usufruct ceases to apply to that part of the estate which, on succession, could not have been encumbered by a usufruct under the provisions ordinarily governing the statutory entitlements of the deceased’s issue.[^art_473-3]
+<sup>3</sup> If the surviving spouse remarries, the usufruct ceases to apply to that part of the estate which, on succession, could not have been encumbered by a usufruct under the provisions ordinarily governing the statutory entitlements of the deceased’s issue.<sup>451</sup>
 
-[^art_473-1]: Amended by No I of the Swiss Civil Code of 5 Oct. 2001, in force since 1 March 2002 (AS 2002 269 270; BBl 2001 1121 2011 2111). 
-[^art_473-2]: Amended by No I of the Swiss Civil Code of 5 Oct. 2001, in force since 1 March 2002 (AS 2002 269 270; BBl 2001 1121 2011 2111). 
-[^art_473-3]: Amended by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). 
+[^art_473-1]: Amended by No I of the Swiss Civil Code of 5 Oct. 2001, in force since 1 March 2002 (AS 2002 269; BBl 2001 1121 2011 2111). 
+[^art_473-2]: Amended by No I of the Swiss Civil Code of 5 Oct. 2001, in force since 1 March 2002 (AS 2002 269; BBl 2001 1121 2011 2111). 
 
 #### V. Calculation of the disposable part
 
@@ -5974,7 +6034,9 @@ The testator has the power to deprive an heir of his or her statutory entitlemen
 
 #### II. Effect
 
-##### Art. 478 <a id="art-478"></a>
+##### 451 Amended by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+
+###### Art. 478 <a id="art-478"></a>
 
 <sup>1</sup> The disinherited person may neither participate in the estate nor bring an action in abatement.
 
@@ -6102,7 +6164,7 @@ In his or her disposition, the testator may designate one or more persons to who
 
 #### IV. Legal status
 
-##### 1. Of the provisional heir
+##### 1. Of the
 
 ###### Art. 491 <a id="art-491"></a>
 
@@ -6152,9 +6214,7 @@ In his or her disposition, the testator may designate one or more persons to who
 
 #### II. Renunciation of inheritance
 
-##### 1. Significance
-
-###### Art. 495 <a id="art-495"></a>
+##### Art. 495 <a id="art-495"></a>
 
 <sup>1</sup> The testator may conclude an inheritance renunciation contract with an heir with or without valuable consideration.
 
@@ -6233,7 +6293,7 @@ A will by public deed is made in the presence of two witnesses by a public offic
 <sup>2</sup> No disposition may be made in the will in favour of any authenticating officer or witness or his or her lineal relatives, siblings or spouse.
 
 [^art_503-1]: The suspension of civil rights and privileges due to criminal conviction has been abolished (see AS 1971 777; BBl 1965 I 561 and AS 1974 55; BBl 1974 I 1457). 
-[^art_503-2]: Amended by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
+[^art_503-2]: Term amended by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
 
 ###### f. Safekeeping of wills
 
@@ -6345,8 +6405,6 @@ A person entitled to benefits inter vivos under a contract of succession may dec
 
 <sup>2</sup> Where at the time of the heir’s death the testator has been enriched as a result of the contract of succession, unless otherwise provided, the heirs of the deceased may demand restitution of the amount involved.
 
-SR 220
-
 ### C. Restriction of testamentary freedom
 
 #### Art. 516 <a id="art-516"></a>
@@ -6374,6 +6432,8 @@ If a testator becomes subject to a restriction of testamentary freedom after he 
 <sup>2</sup> The executors’ function is to represent the testator’s wishes and, in particular, to administer the estate, settle debts left by the testator, distribute legacies and divide the estate in accordance with the testator’s instructions or as required by law.
 
 <sup>3</sup> Where more than one executor has been appointed, these powers are exercised jointly, unless the testator has provided otherwise.
+
+SR 220
 
 ## Section Six: Declaration of Invalidity and Abatement of Dispositions 
 
@@ -6475,7 +6535,8 @@ The following are subject to abatement in the same manner as testamentary dispos
 
 - 1. advances against a person’s share of an inheritance made in the form of wedding gifts, settlements or assignments of assets, to the extent these are not subject to hotchpot;
 - 2. compensation payments in settlement of future rights of inheritance;
-- 3. gifts that were freely revocable by the deceased or made in the five years prior to his or her death, with the exception of customary occasional gifts; 4. assets alienated by the deceased with the obvious intention of circumventing the limitations on his or her testamentary freedom.
+- 3. gifts that were freely revocable by the deceased or made in the five years prior to his or her death, with the exception of customary occasional gifts;
+- 4. assets alienated by the deceased with the obvious intention of circumventing the limitations on his or her testamentary freedom.
 
 ###### b. Restitution
 
@@ -6724,8 +6785,9 @@ The order to seal the estate is given whenever provided for by cantonal law.
 
 <sup>1</sup> The order to draw up an inventory is given:
 
-- 1. where an heir is under guardianship or is to be made a ward of court; 2. where an heir is permanently absent and without representation;
-- 3. at the request of one of the heirs.
+- 1. where an heir is under guardianship or is to be made a ward of court;
+- 2. where an heir is permanently absent and without representation;
+- 3. at the request of one of the heirs;
 - 4. where an adult heir is or is to be made subject to a general deputyship.[^art_553-1]
 
 <sup>2</sup> The inventory is drawn up in accordance with the provisions of cantonal law and normally must be completed within two months of the death of the deceased.
@@ -6817,7 +6879,7 @@ The order to seal the estate is given whenever provided for by cantonal law.
 
 ##### Art. 561[^art_561-1] <a id="art-561"></a>
 
-[^art_561-1]: Repealed by No I 2 of the FA of 5 Oct. 1984, with effect from 1 Jan. 1988 (AS 1986 122; BBl 1979 II 1191). 
+[^art_561-1]: Repealed by No I 2 of the FA of 5 Oct. 1984, with effect from 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). 
 
 #### III. Legatees
 
@@ -6838,6 +6900,8 @@ The order to seal the estate is given whenever provided for by cantonal law.
 <sup>1</sup> Where the bequest to the legatee is a usufruct or annuity or other recurring benefit, unless otherwise stipulated, his or her claim is determined according to the provisions of property law and the Code of Obligations.
 
 <sup>2</sup> If the legacy is a life assurance claim maturing on the death of the testator, the legatee is entitled to assert that claim directly.
+
+##### 3. Relationship between creditors and legatees
 
 ###### Art. 564 <a id="art-564"></a>
 
@@ -7099,7 +7163,7 @@ Where an estate passes to a state authority, a formal call to account is made ex
 
 ### A. Requirements
 
-#### I. At the request of an heir
+#### I. At the request
 
 ##### Art. 593 <a id="art-593"></a>
 
@@ -7139,7 +7203,7 @@ Where an estate passes to a state authority, a formal call to account is made ex
 
 <sup>3</sup> The heirs are entitled even during the liquidation process to request that some or all of the objects and monies that are not required for the liquidation be released into their possession.
 
-#### III. Liquidation by the bankruptcy office
+#### III. Liquidation by the bankrupt-
 
 ##### Art. 597 <a id="art-597"></a>
 
@@ -7152,6 +7216,10 @@ If the estate is overindebted, its liquidation is carried out by the bankruptcy 
 #### Art. 598 <a id="art-598"></a>
 
 <sup>1</sup> A person who believes that, as a legal or named heir, he or she has a better claim than the current possessor to an estate or a part thereof may assert his or her claim by bringing an action for recovery of inheritance.
+
+<sup>2</sup> …[^art_598-1]
+
+[^art_598-1]: Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
 ### B. Effect
 
@@ -7179,7 +7247,7 @@ The right of a legatee to bring an action prescribes ten years after notificatio
 
 ### A. Effect of succession
 
-#### I. Community of heirs
+#### I. Community of
 
 ##### Art. 602 <a id="art-602"></a>
 
@@ -7340,9 +7408,7 @@ If as a result of the division an heir receives estate property that is pledged 
 
 #### IV. Land
 
-##### 1. Method of allocation
-
-###### a. Imputed value
+##### 1. Method of
 
 ###### Art. 617[^art_617-1] <a id="art-617"></a>
 
@@ -7356,7 +7422,10 @@ Land is charged to the heirs’ portions at its market value as at the time of t
 
 <sup>1</sup> Where the heirs are unable to agree on the market value, it is estimated by an officially appointed expert.[^art_618-1]
 
+<sup>2</sup> …[^art_618-2]
+
 [^art_618-1]: Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
+[^art_618-2]: Repealed by No I 1 of the FA of 6 Oct. 1972, with effect from 15 Feb. 1994 (AS 1973 93; BBl 1970 I 805, 1971 I 737). 
 
 #### V. Agricultural businesses and land
 
@@ -7367,7 +7436,7 @@ The method of including and allocating agricultural enterprises and agricultural
 [^art_619-1]: Amended by Art. 92 No 1 of the FA of 4 Oct. 1991 on Rural Land Rights, in force since 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953). 
 [^art_619-2]: SR 211.412.11 
 
-##### Art. 620-625[^art_620-1] <a id="art-620"></a> <a id="art-621"></a> <a id="art-622"></a> <a id="art-623"></a> <a id="art-624"></a> <a id="art-625"></a>
+##### Art. 620–625[^art_620-1] <a id="art-620"></a> <a id="art-621"></a> <a id="art-622"></a> <a id="art-623"></a> <a id="art-624"></a> <a id="art-625"></a>
 
 [^art_620-1]: Repealed by Art. 92 No 1 of the FA of 4 Oct 1991 on Rural Land Rights with effect from 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953). 
 
@@ -7646,7 +7715,7 @@ Maintenance, reconstruction and renovation work necessary to preserve the object
 
 <sup>2</sup> If such works are commissioned with the consent of the majority of the co-owners who also represent a majority share in the object, they may be carried out even against the wishes of a dissenting co-owner providing they do not permanently impair the latter’s right of use and enjoyment and the other co-owners compensate him or her for the merely temporary impairment and assume his or her share of the costs.
 
-[^art_647e-1]: Inserted by No I of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461). 
+[^art_647e-1]: Inserted by No I of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993 ; BBl 1962 II 1461). 
 
 ##### 6. Power of disposal over the object
 
@@ -7684,8 +7753,6 @@ The use and administration rules agreed by the co-owners, their administrative d
 [^art_649a-2]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
 
 ##### 9. Exclusion from collective ownership
-
-###### a. Co-owners
 
 ###### Art. 649b[^art_649b-1] <a id="art-649b"></a>
 
@@ -7768,7 +7835,7 @@ If several persons bound together into a community by legal provision or contrac
 
 <sup>2</sup> Unless otherwise provided, division of the object is effected according to the provisions governing co-ownership.
 
-#### III. Joint ownership of agricultural
+#### III. Joint ownership of agricultural enterprises and land
 
 ##### Art. 654a[^art_654a-1] <a id="art-654a"></a>
 
@@ -7781,7 +7848,9 @@ The dissolution of joint ownership of agricultural enterprises and agricultural 
 
 ### A. Subject matter
 
-#### I. Immovable property493
+#### I. Immovable property[^i_immovable_property-1]
+
+[^i_immovable_property-1]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
 
 ##### Art. 655[^art_655-1] <a id="art-655"></a>
 
@@ -7979,7 +8048,7 @@ If a legal entity or other rights holder that is recorded in the land register a
 
 #### II. Boundaries
 
-##### 1. Type of
+##### 1. Type of boundary
 
 ###### Art. 668 <a id="art-668"></a>
 
@@ -8366,7 +8435,7 @@ The Confederation, cantons and communes reserve the right to impose restrictions
 
 <sup>3</sup> Cantonal legislation may further facilitate the realisation of such land improvements and may declare that the corresponding provisions also apply to building land and to areas designated as being in permanent danger of ground displacement.[^art_703-2]
 
-[^art_703-1]: Amended by Art. 121 of the Agriculture Act, in force since 1 Jan. 1954 (AS 1953 1073; BBl 1951 I 130). 
+[^art_703-1]: Amended by Art. 121 of the Agriculture Act of 3 oct. 1951, in force since 1 Jan. 1954 (AS 1953 1073; BBl 1951 I 130). 
 [^art_703-2]: Amended by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953). 
 
 ### C. Rights to springs and wells
@@ -8449,9 +8518,9 @@ The cantons have the right to determine the extent to which privately owned spri
 
 Owners of drinking water utilities have the right to expropriate the land surrounding their springs to the extent necessary to protect them from contamination.
 
-## Chapter Three:[^chapter_three_526_condominium-1] Condominium
+## Chapter Three:[^chapter_three_542_condominium-1] Condominium
 
-[^chapter_three_526_condominium-1]: Inserted by No II of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461). 
+[^chapter_three_542_condominium-1]: Inserted by No II of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461). 
 
 ### A. Definition and object
 
@@ -8506,7 +8575,7 @@ Owners of drinking water utilities have the right to expropriate the land surrou
 
 <sup>3</sup> In order to be valid, the constitution of condominium must be executed in the form of a public deed or, where provided for in a testamentary disposition or in a contract of division of estate, in the form prescribed by the law of succession.
 
-#### II. Layout of the condominium units and shares in the property528
+#### II. Layout of the condominium units and shares in the property544
 
 ##### Art. 712e <a id="art-712e"></a>
 
@@ -8819,8 +8888,8 @@ Ownership of an ownerless chattel is acquired by the act of taking it into posse
 
 <sup>3</sup> The finder, and in the case of treasure trove also the owner is entitled to an appropriate finder’s reward not exceeding one-half of the value of the find.
 
-[^art_724-1]: Amended by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2008 535). 
-[^art_724-2]: Inserted by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2008 535). 
+[^art_724-1]: Amended by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535). 
+[^art_724-2]: Inserted by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535). 
 
 #### IV. Driftage
 
@@ -8866,7 +8935,7 @@ Ownership of an ownerless chattel is acquired by the act of taking it into posse
 
 [^art_728-1]: Inserted by No I of the FA of 4 Oct. 2002 (Article of Basic Principles: Animals), in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806). 
 [^art_728-2]: SR 444.1
-[^art_728-3]: Inserted by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2008 535). 
+[^art_728-3]: Inserted by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535). 
 
 ### C. Loss
 
@@ -9048,7 +9117,7 @@ In the absence of any other specific arrangement in a given case, cantonal law a
 
 ###### Art. 747[^art_747-1] <a id="art-747"></a>
 
-[^art_747-1]: Repealed by No I 2 of the FA of 5 Oct. 1984, with effect from 1 Jan. 1988 (AS 1986 122; BBl 1979 II 1191). 
+[^art_747-1]: Repealed by No I 2 of the FA of 5 Oct. 1984, with effect from 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). 
 
 #### III. Extinction
 
@@ -9857,6 +9926,8 @@ If a subordinate mortgage right is created and no higher-ranking mortgage exists
 
 <sup>2</sup> Creditors of the same rank are entitled to equal satisfaction.
 
+##### 3. Extent of security
+
 ###### Art. 818 <a id="art-818"></a>
 
 <sup>1</sup> A mortgage right secures the creditor:
@@ -10097,9 +10168,9 @@ If more than one statutory building contractor’s lien is recorded in the land 
 
 <sup>3</sup> Once an interested party has had the beginning of the work noted in the land register, until the time limit for registration has expired, liens may only be registered in the form of mortgage contracts.
 
-## Chapter Three:[^chapter_three_589_mortgage_certificates-1] Mortgage Certificates
+## Chapter Three:[^chapter_three_605_mortgage_certificates-1] Mortgage Certificates
 
-[^chapter_three_589_mortgage_certificates-1]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
+[^chapter_three_605_mortgage_certificates-1]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
 
 ### A. Mortgage certificate
 
@@ -10226,7 +10297,8 @@ A mortgage certificate on paper may not be deleted from the land register before
 
 <sup>2</sup> If the creditor fails to come forward within this period and if an investigation concludes that there is a high probability that a valid claim no longer exists, the court shall:
 
-- 1. in the case of a register mortgage certificate, delete the lien from the land register; or 2. cancel the mortgage certificate on paper and delete the lien from the land register.
+- 1. in the case of a register mortgage certificate, delete the lien from the land register; or
+- 2. cancel the mortgage certificate on paper and delete the lien from the land register.
 
 ### B. Register mortgage certificate
 
@@ -10406,7 +10478,7 @@ The pledgee may only give the pledged chattel in further pledge with the pledger
 
 #### III. Effect
 
-##### 1. Rights of the
+##### 1. Rights of the pledgee
 
 ###### Art. 891 <a id="art-891"></a>
 
@@ -10625,7 +10697,7 @@ A chattel is pawned by delivering it to the pawnbroker against receipt.
 
 <sup>2</sup> If the pawnbroker has expressly reserved the right to return the pawned chattel to any bearer of the pawn receipt, he or she may do so as long as he or she does not know and could not reasonably be ex-pected to know that the bearer acquired the receipt unlawfully.
 
-### C. Purchase with right of repurchase
+### C. Purchase with right of repur-
 
 #### Art. 914 <a id="art-914"></a>
 
@@ -10773,7 +10845,7 @@ The possessor of a chattel may invoke the presumption of his or her better right
 
 ##### 4. Power of disposal and right of restitution
 
-###### a. Entrusted objects
+###### a. Entrusted
 
 ###### Art. 933 <a id="art-933"></a>
 
@@ -10793,7 +10865,7 @@ A person who takes possession of a chattel in good faith in order to become its 
 
 [^art_934-1]: Amended by No I of the FA of 4 Oct. 2002 (Article of Basic Principles: Animals), in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5086). 
 [^art_934-2]: SR 444.1
-[^art_934-3]: Inserted by Art. 32 No 1 of the Federal Act on Transfer of Cultural Heritage of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2008 535). 
+[^art_934-3]: Inserted by Art. 32 No 1 of the Federal Act on Transfer of Cultural Heritage of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535). 
 
 ###### c. Cash and bearer securities
 
@@ -10901,10 +10973,6 @@ A possessor fulfilling the requirements of adverse possession may count his or h
 
 <sup>2</sup> If registered immovable property is transformed into property that is not subject to registration, it is deleted from the land register.
 
-<sup>3</sup> …[^art_944-1]
-
-[^art_944-1]: Repealed by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immoveable Property Law) and the Code of Obligations (Sale of Immoveable Property), with effect from 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953). 
-
 ##### 3. Registers
 
 ###### a. Main Register
@@ -10967,7 +11035,8 @@ A possessor fulfilling the requirements of adverse possession may count his or h
 
 <sup>2</sup> The Federal Council regulates:
 
-- 1. the authorisation procedure; 2. the scope and technical details of the electronic land register, particularly the procedure by which entries become effective;
+- 1. the authorisation procedure;
+- 2. the scope and technical details of the electronic land register, particularly the procedure by which entries become effective;
 - 3. whether and on what conditions electronic communication with the land register is permissible;
 - 4. whether and on what conditions the public will be given access to unrestricted data recorded in the main register;
 - 5. data access, the logging of retrieval requests and conditions for the withdrawal of user entitlements in the event of abuse;
@@ -10977,6 +11046,30 @@ A possessor fulfilling the requirements of adverse possession may count his or h
 <sup>3</sup> The Federal Department of Justice and Police and the Federal Department of Defence, Civil Protection and Sport define data models and standard interfaces for the land register and official land surveys.
 
 [^art_949a-1]: Inserted by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land; AS 1993 1404; BBl 1988 III 953). Amended by No 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679). 
+
+###### 4a. …
+
+###### Art. 949b[^art_949b-1] <a id="art-949b"></a>
+
+[^art_949b-1]: Not yet in force (AS 2018 4017).
+
+###### Art. 949c[^art_949c-1] <a id="art-949c"></a>
+
+[^art_949c-1]: Not yet in force (AS 2018 4017).
+
+###### 4c. Commissioning private individuals to use the electronic version of the land register
+
+###### Art. 949d[^art_949d-1] <a id="art-949d"></a>
+
+<sup>1</sup> The cantons which maintain the land register electronically may commission private individuals to:
+
+- 1. ensure access to the data in the land register in the retrieval process;
+- 2. ensure public access to the data of the main register which can be viewed without proof of interest;
+- 3. to carry out electronic transactions with the land registry.
+
+<sup>2</sup> The commissioned individuals are subject to the oversight of the cantons and of the Confederation.
+
+[^art_949d-1]: Inserted by No I 2 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2019 (AS 2018 4017; BBl 2014 3551). 
 
 ##### 5. Official cadastral survey
 
@@ -11114,12 +11207,12 @@ The following rights to immovable property are recorded in the land register:
 <sup>1</sup> Restrictions on powers of disposal may be entered under priority notice for individual parcels of land if they result from:
 
 - 1. an official order made to secure disputed or enforceable claims;
-- 2.<sup>616</sup> a distraint order;
+- 2.<sup>635</sup> a distraint order;
 - 3.[^art_960-1] a case in which entry under priority notice is envisaged by law, such as a remainderman’s expectancy.
 
 <sup>2</sup> On entry under priority notice, the restrictions on powers of disposal become effective against all subsequently acquired rights.
 
-[^art_960-1]: Amended by No I 4 pf the Federal Act of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 
+[^art_960-1]: Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). 
 
 ###### c. Provisional entries
 
@@ -11138,7 +11231,7 @@ The following rights to immovable property are recorded in the land register:
 
 ###### d. Entry of subordinate rights
 
-###### 616 Amended by Annex No. 4 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+###### 635 Amended by Annex No. 4 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 
 ###### Art. 961a[^art_961a-1] <a id="art-961a"></a>
 
@@ -11401,7 +11494,7 @@ The land register may delete an entry ex officio if the entry:
 
 [^art_976c-1]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
 
-#### IV. Corrections633
+#### IV. Corrections652
 
 ##### Art. 977 <a id="art-977"></a>
 
@@ -11423,7 +11516,7 @@ The land register may delete an entry ex officio if the entry:
 
 #### I. General rule of non-retroactive effect
 
-##### 633 Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+##### 652 Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 
 ###### Art. 1 <a id="art-1-2"></a>
 
@@ -11730,7 +11823,7 @@ In the case of a separation of property established by operation of the law or b
 
 If the spouses agreed to a separation of property under the previous law, they are subject in future to the new provisions on the separation of property.
 
-[^art_10c-1]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 AS 1986 153 Art. 1; BBl 1979 II 1191). 
+[^art_10c-1]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). 
 
 ###### e. Marital agreements concluded with a view to the new law coming into force
 
@@ -11802,9 +11895,9 @@ If the marital property rights change when the Federal Act of 5 October 1984 com
 
 ###### Art. 12b[^art_12b-1] <a id="art-12b"></a>
 
-The new law applies to adoption procedures pending at the time the amendment of 17 June 2016comes into force.
+The new law applies to adoption procedures pending at the time the amendment of 17 June 2016 comes into force.
 
-[^art_12b-1]: Inserted by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
+[^art_12b-1]: Inserted by No I 3 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
 ##### 3. Application of the new law
 
@@ -11812,9 +11905,9 @@ The new law applies to adoption procedures pending at the time the amendment of 
 
 The provisions of the amendment of 17 June 2016 on the confidentiality of adoption information, on information about the biological parents and their direct descendants and on the possibility of arranging contact between the biological parents and the child also apply to adoptions which are granted prior to the amendment coming into force or which are pending at the time it comes into force.
 
-[^art_12c-1]: Inserted by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200). 
+[^art_12c-1]: Inserted by No I 3 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
-###### Art. 12c<sup>bis681</sup> <a id="art-12cbis"></a>
+###### Art. 12c<sup>bis700</sup> <a id="art-12cbis"></a>
 
 #### IIIter. Contesting a declaration of legitimacy
 
@@ -11862,7 +11955,7 @@ Any person who attains majority due to the Federal Act of 7 October 1994 coming 
 
 The child may apply for the revision of any maintenance payments set in an approved maintenance agreement or in a decision before the amendment of 20 March 2015 came into force. If they were set at the same time as maintenance payments to one of the parents, payments shall only be revised if there has been a substantial change in circumstances.
 
-[^art_13c-1]: Inserted by No I of the FA of 7 Oct. 1994 (AS 1995 1126; BBl 1993 I 1169). Amended by No I of the FA of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 
+[^art_13c-1]: Inserted by No I of the FA of 7 Oct. 1994 (AS 1995 1126; BBl 1993 I 1169). Amended by No I of the FA of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ##### 2. Pending proceedings
 
@@ -11937,6 +12030,10 @@ The child may apply for the revision of any maintenance payments set in an appro
 
 <sup>3</sup> The contesting of a disposition on the grounds that the testator exceeded his or her testamentary freedom or due to the nature of the disposition is governed in the case of all testamentary dispositions by the provisions of the new law if the deceased died after the commencement of this Code.
 
+### E. Property law
+
+#### I. Rights in rem in general
+
 ##### Art. 17 <a id="art-17-2"></a>
 
 <sup>1</sup> Rights in rem existing when this Code comes into force continue to be recognised under the new law subject to the reservation of the regulations on the land register.
@@ -11979,13 +12076,13 @@ The child may apply for the revision of any maintenance payments set in an appro
 
 ###### a. Original
 
-###### Art. 20<sup>bis 695</sup> <a id="art-20bis"></a>
+###### Art. 20<sup>bis 714</sup> <a id="art-20bis"></a>
 
 Condominium governed by the former cantonal law is subject to the new provisions of this Code even if the storeys or parts of storeys are not divided into self-contained dwellings or business units.
 
 ###### b. Converted
 
-###### Art. 20<sup>ter 696</sup> <a id="art-20ter"></a>
+###### Art. 20<sup>ter 715</sup> <a id="art-20ter"></a>
 
 <sup>1</sup> The cantons may also make condominium recorded in the land register in forms that accord with the law that came into force on 1 January 1912 subject to the new regulations on condominium.
 
@@ -11993,7 +12090,7 @@ Condominium governed by the former cantonal law is subject to the new provisions
 
 ###### c. Correction of the land registers
 
-###### Art. 20<sup>quater 697</sup> <a id="art-20quater"></a>
+###### Art. 20<sup>quater 716</sup> <a id="art-20quater"></a>
 
 In order to make the converted condominium subject to the new regulations and to register existing condominium, the cantons may order the correction of the land registers and issue special procedural regulations for this purpose.
 
@@ -12065,6 +12162,8 @@ The rights of the lien creditor during the existing legal relationship, such as 
 ###### Art. 28 <a id="art-28-2"></a>
 
 For liens existing when this Code comes into force, the termination of the secured debts and the transfer the document of title are governed by the previous law, subject to the reservation of the mandatory provisions of the new law.
+
+##### 6. Ranking
 
 ###### Art. 29 <a id="art-29-2"></a>
 
@@ -12172,9 +12271,9 @@ When this Code comes into force, possession becomes subject to the new law.
 
 ###### a. …
 
-###### Art. 39[^art_39-3] <a id="art-39-2"></a>
+###### Art. 39[^art_39-2] <a id="art-39-2"></a>
 
-[^art_39-3]: Repealed by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, with effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817) 
+[^art_39-2]: Repealed by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, with effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817) 
 
 ###### b. Relation to the land register
 
@@ -12359,7 +12458,7 @@ Rights to public waters may be recorded in the land register as distinct and per
 
 #### Art. 57[^art_57-2] <a id="art-57-2"></a>
 
-[^art_57-2]: Repealed by Art. 53 para. 1 item b of the FA of 8 Nov. 1934 on Banks and Savings Banks (AS 51 117; BS 10 337; BBl 1934 I 171). 
+[^art_57-2]: Repealed by Art. 53 para. 1 item b of the FA of 8 Nov. 1934 on Banks and Savings Banks, with effect from 1 March 1935 (AS 51 117; BS 10 337; BBl 1934 I 171). 
 
 ### J. Debt enforcement and bankruptcy
 
@@ -12369,7 +12468,7 @@ When this Code comes into force, the Federal Act of 11 April 1889[^art_58-2] on 
 
 …[^art_58-3]
 
-[^art_58-1]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (SR 220). 
+[^art_58-1]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845). 
 [^art_58-2]: SR 281.1 
 [^art_58-3]: For text, see the federal act referred to. For the wording of Art. 132bis, 141 para. 3 and 258 para. 4, see AS 24 233 Final Title Art. 60. 
 
@@ -12387,9 +12486,9 @@ Art. 7a–7i
 
 …
 
-[^art_59-1]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (SR 220). 
-[^art_59-2]: [CCFL 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Annex No I para. a]. See current IPLA of 18 Dec. 1987 (SR 291). 
-[^art_59-3]: Repealed by No I 2 of the FA of 5 Oct. 1984 (AS 1986 122; BBl 1979 II 1191). 
+[^art_59-1]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845). 
+[^art_59-2]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Annex No I para. a]. See current IPLA of 18 Dec. 1987 (SR 291). 
+[^art_59-3]: Repealed by No I 2 of the FA of 5 Oct. 1984, with effect from 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). 
 
 ### L. Repeal of federal civil law
 
@@ -12401,10 +12500,10 @@ Art. 7a–7i
 
 <sup>3</sup> The special acts concerning the railways, steamships, the post, telegraph and telephone services, the seizure and compulsory liquidation of railways, the laws relating to factory employment and liability arising from the operation of factories and other enterprises, and all federal laws on matters governed by the Code of Obligations which have been enacted to supplement the Federal Act of 14 June 1881 on the Code of Obligations, remain in force.
 
-[^art_60-1]: Amended by No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725; 1911 I 845). 
+[^art_60-1]: Amended by No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845). 
 [^art_60-2]: [AS 1 506] 
 [^art_60-3]: [AS 5 556] 
-[^art_60-4]: [AS 5 635, 11 490; CCFL 2 784 Art. 103 para. 1] 
+[^art_60-4]: [AS 5 635, 11 490; BS 2 784 Art. 103 para. 1] 
 
 ### M. Final Provision
 
@@ -12414,13 +12513,11 @@ Art. 7a–7i
 
 <sup>2</sup> Subject to the Federal Assembly’s approval, the Federal Council is authorised to declare individual provisions effective at an earlier date.
 
-[^art_61-2]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725; 1911 I 845). 
+[^art_61-2]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845). 
 
-## Text of the Previous Provisions[^text_of_the_previous_provisions737_of_ti-1] of Title Six
+## Text of the Previous Provisions<sup>756</sup> of Title Six Title Six: Marital Property Law 
 
-[^text_of_the_previous_provisions737_of_ti-1]: BS 2 3. These provisions apply as transitional law insofar as provided by Art. 9a ff. Final Title (Revision of Marital Law of 5 Oct. 1984). The provisions have not been translated into English 
-
-## Title Six: Marital Property Law
+<sup>756</sup> BS 2 3. These provisions apply as transitional law insofar as provided by Art. 9a ff. Final Title (Revision of Marital Law of 5 Oct. 1984). The provisions have not been translated into English.
 
 ## Table of Contents
 
@@ -12446,7 +12543,7 @@ I. Burden of proof Art. 8
 
 II. Proof by public document Art. 9
 
-Art. 10
+Repealed Art. 10
 
 ## Part One: Law of Persons Title One: Natural Persons 
 
@@ -12471,9 +12568,7 @@ III. Incapacity
 - a. Principle Art. 19
 - b. Consent of the legal representative Art. 19a
 - c. Absence of consent Art. 19b
-- 4. Strictly personal rights Art. 19c
-
-III<sup>bis</sup>. Restriction of the capacity to act Art. 19d
+- 4. Strictly personal rights Art. 19c III<sup>bis</sup>. Restriction of the capacity to act Art. 19d
 
 IV. Kinship by blood and by marriage
 
@@ -12525,9 +12620,8 @@ II. Proof
 - a. In general Art. 33
 - b. Presumption of death Art. 34
 
-III. Declaration of presumed death
+III. Declaration of presumed death 1. In general Art. 35
 
-- 1. In general Art. 35
 - 2. Procedure Art. 36
 - 3. Failure of application Art. 37
 - 4. Effect Art. 38
@@ -12554,7 +12648,7 @@ I. Civil register authorities
 - 1. Civil registrars Art. 44
 - 2. Supervisory authorities Art. 45
 
-Ia. Central database Art. 45a
+Ia. Central civil information system Art. 45a
 
 II. Liability Art. 46
 
@@ -12566,7 +12660,7 @@ I. Federal law Art. 48
 
 II. Cantonal law Art. 49
 
-Art. 50 and 51
+Repealed Art. 50 and 51
 
 ## Title Two: Legal Entities
 
@@ -12582,7 +12676,9 @@ I. Application of assets Art. 57
 
 II. Liquidation Art. 58
 
-## F. Reservation of public law and company law Art. 59 Chapter Two: Associations A. Formation 
+## F. Reservation of public law and company law Art. 59
+
+## Chapter Two: Associations A. Formation 
 
 I. Corporate group of persons Art. 60
 
@@ -12630,7 +12726,8 @@ VI. Protection of members Art. 75
 
 I. Manner of dissolution
 
-- 1. By resolution Art. 76 2. By operation of law Art. 77
+- 1. By resolution Art. 76
+- 2. By operation of law Art. 77
 - 3. By court order Art. 78
 
 II. Deletion from the commercial register Art. 79
@@ -12639,9 +12736,7 @@ II. Deletion from the commercial register Art. 79
 
 I. In general Art. 80
 
-II. Form of establishment Art. 81
-
-III. Challenge Art. 82
+II. Form of establishment Art. 81 III. Challenge Art. 82
 
 ## B. Organisation
 
@@ -12687,9 +12782,7 @@ II. Right to apply for dissolution, deletion from the register Art. 89
 
 ## Title Three: Marriage Chapter One: Engagement A. Betrothal Art. 90 B. Ending the engagement 
 
-I. Gifts Art. 91
-
-II. Duty to contribute Art. 92
+I. Gifts Art. 91 II. Duty to contribute Art. 92
 
 III. Limitation Art. 93
 
@@ -12725,17 +12818,13 @@ I. Grounds Art. 107
 
 II. Action for annulment Art. 108
 
-## D. Effects of judgment Art. 109
-
-Art. 110
-
-## Title Four: Divorce and Separation Chapter One: Requirements for Divorce A. Divorce by joint request 
+## D. Effects of judgment Art. 109 Repealed Art. 110 Title Four: Divorce and Separation Chapter One: Requirements for Divorce A. Divorce by joint request 
 
 I. Comprehensive agreement Art. 111
 
 II. Partial agreement Art. 112
 
-Art. 113
+Repealed Art. 113
 
 ## B. Divorce at the petition of one spouse
 
@@ -12743,7 +12832,7 @@ I. After living apart Art. 114
 
 II. Irretrievable breakdown Art. 115
 
-Art. 116
+Repealed Art. 116
 
 ## Chapter Two: Separation A. Requirements and procedure Art. 117 B. Effects of separation Art. 118 Chapter Three: Consequences of Divorce A. Civil status of divorced spouses Art. 119 B. Marital property law and inheritance law Art. 120 C. Family home Art. 121 D. Occupational pensions 
 
@@ -12786,11 +12875,7 @@ IV. Enforcement
 
 I. Parental rights and obligations Art. 133
 
-II. Change of circumstances Art. 134
-
-Art. 135–149
-
-Art. 150–158
+II. Change of circumstances Art. 134 Repealed Art. 135–158
 
 ## Title Five: General Effects of Marriage A. Marital union; rights and duties of spouses Art. 159 B. Surname Art. 160 C. Cantonal and communal citizenship Art. 161 D. Marital home Art. 162 E. Maintenance of the family 
 
@@ -12819,14 +12904,17 @@ II. Court measures
 - 3. Suspension of joint household
 - a. Grounds Art. 175
 - b. Arrangements for living apart Art. 176
-- 4. Enforcement a. Enforcement assistance and advance payments Art. 176a
+- 4. Enforcement
+- a. Enforcement assistance and advance payments Art. 176a
 - b. Directions to debtors Art. 177
 - 5. Restriction of power to dispose of assets Art. 178
 - 6. Change of circumstances Art. 179
 
-Art. 180
+Repealed Art. 180
 
-## Title Six: Marital Property Law Chapter One: General Provisions A. Ordinary property regime Art. 181 B. Marital agreement 
+## Title Six: Marital Property Law Chapter One: General Provisions A. Ordinary property regime Art. 181 
+
+## B. Marital agreement
 
 I. Choice of regime Art. 182
 
@@ -12861,7 +12949,9 @@ II. Acquired property Art. 197
 III. Individual property
 
 - 1. By operation of law Art. 198
-- 2. By marital agreement Art. 199 IV. Proof Art. 200
+- 2. By marital agreement Art. 199
+
+IV. Proof Art. 200
 
 ## B. Management, benefits and power of disposal Art. 201 C. Liability toward third parties Art. 202 D. Debts between spouses Art. 203 E. Dissolution of the property regime and liquidation 
 
@@ -12907,7 +12997,8 @@ I. Categories Art. 221
 II. Common property
 
 - 1. General community of property Art. 222
-- 2. Limited community of property a. Community restricted to acquired property Art. 223
+- 2. Limited community of property
+- a. Community restricted to acquired property Art. 223
 - b. Further community of property regimes Art. 224
 
 III. Individual property Art. 225
@@ -12919,8 +13010,7 @@ IV. Proof Art. 226
 I. Common property
 
 - 1. Everyday housekeeping Art. 227
-- 2. Extraordinary housekeeping Art. 228
-- 3. Use of common property for professional or business purposes Art. 229
+- 2. Extraordinary housekeeping Art. 228 3. Use of common property for professional or business purposes Art. 229
 - 4. Renunciation and acceptance of inheritances Art. 230
 - 5. Liability and management costs Art. 231
 
@@ -12962,17 +13052,13 @@ I. In general Art. 247
 
 II. Proof Art. 248
 
-## B. Liability toward third parties Art. 249
-
-## C. Debts between spouses Art. 250 D. Allocation of property in co-ownership Art. 251 
+## B. Liability toward third parties Art. 249 C. Debts between spouses Art. 250 D. Allocation of property in co-ownership Art. 251 
 
 ## Division Two: Kinship
 
-## Title Seven: Formation of the Parent-child Relationship Chapter One: General Provisions A. Formation of parent-child relationship in general Art. 252 B. … Art. 253 
+## Title Seven: Formation of the Parent-child Relationship Chapter One: General Provisions A. Formation of parent-child relationship in general Art. 252 
 
-Art. 254
-
-## Chapter Two: Paternity of the Husband A. Presumption Art. 255 B. Challenge 
+## B. … Art. 253 Repealed Art. 254 Chapter Two: Paternity of the Husband A. Presumption Art. 255 B. Challenge 
 
 I. Right to challenge Art. 256
 
@@ -13003,25 +13089,32 @@ III. Time limits Art. 263
 
 ## Chapter Four: Adoption A. Adoption of minors 
 
-I. General requirements Art. 264 II. Joint adoption Art. 264a
+I. General requirements Art. 264
+
+II. Joint adoption Art. 264a
 
 III. Adoption by a single person Art. 264b
 
-IV. Child's age and consent Art. 265
+IV. Adoption of a stepchild Art. 264c
 
-V. Parents’ consent
+V. Difference in age Art. 264d
 
-- 1. Form Art. 265a
-- 2. Time of consent Art. 265b
+VI. Consent of the child and the child protection authority Art. 265
+
+VII. Parents’ consent
+
+- 1. Form Art. 265a 2. Time of consent Art. 265b
 - 3. Dispensing with consent
 - a. Requirements Art. 265c
 - b. Decision Art. 265d
 
-## B. Adoption of an adult Art. 266 C. Effect 
+## B. Adoption of an adult Art. 266 C. Effects 
 
 I. In general Art. 267
 
-II. Citizenship Art. 267a
+II. Name Art. 267a
+
+III. Citizenship Art. 267b
 
 ## D. Procedure
 
@@ -13029,7 +13122,13 @@ I. In general Art. 268
 
 II. Investigation Art. 268a
 
-## D<sup>bis.</sup>Confidentiality of adoption information Art. 268b D<sup>ter.</sup>Information on biological parents Art. 268c E. Challenge 
+III. Hearing for the child Art. 268a<sup>bis</sup>
+
+IV. Representation for the child Art. 268a<sup>ter</sup>
+
+V. Taking account of the attitude of family members Art. 268a<sup>quater</sup>
+
+## D<sup>bis.</sup>Confidentiality of adoption information Art. 268b D<sup>ter.</sup>Information on the adoption, the biological parents and their issue Art. 268c D<sup>quater</sup>. Cantonal information centre and tracing services Art. 268d D<sup>quinquies</sup>. Contact with the biological parents Art. 268e E. Challenge 
 
 I. Grounds
 
@@ -13046,12 +13145,16 @@ II. Child of unmarried parents Art. 270a
 
 III. Consent of the child Art. 270b
 
-## B. Citizenship Art. 271 C. Support and common welfare Art. 272 D. Contact 
+## B. Citizenship Art. 271 C. Support and common welfare Art. 272 
+
+## D. Contact
 
 I. Parents and children
 
 - 1. Principle Art. 273
-- 2. Restrictions Art. 274 II. Third parties Art. 274a
+- 2. Restrictions Art. 274
+
+II. Third parties Art. 274a
 
 III. Responsible authorities Art. 275
 
@@ -13096,7 +13199,9 @@ II. Enforcement
 
 III. Security Art. 292
 
-## G. Public law Art. 293 H. Foster parents Art. 294 J. Rights of the unmarried mother Art. 295 Section Three: Parental Responsibility A. Principles Art. 296 A<sup>bis</sup>. Death of a parent Art. 297 A<sup>ter</sup>. Divorce and other marital proceedings Art. 298 A<sup>quater</sup>. Recognition and court declaration of paternity 
+## G. Public law Art. 293 H. Foster parents Art. 294 J. Rights of the unmarried mother Art. 295 
+
+## Section Three: Parental Responsibility A. Principles Art. 296 A<sup>bis</sup>. Death of a parent Art. 297 A<sup>ter</sup>. Divorce and other marital proceedings Art. 298 A<sup>quater</sup>. Recognition and court declaration of paternity 
 
 I. Joint declaration by the parents Art. 298a
 
@@ -13106,7 +13211,7 @@ III. Paternity action Art. 298c
 
 IV. Change in circumstances Art. 298d
 
-## A<sup>quinquies</sup>. Step-parents Art. 299 A<sup>sexies</sup>. Foster parents Art. 300 B. Scope 
+## A<sup>quinquies</sup>. Change in the situation after the adoption of a stepchild in a cohabitation relationship Art. 298e A<sup>sexies</sup>. Step-parents Art. 299 A<sup>septies</sup>. Foster parents Art. 300 B. Scope 
 
 I. In general Art. 301
 
@@ -13129,7 +13234,7 @@ I. Appropriate measures Art. 307
 
 II. Deputyship Art. 308
 
-Art. 309
+Repealed Art. 309
 
 III. Revocation of the right to decide on place of residence Art. 310
 
@@ -13146,6 +13251,9 @@ VI. Procedure
 - 2. Hearing for the child Art. 314a
 - 3. Representation for the child Art. 314a<sup>bis</sup>
 - 4. Committal to a secure institution or psychiatric hospital Art. 314b
+- 5. Right to notify Art. 314c
+- 6. Duty to notify Art. 314d
+- 7. Cooperation and administrative assistance Art. 314e
 
 VII. Jurisdiction
 
@@ -13156,7 +13264,7 @@ VII. Jurisdiction
 
 VIII. Supervision of foster children Art. 316
 
-IX. Co-operation in youth support Art. 317
+IX. Cooperation in youth support Art. 317
 
 ## Section Four: Property of the Child A. Management Art. 318 B. Use of income Art. 319 C. Drawing on the child’s assets Art. 320 D. Freely disposable property of the child 
 
@@ -13184,7 +13292,9 @@ I. Of the child Art. 327b
 
 II. Of the guardian Art. 327c
 
-## Title Nine: Family Community Chapter One: Duty of Assistance A. Persons obliged to lend assistance Art. 328 B. Scope and enforcement of the claim for assistance Art. 329 C. Maintenance of foundlings Art. 330 Chapter Two: Authority within the Household A. Requirement Art. 331 B. Effect 
+## Title Nine: Family Community Chapter One: Duty of Assistance A. Persons obliged to lend assistance Art. 328 B. Scope and enforcement of the claim for assistance Art. 329 C. Maintenance of foundlings Art. 330 
+
+## Chapter Two: Authority within the Household A. Requirement Art. 331 B. Effect 
 
 I. House rules and welfare Art. 332
 
@@ -13195,9 +13305,7 @@ III. Claims of children and grandchildren
 - 1. Requirements Art. 334
 - 2. Asserting claims Art. 334<sup>bis</sup>
 
-## Chapter Three: Family Property A. Family foundations Art. 335 
-
-## B. Ownership in undivided shares
+## Chapter Three: Family Property A. Family foundations Art. 335 B. Ownership in undivided shares 
 
 I. Formation
 
@@ -13226,21 +13334,21 @@ V. Revenue-generating co-ownership
 - 1. Nature Art. 347
 - 2. Special grounds for dissolution Art. 348
 
-Art. 349–358
-
-Art. 359
+Repealed Art. 349–359
 
 ## Division Three: The Protection of Adults
 
-## Title Ten: Own Arrangements for Care and Statutory Measures Section One: Own Arrangements for Care Subsection One: The Advance Care Directive A. Principle Art. 360 B. Execution and revocation 
+## Title Ten: Own Arrangements for Care and Statutory Measures Section One: Own Arrangements for Care Subsection One: The Advance Care Directive A. Principle Art. 360 
+
+## B. Execution and revocation
 
 I. Execution Art. 361
 
 II. Revocation Art. 362
 
-## C. Decision on effectiveness and acceptance Art. 363 D. Interpretation and clarification Art. 364 E. Fulfilment Art. 365 F. Remuneration and expenses Art. 366 G. Termination Art. 367 H. Intervention by the adult protection authority Art. 368 
+## C. Decision on effectiveness and acceptance Art. 363 D. Interpretation and clarification Art. 364 E. Fulfilment Art. 365 F. Remuneration and expenses Art. 366 G. Termination Art. 367 H. Intervention by the adult protection authority Art. 368 I. Regaining the capacity of judgement Art. 369 Subsection Two: The Patient Decree A. Principle Art. 370 B. Execution and revocation Art. 371 C. Loss of capacity of judgement Art. 372 D. Intervention by the adult protection authority Art. 373 Section Two: Statutory Measures for Persons lacking Capacity of Judgement Sub-Section One: Representation by the Spouse or Registered Partner A. Requirements for and extent of the right to act as representative Art. 374 B. Exercise of the right to act as representative Art. 375 C. Intervention by the adult protection authority Art. 376 Sub-Section Two: Representation in relation to Medical Procedures A. Treatment plan Art. 377 B. The representative Art. 378 C. Urgent cases Art. 379 D. Treatment of a mental disorder Art. 380 E. Intervention by the adult protection authority Art. 381 Sub-Section Three: Stays in Residential or Care Institutions A. Care agreement Art. 382 
 
-## I. Regaining the capacity of judgement Art. 369 Subsection Two: The Patient Decree A. Principle Art. 370 B. Execution and revocation Art. 371 C. Loss of capacity of judgement Art. 372 D. Intervention by the adult protection authority Art. 373 Section Two: Statutory Measures for Persons lacking Capacity of Judgement Sub-Section One: Representation by the Spouse or Registered Partner A. Requirements for and extent of the right to act as representative Art. 374 B. Exercise of the right to act as representative Art. 375 C. Intervention by the adult protection authority Art. 376 Sub-Section Two: Representation in relation to Medical Procedures A. Treatment plan Art. 377 B. The representative Art. 378 C. Urgent cases Art. 379 D. Treatment of a mental disorder Art. 380 E. Intervention by the adult protection authority Art. 381 Sub-Section Three: Stays in Residential or Care Institutions A. Care agreement Art. 382 B. Restriction of freedom of movement 
+## B. Restriction of freedom of movement
 
 I. Requirements Art. 383
 
@@ -13248,9 +13356,7 @@ II. Records and Information Art. 384
 
 III. Intervention by the adult protection authority Art. 385
 
-## C. Protection of privacy Art. 386 D. Supervision of residential and care institution Art. 387 Title Eleven: Official Measures Section One: General Principles A. Aim Art. 388 B. Subsidiarity and proportionality Art. 389 
-
-## Section Two: The Deputyship Sub-Section One: General Provisions A. Requirements Art. 390 B. Scope of responsibilities Art. 391 C. Dispensing with a deputyship Art. 392 Sub-Section Two: Types of Deputyship A. Assistance deputyship Art. 393 B. Representative deputyship 
+## C. Protection of privacy Art. 386 D. Supervision of residential and care institution Art. 387 Title Eleven: Official Measures Section One: General Principles A. Aim Art. 388 B. Subsidiarity and proportionality Art. 389 Section Two: The Deputyship Sub-Section One: General Provisions A. Requirements Art. 390 B. Scope of responsibilities Art. 391 C. Dispensing with a deputyship Art. 392 Sub-Section Two: Types of Deputyship A. Assistance deputyship Art. 393 B. Representative deputyship 
 
 I. In general Art. 394
 
@@ -13268,7 +13374,9 @@ II. Wishes of the client or his or her closely associated persons Art. 401
 
 III. Appointment of two or more persons Art. 402
 
-## B. Incapacity and conflict of interests Art. 403 C. Remuneration and expenses Art. 404 Sub-Section Five: Deputyship Tasks A. Assumption of office Art. 405 B. Relationship with the client Art. 406 C. Client's autonomy Art. 407 D. Asset management 
+## B. Incapacity and conflict of interests Art. 403 C. Remuneration and expenses Art. 404 
+
+## Sub-Section Five: Deputyship Tasks A. Assumption of office Art. 405 B. Relationship with the client Art. 406 C. Client's autonomy Art. 407 D. Asset management 
 
 I. Tasks Art. 408
 
@@ -13276,9 +13384,7 @@ II. Personal allowance Art. 409
 
 III. Accounts Art. 410
 
-## E. Reporting Art. 411 F. Special transactions Art. 412 G. Duties of care and confidentiality Art. 413 H. Amendment of conditions Art. 414 
-
-## Sub-Section Six: Role of the Adult Protection Authority A. Examination of accounts and report Art. 415 B. Transactions requiring consent 
+## E. Reporting Art. 411 F. Special transactions Art. 412 G. Duties of care and confidentiality Art. 413 H. Amendment of conditions Art. 414 Sub-Section Six: Role of the Adult Protection Authority A. Examination of accounts and report Art. 415 B. Transactions requiring consent 
 
 I. By law Art. 416
 
@@ -13327,7 +13433,9 @@ IV. Pre-discharge interview Art. 436
 
 V. Cantonal law Art. 437
 
-## F. Measures restricting freedom of movement Art. 438 G. Petition to the court Art. 439 Title Twelve: Organisation Section One: Authorities and Local Jurisdiction A. Adult protection authority Art. 440 B. Supervisory authority Art. 441 C. Local jurisdiction Art. 442 Section Two: Procedure Sub-section One: Before the Adult Protection Authority A. Notification rights and obligations Art. 443 B. Verification of jurisdiction Art. 444 C. Precautionary measures Art. 445 D. Procedural principles Art. 446 E. Hearing Art. 447 F. Obligations to cooperate and administrative assistance Art. 448 G. Assessment in an institution Art. 449 H. Appointment of a representative Art. 449a I. Inspection of files Art. 449b J. Notification duty Art. 449c Sub-section Two: Before the Appellate Authority A. Object and right of appeal Art. 450 B. Grounds of appeal Art. 450a C. Deadline for filing the appeal Art. 450b D. Suspensive effect Art. 450c E. Consultation with the lower instance and reconsideration Art. 450d F. Special provisions in the case of care-related hospitalisation Art. 450e Sub-Section Three: Joint Provision 
+## F. Measures restricting freedom of movement Art. 438 G. Petition to the court Art. 439 Title Twelve: Organisation Section One: Authorities and Local Jurisdiction A. Adult protection authority Art. 440 B. Supervisory authority Art. 441 C. Local jurisdiction Art. 442 Section Two: Procedure Sub-section One: Before the Adult Protection Authority A. Notification rights and obligations Art. 443 B. Verification of jurisdiction Art. 444 C. Precautionary measures Art. 445 D. Procedural principles Art. 446 E. Hearing Art. 447 F. Obligations to cooperate and administrative assistance Art. 448 G. Assessment in an institution Art. 449 H. Appointment of a representative Art. 449a I. Inspection of files Art. 449b J. Notification duty Art. 449c Sub-section Two: Before the Appellate Authority A. Object and right of appeal Art. 450 
+
+## B. Grounds of appeal Art. 450a C. Deadline for filing the appeal Art. 450b D. Suspensive effect Art. 450c E. Consultation with the lower instance and reconsideration Art. 450d F. Special provisions in the case of care-related hospitalisation Art. 450e Sub-Section Three: Joint Provision 
 
 ### Art. 450f <a id="art-450f-2"></a>
 
@@ -13351,11 +13459,9 @@ IV. Scope of succession rights Art. 460
 
 Art. 461
 
-## B. Surviving spouses and registered partners Art. 462 C… Art. 463–464 
+## B. Surviving spouses and registered partners Art. 462 Repealed Art. 463–464 C… Art. 465 D. State authority Art. 466 
 
-Art. 465
-
-## D. State authority Art. 466 Title Fourteen: Testamentary Dispositions Section One: Testamentary Capacity A. Wills Art. 467 B. Contract of succession Art. 468 C. Voidable dispositions Art. 469 Section Two: Testamentary Freedom A. Disposable part 
+## Title Fourteen: Testamentary Dispositions Section One: Testamentary Capacity A. Wills Art. 467 B. Contract of succession Art. 468 C. Voidable dispositions Art. 469 Section Two: Testamentary Freedom A. Disposable part 
 
 I. Scope of testamentary powers Art. 470
 
@@ -13363,7 +13469,9 @@ II. Statutory entitlement Art. 471
 
 III. … Art. 472
 
-IV. Dispositions in favour of the spouse Art. 473 V. Calculation of the disposable part
+IV. Dispositions in favour of the spouse Art. 473
+
+V. Calculation of the disposable part
 
 - 1. Deduction of debts Art. 474
 - 2. Inter vivos gifts Art. 475
@@ -13398,9 +13506,7 @@ III. Security Art. 490
 IV. Legal status
 
 - 1. Of the provisional heir Art. 491
-- 2. Of the remainderman Art. 492
-
-V. Issue lacking capacity of judgement Art. 492a
+- 2. Of the remainderman Art. 492 V. Issue lacking capacity of judgement Art. 492a
 
 ## G. Foundations Art. 493 H. Contracts of succession 
 
@@ -13447,13 +13553,16 @@ II. Revocation
 - b. By withdrawal from the contract Art. 514
 - 2. Predeceased heir Art. 515
 
-## C. Restriction of testamentary freedom Art. 516 Section Five: Executors A. Appointment of executors Art. 517 B. Function of an executor Art. 518 Section Six: Declaration of Invalidity and Abatement of Dispositions A. Action for declaration of invalidity 
+## C. Restriction of testamentary freedom Art. 516
+
+## Section Five: Executors A. Appointment of executors Art. 517 B. Function of an executor Art. 518 Section Six: Declaration of Invalidity and Abatement of Dispositions A. Action for declaration of invalidity 
 
 I. On grounds of lack of testamentary capacity, lack of free will, unlawfulness or immorality Art. 519
 
 II. On grounds of formal defect
 
-- 1. In general Art. 520 2. In holographic wills Art. 520a
+- 1. In general Art. 520
+- 2. In holographic wills Art. 520a
 
 III. Time limits Art. 521
 
@@ -13488,7 +13597,9 @@ II. Reimbursement Art. 536
 
 ## Division Two: Succession
 
-## Title Fifteen: Commencement of Succession A. Requirements for the deceased Art. 537 B. Place where succession commences Art. 538 C. Requirements for the heirs 
+## Title Fifteen: Commencement of Succession A. Requirements for the deceased Art. 537 
+
+## B. Place where succession commences Art. 538 C. Requirements for the heirs 
 
 I. Capacity
 
@@ -13537,9 +13648,7 @@ IV. Release of the estate Art. 559
 
 I. Heirs Art. 560
 
-II. … Art. 561
-
-III. Legatees
+II. … Art. 561 III. Legatees
 
 - 1. Vesting Art. 562
 - 2. Object Art. 563
@@ -13552,7 +13661,8 @@ I. Declaration
 
 - 1. Right to renounce Art. 566
 - 2. Time limit
-- a. In general Art. 567 b. In the case of an inventory Art. 568
+- a. In general Art. 567
+- b. In the case of an inventory Art. 568
 - 3. Passing of right to disclaim Art. 569
 - 4. Form Art. 570
 
@@ -13594,9 +13704,7 @@ II. Debt enforcement, litigation, time limit Art. 586
 
 I. Time limit for declaration of intention Art. 587
 
-II. Declaration of intention Art. 588
-
-III. Effects of acceptance subject to public inventory
+II. Declaration of intention Art. 588 III. Effects of acceptance subject to public inventory
 
 - 1. Liability as per inventory Art. 589
 - 2. Liability beyond the inventory Art. 590
@@ -13609,7 +13717,9 @@ II. At the request of the deceased’s creditors Art. 594
 
 ## B. Procedure
 
-I. Administration Art. 595 II. Ordinary
+I. Administration Art. 595
+
+II. Ordinary
 
 liquidation Art. 596
 
@@ -13631,9 +13741,7 @@ II. Assistance from the authorities Art. 609
 
 I. Equal rights of heirs Art. 610
 
-II. Formation of lots Art. 611
-
-III. Allocation and sale of specific objects Art. 612
+II. Formation of lots Art. 611 III. Allocation and sale of specific objects Art. 612
 
 IV. Allocation of the home and household effects to the surviving spouse Art. 612a
 
@@ -13647,16 +13755,17 @@ II. Claims of the deceased against his or her heirs Art. 614
 
 III. Pledged estate property Art. 615
 
-Art. 616
+Repealed Art. 616
 
 IV. Land
 
-- 1. Method of allocation a. Imputed value Art. 617
+- 1. Method of allocation
+- a. Imputed value Art. 617
 - b. Valuation procedure Art. 618
 
 V. Agricultural businesses and land Art. 619
 
-Art. 620-625
+Repealed Art. 620–625
 
 ## Chapter Three: Hotchpot A. Hotchpot duty of the heirs Art. 626 B. Hotchpot if heirs cease to be heirs Art. 627 C. Calculation method 
 
@@ -13666,11 +13775,7 @@ II. Correlation with share of the estate Art. 629
 
 III. Hotchpot value Art. 630
 
-## D. Education costs Art. 631 E. Occasional gifts Art. 632 
-
-Art. 633
-
-## Chapter Four: Completion and Effect of Division A. Agreement 
+## D. Education costs Art. 631 E. Occasional gifts Art. 632 Repealed Art. 633 Chapter Four: Completion and Effect of Division A. Agreement 
 
 I. Contract of division Art. 634
 
@@ -13742,7 +13847,7 @@ III. Joint ownership of agricultural enterprises and land Art. 654a
 
 ## Title Nineteen: Land Ownership Chapter One: Object, Acquisition and Loss of Land Ownership A. Subject matter 
 
-I. Immovable property738 Art. 655
+I. Immovable property Art. 655
 
 II. Dependent property Art. 655a
 
@@ -13813,7 +13918,7 @@ II. Restrictions on alienation; statutory right of pre-emption
 - 4. In respect of co-ownership and building rights Art. 682
 - 5. Right of pre-emption of farms and farmland Art. 682a
 
-Art. 683
+Repealed Art. 683
 
 III. Law of neighbours
 
@@ -13834,8 +13939,7 @@ III. Law of neighbours
 - a. Necessary right of way Art. 694
 - b. Other rights of way Art. 695
 - c. Notation in the land register Art. 696
-- 8. Enclosure Art. 697
-- 9. Duty to maintain Art. 698
+- 8. Enclosure Art. 697 9. Duty to maintain Art. 698
 
 IV. Right of access and to ward off danger
 
@@ -13955,8 +14059,9 @@ VII. Adverse possession Art. 728
 
 ## Title Twenty-One: Easements and Real Burdens Chapter One: Easements A. Object Art. 730 B. Creation and extinction 
 
-I. Creation 1. Registration Art. 731
+I. Creation
 
+- 1. Registration Art. 731
 - 2. Legal transaction Art. 732
 - 3. Creation in favour of own property Art. 733
 
@@ -13982,7 +14087,7 @@ III. Relocation of the encumbrance Art. 742
 
 IV. Partition of a property Art. 743
 
-Art. 744
+Repealed Art. 744
 
 ## Chapter Two: Usufruct and other Personal Servitudes A. Usufruct 
 
@@ -14050,23 +14155,22 @@ I. Object and entry in the land register Art. 779
 
 II. Legal transaction Art. 779a
 
-III. Nature, scope and noting Art. 779b
-
-IV. Consequences of expiry
+III. Nature, scope and noting Art. 779b IV. Consequences of expiry
 
 - 1. Reversion Art. 779c
 - 2. Compensation Art. 779d
 
-Art. 779e
+Repealed Art. 779e
 
 V. Premature reversion
 
 - 1. Prerequisites Art. 779f
-- 2. Exercising the right of reversion Art. 779g 3. Other applicable cases Art. 779h
+- 2. Exercising the right of reversion Art. 779g
+- 3. Other applicable cases Art. 779h
 
 VI. Liability for remuneration for the right
 
-- 1. Right to establish a charge Art. 779i
+- 1. Right to establish a lien Art. 779i
 - 2. Registration Art. 779k
 
 VII. Maximum duration Art. 779l
@@ -14078,7 +14182,7 @@ I. Establishment
 - 1. Registration and form of acquisition Art. 783
 - 2. Public law real burdens Art. 784
 
-Art. 785
+Repealed Art. 785
 
 II. Extinction
 
@@ -14097,16 +14201,14 @@ II. Debt liability Art. 792
 
 ## Title Twenty-Two: Mortgages Chapter One: General Provisions A. Requirements 
 
-I. Types Art. 793
-
-II. Form of the debt
+I. Types Art. 793 II. Form of the debt
 
 - 1. Amount Art. 794
 - 2. Interest Art. 795
 
 III. Immovable property
 
-- 1. Property subject to a mortgage Art. 796
+- 1. Property subject to a charge Art. 796
 - 2. Specification
 - a. In the case of a single property Art. 797
 - b. In the case of more than one property Art. 798
@@ -14123,7 +14225,7 @@ II. Extinction Art. 801
 
 III. Charges on consolidated land
 
-- 1. Transfer of charges Art. 802
+- 1. Transfer of liens Art. 802
 - 2. Redemption by the debtor Art. 803
 - 3. Monetary compensation Art. 804
 
@@ -14135,7 +14237,7 @@ II. Rent Art. 806
 
 III. Prescription Art. 807
 
-IV. Conservatory measures
+IV. Safeguarding powers
 
 - 1. In the event of a reduction in value
 - a. Court order and action by the creditor Art. 808
@@ -14156,20 +14258,15 @@ VII. Foreclosure
 - 1. Mode Art. 816
 - 2. Distribution of the proceeds Art. 817
 - 3. Extent of security Art. 818
-- 4. Security for maintenance costs Art. 819
-
-VIII. Charge in the case of land improvements
-
+- 4. Security for maintenance costs Art. 819 VIII. Lien in the case of land improvements
 - 1. Precedence Art. 820
-- 2. Extinction of debt and charge Art. 821
+- 2. Extinction of debt and lien Art. 821
 
 IX. Entitlement to insurers’ payments Art. 822
 
 X. Untraceable creditor Art. 823
 
-## Chapter Two: Mortgages A. Purpose and nature Art. 824 
-
-## B. Establishment and extinction
+## Chapter Two: The Mortgage Contract A. Purpose and nature Art. 824 B. Establishment and extinction 
 
 I. Establishment Art. 825
 
@@ -14210,9 +14307,7 @@ II. With entry
 
 I. Purpose; Relationship with the debt arising from the basic relationship Art. 842
 
-II. Form Art. 843
-
-III. Position of owner Art. 844
+II. Form Art. 843 III. Position of owner Art. 844
 
 IV. Sale. Division Art. 845
 
@@ -14225,7 +14320,9 @@ VI. Protection of persons acting in good faith Art. 848
 
 VII. Objections by the debtor Art. 849
 
-VIII. Authorised person Art. 850 IX. Place of payment Art. 851
+VIII. Authorised person Art. 850
+
+IX. Place of payment Art. 851
 
 X. Changes in the legal relationship Art. 852
 
@@ -14262,11 +14359,9 @@ III. Creditor's rights
 
 IV. Cancellation Art. 865
 
-Art. 866–874
+Repealed Art. 866–874
 
-## Chapter Four: Issue of Bonds secured by a Mortgage Right A. Bond issues secured by a lien Art. 875 
-
-Art. 876–883
+## Chapter Four: Issue of Bonds secured by a Mortgage Right A. Bond issues secured by a lien Art. 875 Repealed Art. 876–883 
 
 ## Title Twenty-Three: Charges on Chattels Chapter One: Pledges of Chattels and Special Liens A. Pledges 
 
@@ -14281,7 +14376,10 @@ II. Extinction
 
 - 1. Loss of possession Art. 888
 - 2. Return Art. 889
-- 3. Liability of the pledgee Art. 890 III. Effect
+- 3. Liability of the pledgee Art. 890
+
+III. Effect
+
 - 1. Rights of the pledgee Art. 891
 - 2. Scope of the general lien Art. 892
 - 3. Rank Art. 893
@@ -14317,9 +14415,7 @@ III. Administration and payment Art. 906
 
 ## Chapter Three: Pawnbroking A. Pawnbrokers 
 
-I. Licensing Art. 907
-
-II. Duration of licence Art. 908
+I. Licensing Art. 907 II. Duration of licence Art. 908
 
 ## B. Pawning
 
@@ -14335,11 +14431,7 @@ III. Redemption of the pawned chattel
 - 1. Right of redemption Art. 912
 - 2. Pawnbroker’s rights Art. 913
 
-## C. Purchase with right of repurchase Art. 914 D. Rules governing pawnbroking Art. 915 
-
-## Chapter Four: …
-
-Art. 916–918
+## C. Purchase with right of repurchase Art. 914 D. Rules governing pawnbroking Art. 915 Chapter Four: … Art. 916–918 
 
 ## Division Three: Possession and the Land Register
 
@@ -14377,8 +14469,7 @@ II. Remedies
 - 3. Action against the possessor Art. 932
 - 4. Power of disposal and right of restitution
 - a. Entrusted objects Art. 933
-- b. Stolen or lost chattels Art. 934
-- c. Cash and bearer securities Art. 935
+- b. Stolen or lost chattels Art. 934 c. Cash and bearer securities Art. 935
 - d. Bad faith Art. 936
 - 5. Presumption of title to land Art. 937
 
@@ -14407,6 +14498,13 @@ I. Constituent parts
 - 4. Implementing ordinances
 - a. In general Art. 949
 - b. For electronic registers Art. 949a
+
+4b. … Art. 949b
+
+4c. … Art. 949c
+
+4c. Commissioning private individuals to use the electronic version of the land register Art. 949d
+
 - 5. Official cadastral survey Art. 950
 
 II. Keeping the register
@@ -14419,14 +14517,12 @@ II. Keeping the register
 
 III. Liability Art. 955
 
-IV. Administrative supervision Art. 956
-
-V. Legal protection
+IV. Administrative supervision Art. 956 V. Legal protection
 
 - 1. Right of appeal Art. 956a
 - 2. Appeal proceedings Art. 956b
 
-Art. 957
+Repealed Art. 957
 
 ## B. Registration
 
@@ -14480,8 +14576,7 @@ II. Effect of entry
 
 I. Revision
 
-- 1. On the division of property Art. 974a
-- 2. In the case of the consolidation of parcels of land Art. 974b
+- 1. On the division of property Art. 974a 2. In the case of the consolidation of parcels of land Art. 974b
 
 II. Unwarranted entries Art. 975
 
@@ -14536,9 +14631,7 @@ I<sup>ter</sup>. Effects the marriage in general
 
 - 1. Principle Art. 8
 - 2. Surname Art. 8a
-- 3. Citizenship Art. 8b
-
-II. Marital property law applicable to marriages contracted before 1 January 1912 Art. 9
+- 3. Citizenship Art. 8b II. Marital property law applicable to marriages contracted before 1 January 1912 Art. 9
 
 II<sup>bis</sup>. Marital property law applicable to marriages contracted after 1 January 1912
 
@@ -14564,9 +14657,10 @@ III. The parent-child relationship in general Art. 12
 III<sup>bis</sup>. Adoption
 
 - 1. Continuation of the previous law Art. 12a
-- 2. Application of the new law Art. 12b
-- 3. Adoption of adults or wards of court Art. 12c
-- 4. Adoption agencies Art. 12c<sup>bis</sup>
+- 2. Pending proceedings Art. 12b
+- 3. Application of the new law Art. 12c
+
+Repealed Art. 12c<sup>bis</sup>
 
 III<sup>ter</sup>. Contesting a declaration of legitimacy Art. 12d
 
@@ -14580,9 +14674,7 @@ IV<sup>bis</sup>. Time limit for declaring or challenging the parent-child relat
 IV<sup>ter</sup>. Maintenance contributions
 
 - 1. Existing maintenance titles
-- 2. Pending proceedings Art. 13c
-
-IV<sup>quater</sup>. Name of the child Art. 13d
+- 2. Pending proceedings Art. 13c IV<sup>quater</sup>. Name of the child Art. 13d
 
 V. Adult protection
 
@@ -14606,7 +14698,8 @@ III. Adverse possession Art. 19
 IV. Special rights of ownership
 
 - 1. Trees on another person's land Art. 20
-- 2. Condominium a. Original Art. 20<sup>bis</sup>
+- 2. Condominium
+- a. Original Art. 20<sup>bis</sup>
 - b. Converted Art. 20<sup>ter</sup>
 - c. Correction of the land registers Art. 20<sup>quater</sup>
 
@@ -14625,16 +14718,14 @@ VI. Mortgage rights
 - 6. Ranking Art. 29
 - 7. Ranking positions Art. 30
 - 8. … Art. 31 and 32
-- 9. Equal status of previous forms of charge with those under the new law Art. 33
-- 10. Continued application of previous law to existing forms of charge Art. 33a
+- 9. Equal status of previous forms of lien with those under the new law Art. 33
+- 10. Continued application of previous law to existing forms of lien Art. 33a
 - 11. Conversion the form of the mortgage certificate Art. 33b
 
 VII. Charges on chattels
 
 - 1. Provisions on form Art. 34
-- 2. Effect Art. 35
-
-VIII. Special lien Art. 36
+- 2. Effect Art. 35 VIII. Special lien Art. 36
 
 IX. Possession Art. 37
 
@@ -14646,7 +14737,7 @@ X. Land register
 - b. Relation to the land register Art. 40
 - c. Time schedule Art. 41
 
-Art. 42
+Repealed Art. 42
 
 - 3. Registration of rights in rem
 - a. Procedure Art. 43
@@ -14674,24 +14765,22 @@ II. Electronic copies and legalisations Art. 55a
 
 ## E. Allocation of water rights Art. 56 F.–H. … Art. 57 J. Debt enforcement and bankruptcy Art. 58 K. Application of Swiss and foreign law Art. 59 L. Repeal of federal civil law Art. 60 M. Final Provision Art. 61 
 
-## Text of the Previous Provisions of Title Six Title Six: Marital Property Lawp 
+## Text of the Previous Provisions of Title Six<sup>757</sup> Title Six: Marital Property Law 
 
-<sup>1971</sup> 1465; BBl 1967 II 241).
+<sup>757</sup> BS 2 3. These provisions apply as transitional law insofar as provided by Art. 9a ff. Final Title (Revision of Marital Law of 5 Oct. 1984). The provisions have not been translated into English.
 
-<sup>2000</sup> 2637).
+<sup>138</sup> Repealed by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), with effect from 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
 
-<sup>133</sup> Repealed by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), with effect from 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). 
-
-<sup>1971</sup> 1465; BBl 1967 II 241).
+<sup>621</sup> Repealed by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immoveable Property Law) and the Code of Obligations (Sale of Immoveable Property), with effect from 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953). 
 
 <sup>1</sup> An adoptive child and his or her issue have the same rights of succession in respect of the adoptive parents as the issue of their marriage. 
 
 <sup>2</sup> Adoptive parents and their blood relatives have no rights of succession in respect of an adoptive child. 
 
-<sup>681</sup> Inserted by Annex No. 2 of the FA of 22 June 2001 on the Hague Convention on Adoption and on Measures to Protect Children in International Adoption Cases (AS 2002 3988; BBl 1999 5795). Repealed by No I of the FA of 17 June 2016 (Adoption), with effect from 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
+<sup>700</sup> Inserted by Annex No. 2 of the FA of 22 June 2001 on the Hague Convention on Adoption and on Measures to Protect Children in International Adoption Cases (AS 2002 3988; BBl 1999 5795). Repealed by No I of the FA of 17 June 2016 (Adoption), with effect from 1 Jan. 2018 (AS 2017 3699; BBl 2015 877). 
 
-<sup>695</sup> Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461). 
+<sup>714</sup> Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461). 
 
-<sup>696</sup> Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461). 
+<sup>715</sup> Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461). 
 
-<sup>697</sup> Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461). 
+<sup>716</sup> Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461). 
