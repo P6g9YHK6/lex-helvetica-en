@@ -9,4 +9,4 @@
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [814.50](814.50%20Radiological%20Protection%20Act%20%28RPA%29.md) | Radiological Protection Act of 22 March 1991 (RPA) | RPA | 1994-10-01 | 2017-05-01 ([AS 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
-| [814.501](814.501%20Radiological%20Protection%20Ordinance%20%28RPO%29.md) | Radiological Protection Ordinance of 26 April 2017 (RPO) | RPO | 2018-01-01 | 2019-01-01 ([AS 2018 3577](https://fedlex.data.admin.ch/eli/oc/2018/588)) |
+| [814.501](814.501%20Radiological%20Protection%20Ordinance%20%28RPO%29.md) | Radiological Protection Ordinance of 26 April 2017 (RPO) | RPO | 2018-01-01 | 2019-02-01 ([AS 2019 183](https://fedlex.data.admin.ch/eli/oc/2019/27)) |
