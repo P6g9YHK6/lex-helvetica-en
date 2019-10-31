@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170401/en"
-version_date: "2017-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20191101/en"
+version_date: "2019-11-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 ## (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 1 April 2017)
+of 30 March 1911 (Status as of 1 November 2019)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -8358,18 +8358,25 @@ The share capital must amount to at least 100,000 francs.
 
 <sup>1</sup> The shares may be either registered or bearer shares. Shares issued as uncertificated securities in accordance with the Uncertificated Securities Act of 3 October 2008[^art_622-1] are either registered or bearer shares.[^art_622-2]
 
+<sup>1bis</sup> Bearer shares are only permitted if the company has equity securities listed on a stock exchange or the bearer shares are organised as intermediated securities in accordance with the Intermediated Securities Act of 3 October 2008 and deposited with a custodian in Switzerland designated by the company or entered in the main register.[^art_622-3]
+
 <sup>2</sup> Shares of both types may exist at the same time in a ratio fixed by the articles of association.
+
+<sup>2bis</sup> A company with bearer shares must arrange for an entry to be made in the Commercial Register as to whether it has equity securities listed on a stock exchange or its bearer shares are organised as inter-mediated securities.<sup>262</sup>
+
+<sup>2ter</sup> If all the equity securities are delisted, the company must within six months either convert the existing bearer shares into registered shares or organise them as intermediated securities.<sup>263</sup>
 
 <sup>3</sup> The articles of association may provide that registered shares should or may subsequently be converted into bearer shares or vice versa.
 
-<sup>4</sup> The nominal value of a share must be at least 1 centime.[^art_622-3]
+<sup>4</sup> The nominal value of a share must be at least 1 centime.[^art_622-4]
 
-<sup>5</sup> The share certificate must be signed by at least one member of the board of directors[^art_622-4]. The company may decide that even shares issued in large numbers must bear a handwritten signature.
+<sup>5</sup> The share certificate must be signed by at least one member of the board of directors[^art_622-5]. The company may decide that even shares issued in large numbers must bear a handwritten signature.
 
 [^art_622-1]: SR 957.1
 [^art_622-2]: Amended by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan 2010 (AS 2009 3577; BBl 2006 9315). 
-[^art_622-3]: Amended by No I of the FA of 15 Dec 2000, in force since 1 May 2001 (AS 2001 1047; BBl 2000 4337 No 2.2.1 5501). 
-[^art_622-4]: Term in accordance with No II 3 of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). This amendment has been taken into account throughout the Code. 
+[^art_622-3]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279). 
+[^art_622-4]: Amended by No I of the FA of 15 Dec 2000, in force since 1 May 2001 (AS 2001 1047; BBl 2000 4337 No 2.2.1 5501). 
+[^art_622-5]: Term in accordance with No II 3 of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). This amendment has been taken into account throughout the Code. 
 
 #### II. Splitting and consolidating shares
 
@@ -8391,7 +8398,9 @@ The share capital must amount to at least 100,000 francs.
 
 ### D. Shareholders
 
-#### Art. 625[^art_625-1] <a id="art-625"></a>
+#### 262 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279). 263 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+
+##### Art. 625[^art_625-1] <a id="art-625"></a>
 
 <sup>1</sup> A company limited by shares may be established by one or more natural persons or legal entities or other commercial enterprises.
 
@@ -8417,7 +8426,9 @@ The articles of association must contain provisions concerning:
 
 #### II. Further provisions
 
-##### Art. 627[^art_627-1] <a id="art-627"></a>
+##### 1. In general
+
+###### Art. 627[^art_627-1] <a id="art-627"></a>
 
 In order to be binding, provisions on the following matters must be included in the articles of association:
 
@@ -8431,8 +8442,7 @@ In order to be binding, provisions on the following matters must be included in 
 - 8. restrictions on the transferability of registered shares;
 - 9. the preferential rights of individual share classes, participation certificates, dividend rights certificates and the granting of special privileges;
 - 10. restrictions on the voting rights of shareholders and their rights to appoint representatives;
-- 11. cases not envisaged in law in which the general meeting may make resolutions only by qualified majority;
-- 12. authority to delegate management responsibilities to individual members of the board of directors or to third parties;
+- 11. cases not envisaged in law in which the general meeting may make resolutions only by qualified majority; 12. authority to delegate management responsibilities to individual members of the board of directors or to third parties;
 - 13. the organisation and duties of the external auditors, where these go beyond those prescribed by law;
 - 14.[^art_627-3] the possibility of converting shares issued in a specific form into another form, together with an allocation of resultant costs, where this derogates from the regulations in the Uncertificated Securities Act of 3 October 2008[^art_627-4].
 
@@ -8441,7 +8451,9 @@ In order to be binding, provisions on the following matters must be included in 
 [^art_627-3]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan 2010 (AS 2009 3577; BBl 2006 9315). 
 [^art_627-4]: SR 957.1
 
-##### 2. Relating specifically to contributions in
+##### 2. Relating specifically to contributions in kind, acquisitions in kind, special privileges[^2_relating_specifically_to_contributions-1]
+
+[^2_relating_specifically_to_contributions-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
 ###### Art. 628 <a id="art-628"></a>
 
@@ -8452,8 +8464,6 @@ In order to be binding, provisions on the following matters must be included in 
 <sup>3</sup> Where special privileges are accorded to founder members or other persons on establishment of the company, the persons thus privileged must be named and each privilege precisely described and valued in the articles of association.
 
 <sup>4</sup> After ten years the general meeting may annul provisions of the articles of association concerning contributions in kind or acquisitions in kind. Provisions on acquisitions in kind may also be annulled if the company makes a final decision not to make the acquisition in kind.[^art_628-3]
-
-<sup>274</sup>
 
 [^art_628-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 [^art_628-2]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
@@ -8530,10 +8540,13 @@ The share subscription is valid only where:
 [^art_633-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 [^art_633-2]: SR 952.0 
 
+###### b. Contributions in kind
+
 ###### Art. 634[^art_634-1] <a id="art-634"></a>
 
-Contributions in kind satisfy the contribution requirement only where: 1. made on the basis of an agreement to make a contribution in kind done in writing as a public deed;
+Contributions in kind satisfy the contribution requirement only where:
 
+- 1. made on the basis of an agreement to make a contribution in kind done in writing as a public deed;
 - 2. on being entered in the commercial register, the company immediately acquires ownership and the right to dispose of them or an unconditional right to enter them in the land register;
 - 3. an incorporation report with audit confirmation is available.
 
@@ -8549,9 +8562,7 @@ Contributions in kind satisfy the contribution requirement only where: 1. made o
 
 [^art_634a-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733: BBl 1983 II 745). 
 
-##### 3. Verification of capital contributions
-
-###### a. Statutory report
+##### 3. Verification of capital contribu-
 
 ###### Art. 635[^art_635-1] <a id="art-635"></a>
 
@@ -8669,8 +8680,7 @@ Branch offices are entered in the commercial register for the place where they a
 - 4. the type of capital contributions to be made and, in the case of contributions in kind, their nature and value, the name of the contributor and the shares due to him in exchange;
 - 5. in the case of acquisitions in kind, the nature of such assets, the name of the contributor and the consideration provided by the company;
 - 6. the nature and value of special privileges and the names of the beneficiaries;
-- 7. any restriction on the transferability of new registered shares;
-- 8. any restrictions on or cancellation of subscription rights and the allocation of subscription rights that have not been exercised or have been withdrawn;
+- 7. any restriction on the transferability of new registered shares; 8. any restrictions on or cancellation of subscription rights and the allocation of subscription rights that have not been exercised or have been withdrawn;
 - 9. the conditions to be met when exercising contractual subscription rights.
 
 <sup>3</sup> Where the capital increase is not entered in the commercial register within three months, the resolution of the general meeting lapses.
@@ -8845,8 +8855,6 @@ The board of directors draws up a written report in which it gives account of:
 [^art_653-2]: SR 952.0
 [^art_653-3]: Inserted by Annex No I of the FA of 30 Sept. 2011 (Securing Stability in the Financial Sector), in force since 1 March 2012 (AS 2012 811; BBl 2011 4717). 
 
-##### 2. Restrictions
-
 ###### Art. 653a[^art_653a-1] <a id="art-653a"></a>
 
 <sup>1</sup> The nominal amount by which the share capital may be increased in this contingent manner must not exceed one-half of the existing share capital.
@@ -8924,8 +8932,6 @@ The board of directors draws up a written report in which it gives account of:
 
 [^art_653f-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 [^art_653f-2]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
-
-###### c. Amendment of the articles of association
 
 ###### Art. 653g[^art_653g-1] <a id="art-653g"></a>
 
@@ -9171,7 +9177,7 @@ Unless the articles of association provide otherwise, the share of the profits a
 
 ##### 1. Remuneration
 
-###### Art. 663b<sup>bis345</sup> <a id="art-663bbis"></a>
+###### Art. 663b<sup>bis348</sup> <a id="art-663bbis"></a>
 
 <sup>1</sup> Companies whose shares are listed on a stock exchange must provide the following additional information in the notes to the balance sheet:
 
@@ -9183,8 +9189,7 @@ Unless the articles of association provide otherwise, the share of the profits a
 
 <sup>2</sup> In particular, the following are deemed to be remuneration:
 
-- 1. fees, salaries, bonuses and account credits;
-- 2. shares of profits paid to board members and commissions, participation in turnover and other forms of participation in the business results;
+- 1. fees, salaries, bonuses and account credits; 2. shares of profits paid to board members and commissions, participation in turnover and other forms of participation in the business results;
 - 3. benefits in kind;
 - 4. allocations of shares and conversion and option rights;
 - 5. severance payments;
@@ -9870,14 +9875,17 @@ Voting right take effect as soon as the amount determined by law or the articles
 
 ##### Art. 697j[^art_697j-1] <a id="art-697j"></a>
 
-<sup>1</sup> Any person who alone or by agreement with third parties acquires shares in a company whose shares are not listed on a stock exchange, and thus reaches or exceeds the threshold of 25 per cent of the share capital or votes must within one month give notice to the company of the first name and surname and the address of the natural person for whom it is ultimately acting (the beneficial owner).
+<sup>1</sup> Any person who alone or by agreement with third parties acquires shares in a company whose participation rights are not listed on a stock exchange, and thus reaches or exceeds the threshold of 25 per cent of the share capital or voting rights must within one month give notice to the company of the first name and surname and the address of the natural person for whom it is ultimately acting (the beneficial owner).
 
-<sup>2</sup> The shareholder must give notice to the company of any change to the first name or surname or to the address of the beneficial owner.
+<sup>2</sup> If the shareholder is a legal entity or partnership, each natural person that controls the shareholder in analogous application of Article 963 paragraph 2 must be recorded as a beneficial owner. If there is no such person, the shareholder must give notice of this to the company.
 
-<sup>3</sup> The obligation to give notice does not apply if the bearer shares are organised as intermediated securities in accordance with the Intermediated Securities Act of 3 October 2008[^art_697j-2]. The company shall designate the custodian where the bearer shares are held or recorded in the main register; the custodian must be in Switzerland.
+<sup>3</sup> If the shareholder is a company whose participation rights are listed on a stock exchange, if the shareholder is controlled by such a company in accordance with Article 963 paragraph 2, or if the shareholder controls such a company in this sense, it must only give notice of this fact and provide details of the company’s name and registered office.
 
-[^art_697j-1]: Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605). 
-[^art_697j-2]: SR 957.1
+<sup>4</sup> The shareholder must give notice to the company within three months of any change to the first name or surname or to the address of the beneficial owner.
+
+5 The obligation to give notice does not apply if the bearer shares are organised as intermediated securities and deposited with a custodian in Switzerland or entered in the main register. The company shall designate the custodian.
+
+[^art_697j-1]: Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279) 
 
 #### III. Notice to a financial intermediary and obligation of the financial intermediary to provide information
 
@@ -9924,9 +9932,7 @@ Voting right take effect as soon as the amount determined by law or the articles
 
 ## Section Three: Organisation of the Company Limited by Shares A. The General Meeting 
 
-### I. Powers
-
-#### Art. 698 <a id="art-698"></a>
+### Art. 698 <a id="art-698"></a>
 
 <sup>1</sup> The supreme governing body of a company limited by shares is the general meeting.
 
@@ -10001,7 +10007,7 @@ Voting right take effect as soon as the amount determined by law or the articles
 
 [^art_702-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-### IV. Participation of members of
+### IV. Participation of members of the board of directors
 
 #### Art. 702a[^art_702a-1] <a id="art-702a"></a>
 
@@ -10075,8 +10081,7 @@ The resolution of the general meeting on the conversion of bearer shares into re
 
 - 1. remove or restrict the rights of shareholders in breach of the law or the articles of association;
 - 2. remove or restrict the rights of shareholders in an improper manner;
-- 3. give rise to the unequal treatment or disadvantaging of the shareholders in a manner not justified by the company’s objects;
-- 4. transform the company into a non-profit organisation without the consent of all the shareholders.[^art_706-1]
+- 3. give rise to the unequal treatment or disadvantaging of the shareholders in a manner not justified by the company’s objects; 4. transform the company into a non-profit organisation without the consent of all the shareholders.[^art_706-1]
 
 3–4 …[^art_706-2]
 
@@ -10112,9 +10117,9 @@ In particular, resolutions of the general meeting are void if they:
 
 [^art_706b-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-## B. The Board of Directors[^b_the_board_of_directors441-1]
+## B. The Board of Directors[^b_the_board_of_directors443-1]
 
-[^b_the_board_of_directors441-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
+[^b_the_board_of_directors443-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
 ### I. In general
 
@@ -10237,13 +10242,12 @@ Any member of the board of directors may request that the chairman convene a mee
 
 [^art_716-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-#### 2. Non-transferable duties
+#### 2. Non-transferable
 
 ##### Art. 716a[^art_716a-1] <a id="art-716a"></a>
 
-<sup>1</sup> The board of directors has the following non-transferable and inalienable duties:
+<sup>1</sup> The board of directors has the following non-transferable and inalienable duties: 1. the overall management of the company and the issuing of all necessary directives;
 
-- 1. the overall management of the company and the issuing of all necessary directives;
 - 2. determination of the company’s organisation;
 - 3. the organisation of the accounting, financial control and financial planning systems as required for management of the company;
 - 4. the appointment and dismissal of persons entrusted with managing and representing the company;
@@ -10268,9 +10272,7 @@ Any member of the board of directors may request that the chairman convene a mee
 
 [^art_716b-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-### IV. Duty of care and loyalty
-
-#### Art. 717[^art_717-1] <a id="art-717"></a>
+##### Art. 717[^art_717-1] <a id="art-717"></a>
 
 <sup>1</sup> The members of the board of directors and third parties engaged in managing the company’s business must perform their duties with all due diligence and safeguard the interests of the company in good faith.
 
@@ -10329,9 +10331,7 @@ The persons with authority to represent the company must sign by appending their
 
 The board of directors must apply to have the persons with authority to represent the company entered in the commercial register and submit an authenticated copy of the relevant resolution. They must enter their own signatures in person at the commercial registry or submit these in a duly authenticated form.
 
-#### 5. Registered attorneys and commercial agents[^5_registered_attorneys_and_commercial_ag-1]
-
-[^5_registered_attorneys_and_commercial_ag-1]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+#### 5. Registered attorneys and
 
 ##### Art. 721[^art_721-1] <a id="art-721"></a>
 
@@ -10369,7 +10369,7 @@ The company is liable for any loss or damage caused by unauthorised acts carried
 [^art_725-2]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 [^art_725-3]: Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
-#### 2. Commencement or stay of insolvency proceedings
+#### 2. Commencement or stay of
 
 ##### Art. 725a[^art_725a-1] <a id="art-725a"></a>
 
@@ -10393,9 +10393,9 @@ The company is liable for any loss or damage caused by unauthorised acts carried
 
 <sup>3</sup> Claims for compensation by persons dismissed or suspended are reserved.
 
-## C. [^c_477_the_external_auditors-1] The External Auditors
+## C. [^c_479_the_external_auditors-1] The External Auditors
 
-[^c_477_the_external_auditors-1]: Amended by No I 1 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^c_479_the_external_auditors-1]: Amended by No I 1 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ### I. Audit requirement
 
@@ -10405,7 +10405,7 @@ The company is liable for any loss or damage caused by unauthorised acts carried
 
 <sup>1</sup> The following companies must have their annual accounts and if applicable their consolidated accounts reviewed by an auditor in an ordinary audit:
 
-- 1. publicly traded companies; these are companies that: a. have shares listed on a stock exchange,
+- 1. publicly traded companies; these are companies that: a. have equity securities listed on a stock exchange,
 - b. have bonds outstanding,
 - c. contribute at least 20 per cent of the assets or of the turnover to the consolidated accounts of a company in terms of letter a or b;
 - 2.[^art_727-1] companies that exceed two of the following thresholds in two successive financial years:
@@ -10536,7 +10536,9 @@ Companies that are required to have a limited audit must appoint as auditor a li
 
 #### 2. Duties of the auditor
 
-##### Art. 729a <a id="art-729a"></a>
+##### a. Subject matter and extent of the audit
+
+###### Art. 729a <a id="art-729a"></a>
 
 <sup>1</sup> The auditor examines whether there are circumstances that indicate that:
 
@@ -10626,21 +10628,30 @@ If the company is obviously overindebted and the board of directors fails to not
 
 <sup>3</sup> The general meeting may appoint experts to audit the management or individual aspects thereof.
 
-## D.[^d_481_defects_in_the_organisation_of_the-1] Defects in the Organisation of the Company
+## D.[^d_483_defects_in_the_organisation_of_the-1] Defects in the Organisation of the Company
 
-[^d_481_defects_in_the_organisation_of_the-1]: Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^d_483_defects_in_the_organisation_of_the-1]: Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ### Art. 731b <a id="art-731b"></a>
 
-<sup>1</sup> If the company does not have a required corporate body or if the composition of one of these corporate bodies does not comply with the law, any shareholder or creditor or the commercial registrar may request the court to take the required measures. The court may in particular:
+<sup>1</sup> Any shareholder or creditor or the commercial registrar may request the court to take the required measures if a company has any of the following organisational defects:
+
+- 1. The company lacks any of the required corporate bodies.
+- 2. A required corporate body of the company is not composed correctly.
+- 3. The company is not keeping the share register or the register of its reported beneficial owners in accordance with the regulations.[^art_731b-1]
+
+The court may in particular:
 
 - 1. allow the company a period of time, under threat of its dissolution, within which to re-establish the lawful situation;
 - 2. appoint the required corporate body or an administrator;
-- 3. dissolve the company and order its liquidation according to the regulations on insolvency proceedings.
+- 3. dissolve the company and order its liquidation according to the regulations on insolvency proceedings.[^art_731b-2]
 
 <sup>2</sup> If the court appoints the required corporate body or an administrator, it determines the duration for which the appointment is valid. It requires the company to bear the costs and to make an advance payment to the appointed persons.
 
 <sup>3</sup> If there is good cause, the company may request the court to remove the persons the court has appointed.
+
+[^art_731b-1]: Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279). When the Amendment of 17 March 2017 of the CO (Commercial Register Law) comes into force (BBl 2017 2433), para. 1 is amended in accordance with No II of this Amendment. 
+[^art_731b-2]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279). 
 
 ## Section Four: Reduction of the Share Capital
 
@@ -10711,7 +10722,8 @@ The company is dissolved:
 - 1. in accordance with the articles of association;
 - 2. by resolution of the general meeting, to be recorded in a public deed;
 - 3. by the commencement of insolvency proceedings;
-- 4.[^art_736-1] by court judgment if shareholders together representing at least ten per cent of the share capital request its dissolution for good cause. The court may order a different solution if appropriate and conscionable for the interested parties; 5. in the other cases envisaged by law.
+- 4.[^art_736-1] by court judgment if shareholders together representing at least ten per cent of the share capital request its dissolution for good cause. The court may order a different solution if appropriate and conscionable for the interested parties;
+- 5. in the other cases envisaged by law.
 
 [^art_736-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
@@ -10825,7 +10837,7 @@ The dissolved company enters into liquidation, with the exception of cases invol
 
 On completion of the liquidation process, the liquidators apply to the commercial registry for the deletion of the business name.
 
-#### V. Retention of the share register,
+#### V. Retention of the share register, accounting records and register
 
 ##### Art. 747[^art_747-1] <a id="art-747"></a>
 
@@ -10865,13 +10877,12 @@ Where information that is inaccurate, misleading or in breach of statutory requi
 
 [^art_752-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-#### II. Founder members’
+#### II. Founder members’ liability
 
 ##### Art. 753[^art_753-1] <a id="art-753"></a>
 
-Founder members, members of the board of directors and all persons involved in establishing the company are liable both to the company and to the individual shareholders and creditors for the losses arising where they
+Founder members, members of the board of directors and all persons involved in establishing the company are liable both to the company and to the individual shareholders and creditors for the losses arising where they 1. wilfully or negligently conceal, disguise or give inaccurate or misleading information on contributions in kind, acquisitions in kind or the granting of special privileges to shareholders or other persons in the articles of association, the statutory report or a capital increase report or otherwise act unlawfully in approving such a measure;
 
-- 1. wilfully or negligently conceal, disguise or give inaccurate or misleading information on contributions in kind, acquisitions in kind or the granting of special privileges to shareholders or other persons in the articles of association, the statutory report or a capital increase report or otherwise act unlawfully in approving such a measure;
 - 2. wilfully or negligently induce the entry of the company in the commercial register on the basis of a certificate or deed containing inaccurate information;
 - 3. knowingly contribute to the acceptance of subscriptions from insolvent persons.
 
@@ -11061,9 +11072,9 @@ Resolutions of the general meeting concerning modification of the partnership’
 
 <sup>2</sup> Where one of two or more partners with unlimited liability exercises his right to resign, unless the articles of association provide otherwise the partnership is continued by the others.
 
-## Title Twenty-Eight:[^title_twenty_eight_517_the_limited_liabi-1] The Limited Liability Company
+## Title Twenty-Eight:[^title_twenty_eight_521_the_limited_liabi-1] The Limited Liability Company
 
-[^title_twenty_eight_517_the_limited_liabi-1]: Amended by No I 2 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^title_twenty_eight_521_the_limited_liabi-1]: Amended by No I 2 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ## Section One: General Provisions
 
@@ -11398,17 +11409,21 @@ A resolution of the members’ general meeting on an amendment to the articles o
 <sup>5</sup> The documents on which an entry is based must be retained for ten years following the deletion of the person concerned from the register of capital contributions.[^art_790-2]
 
 [^art_790-1]: Second sentence inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605). 
-[^art_790-2]: Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605). 
+[^art_790-2]: Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279). 
 
 #### IIIbis. Notice of the beneficial owner of the capital contributions
 
 ##### Art. 790a[^art_790a-1] <a id="art-790a"></a>
 
-Any person who alone or by agreement with third parties acquires capital contributions and thus reaches or exceeds the threshold of 25 per cent of the nominal capital or votes must within one month give notice to the company of the first name and surname and the address of the natural person for whom it is ultimately acting (the beneficial owner).
+Any person who alone or by agreement with third parties acquires capital contributions and thus reaches or exceeds the threshold of 25 per cent of the nominal capital or voting rights must within one month give notice to the company of the first name and surname and the address of the natural person for whom it is ultimately acting (the beneficial owner).
 
-<sup>2</sup> The member must give notice to the company of any change to the first name or surname or the address of the beneficial owner.
+<sup>2</sup> If the company member is a legal entity or partnership, each natural person that controls the company member in analogous application of Article 963 paragraph 2 must be recorded as a beneficial owner. If there is no such person, the company member must give notice of this to the company.
 
-<sup>3</sup> The provisions of the law on companies limited by shares relating to the register of beneficial owners (Art. 697l) and the consequences of failing to comply with the obligations to give notice (Art. 697m) apply mutatis mutandis.
+<sup>3</sup> If the company member is a company whose participation rights are listed on a stock exchange, if the company member is controlled by such a company in accordance with Article 963 paragraph 2, or if the company member controls such a company in this sense, it must only give notice of this fact and provide details of the company’s name and registered office.
+
+<sup>4</sup> The company member must within three months give notice to the company of any change to the first name or surname or the address of the beneficial owner.
+
+<sup>5</sup> The provisions of the law on companies limited by shares relating to the register of beneficial owners (Art. 697l) and the consequences of failing to comply with the obligations to give notice (Art. 697m) apply mutatis mutandis.
 
 [^art_790a-1]: Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605). 
 
@@ -11465,8 +11480,7 @@ The company is liable for its obligations to the extent of the company assets on
 
 <sup>2</sup> They may be called in only if:
 
-- 1. the sum of the nominal capital and statutory reserves is no longer covered;
-- 2. the company is unable to continue its business affairs in the proper manner without the additional funds;
+- 1. the sum of the nominal capital and statutory reserves is no longer covered; 2. the company is unable to continue its business affairs in the proper manner without the additional funds;
 - 3. the company requires equity capital for reasons specified in the articles of association.
 
 <sup>3</sup> Additional financial contributions fall due for payment if the company is declared bankrupt.
@@ -11612,15 +11626,15 @@ The relevant provisions of the law on companies limited by shares apply to the r
 - 5. to approve the annual accounts and the resolution on the allocation of the balance sheet profit, and in particular to set the dividend and the shares of profits paid to managing directors;
 - 6. to determine the fees paid to managing directors;
 - 7. to discharge the managing directors;
-- 8. to consent to the assignment of capital contributions or to recognise company members as having the right to vote;
-- 9. to consent to the creation of a charge over capital contributions where the articles of association so provide;
+- 8. to consent to the assignment of capital contributions or to recognise company members as having the right to vote; 9. to consent to the creation of a charge over capital contributions where the articles of association so provide;
 - 10. to pass resolutions on the exercise under the articles of association of rights of first option, pre-emption or purchase;
 - 11. to authorise the managing director to acquire the company's own capital contributions for the company or to approve such an acquisition;
 - 12. to issue detailed regulations on obligations to make additional material contributions where the articles of association make reference to such regulations;
 - 13. to consent to the activities of the managing directors or company members that are contrary to the duty of loyalty or the prohibition of competition, where the articles of association waive the requirement of the consent of all company members;
 - 14. to decide on whether an application should be made to the court to exclude a company member for good cause;
 - 15. to exclude a company member on grounds provided for in the articles of association;
-- 16. to dissolve the company; 17. to approve transactions carried out by the managing directors that require the consent of the members’ general meeting under the articles of association;
+- 16. to dissolve the company;
+- 17. to approve transactions carried out by the managing directors that require the consent of the members’ general meeting under the articles of association;
 - 18. to decide on matters that are reserved to the members’ general meeting by law or by the articles of association or which are placed before it by the managing directors.
 
 <sup>3</sup> The members’ general meeting appoints the managers, the authorised signatories and authorised officers. The articles of association may also grant these powers to the managing directors.
@@ -11727,7 +11741,7 @@ The chair of the members’ general meeting has the casting vote. The articles o
 
 <sup>2</sup> Provisions of the articles of association stipulating larger majorities than those required by law for certain resolutions may only be introduced if approved by the planned majority.
 
-#### VI. Contesting resolutions of the
+#### VI. Contesting resolutions of the members' general meeting
 
 ##### Art. 808c <a id="art-808c"></a>
 
@@ -11753,9 +11767,8 @@ The relevant provisions on companies limited by shares apply to the contesting o
 
 <sup>1</sup> The managing directors are responsible for all matters not assigned by law or the articles of association to the members’ general meeting.
 
-<sup>2</sup> Subject to the reservation of the following provisions, the managing directors have the following inalienable and irrevocable duties:
+<sup>2</sup> Subject to the reservation of the following provisions, the managing directors have the following inalienable and irrevocable duties: 1. the overall management of the company and issuing the required directives;
 
-- 1. the overall management of the company and issuing the required directives;
 - 2. determining the organisation in accordance with the law and the articles of association;
 - 3. organising the accounting, financial control and financial planning systems as required for the management of the company;
 - 4. supervising of the persons who are delegated management responsibilities, in particular with regard to compliance with the law, articles of association, regulations and directives;
@@ -11766,7 +11779,8 @@ The relevant provisions on companies limited by shares apply to the contesting o
 <sup>3</sup> The chairman of the management board or if applicable the sole managing director has the following duties:
 
 - 1. to convene and chair the members’ general meeting;
-- 2. to issue communications to the company members; 3. to ensure the required notifications are made to the commercial register.
+- 2. to issue communications to the company members;
+- 3. to ensure the required notifications are made to the commercial register.
 
 #### III. Approval by the members' general meeting
 
@@ -12239,7 +12253,7 @@ The rights of members to participate in the affairs of the cooperative, in parti
 
 #### II. Control by the members
 
-##### 1. Disclosure of
+##### 1. Disclosure of the balance sheet
 
 ###### Art. 856 <a id="art-856"></a>
 
@@ -12309,7 +12323,9 @@ The rights of members to participate in the affairs of the cooperative, in parti
 
 ###### Art. 862 <a id="art-862"></a>
 
-<sup>1</sup> The articles of association may also provide for allocations to establish and finance other funds, in particular funds dedicated to the welfare of employees of the company and related workers and for members of the cooperative. 2–4 …[^art_862-1]
+<sup>1</sup> The articles of association may also provide for allocations to establish and finance other funds, in particular funds dedicated to the welfare of employees of the company and related workers and for members of the cooperative.
+
+2–4 …[^art_862-1]
 
 [^art_862-1]: Repealed by No I let. b of the FA of 21 March 1958, with effect from 1 July 1958 (AS 1958 379; BBl 1956 II 825). 
 
@@ -12563,6 +12579,10 @@ Every member has one vote at the general assembly of members or in the ballot.
 
 <sup>1</sup> In the case of resolutions concerning the discharge of the board of directors, persons who have participated in any manner in the management of the society’s business have no voting right.
 
+<sup>2</sup> ...[^art_887-1].
+
+[^art_887-1]: Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+
 #### VII. Resolutions
 
 ##### 1. In general
@@ -12814,7 +12834,7 @@ The cooperative is dissolved:
 - 3. by commencement of insolvency proceedings;
 - 4. in the other cases provided for by law.
 
-### B. Notification for entry in the commercial
+### B. Notification for entry in the commercial register
 
 #### Art. 912 <a id="art-912"></a>
 
@@ -12868,7 +12888,7 @@ All persons engaged in the administration, business management or auditing or li
 
 <sup>2</sup> Claims for compensation for losses suffered by the members and the creditors only indirectly through harm done to the cooperative must be brought in accordance with the provisions governing companies limited by shares.
 
-### C. Joint and several liability and recourse
+### C. Joint and several liability
 
 #### Art. 918 <a id="art-918"></a>
 
@@ -12884,7 +12904,7 @@ All persons engaged in the administration, business management or auditing or li
 
 <sup>2</sup> Where the action stems from a criminal act for which criminal law envisages a longer time limit, the latter also applies to the civil claim.
 
-### E. Liability in credit and insurance
+### E. Liability in credit and insurance cooperatives
 
 #### Art. 920 <a id="art-920"></a>
 
@@ -12943,9 +12963,9 @@ Accession to a cooperative union may not bring with it any obligations for the m
 [^art_926-1]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 [^art_926-2]: First sentence Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
-## Division Four:[^division_four_562_the_commercial_registe-1] The Commercial Register, Business
+## Division Four:[^division_four_566_the_commercial_registe-1] The Commercial Register, Business
 
-[^division_four_562_the_commercial_registe-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of Title XXIV–XXXIII, at the end of this Code. 
+[^division_four_566_the_commercial_registe-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of Title XXIV–XXXIII, at the end of this Code. 
 
 ## Names and Commercial Accounting Title Thirty: The Commercial Register 
 
@@ -13315,9 +13335,9 @@ The registration of a business name does not relieve the persons entitled to use
 
 <sup>2</sup> A party whose interests are injured by the unauthorised use of a business name may apply for an injunction banning further abuse of the business name and sue for damages if the unauthorised user is at fault.
 
-## Title Thirty-Two:[^title_thirty_two_595-1]
+## Title Thirty-Two:[^title_thirty_two_599-1]
 
-[^title_thirty_two_595-1]: Amended by No I 2 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since 1 Jan 2013 (AS 2012 6679; BBl 2008 1589). See also the Transitional Provision to this Amendment, at the end of this Code. 
+[^title_thirty_two_599-1]: Amended by No I 2 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since 1 Jan 2013 (AS 2012 6679; BBl 2008 1589). See also the Transitional Provision to this Amendment, at the end of this Code. 
 
 ## Commercial Accounting and Financial Reporting Section One: General Provisions 
 
@@ -13791,9 +13811,9 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 [^art_964-1]: Repealed by No I of the FA of 22 Dec 1999, with effect from 1 June 2002 (AS 2002 949; BBl 1999 5149). 
 
-## Division Five:[^division_five_598_negotiable_securities-1] Negotiable Securities
+## Division Five:[^division_five_602_negotiable_securities-1] Negotiable Securities
 
-[^division_five_598_negotiable_securities-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to Title XXIV-XXXIII, at the end of this Code. 
+[^division_five_602_negotiable_securities-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to Title XXIV-XXXIII, at the end of this Code. 
 
 ## Title Thirty-Three: Registered Securities, Bearer Securities and Instruments to Order Section One: General Provisions 
 
@@ -15679,9 +15699,9 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>3</sup> In the event that bonds are issued without a prospectus that complies with these provisions or that the prospectus contains inaccurate information or information that fails to satisfy the statutory requirements, all persons involved in such non-compliance, whether intentionally or negligently, are jointly and severally liable for the damage arising.
 
-## Section Two:[^section_two_615_community_of_bond_credit-1] Community of Bond Creditors
+## Section Two:[^section_two_619_community_of_bond_credit-1] Community of Bond Creditors
 
-[^section_two_615_community_of_bond_credit-1]: Amended by No I of the FA of 1. April 1949, in force since 1 Jan 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code. 
+[^section_two_619_community_of_bond_credit-1]: Amended by No I of the FA of 1. April 1949, in force since 1 Jan 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code. 
 
 ### A. Requirements
 
@@ -15999,23 +16019,23 @@ Any resolution within the meaning of Articles 1180 and 1181 which contravenes th
 
 <sup>2</sup> This does not apply to provisions made in the bond issue conditions whereby more restrictive requirements are placed on the adoption of resolutions by the creditors’ meeting.
 
-## Transitional Provisions of the Federal Act of 30 March 1911
+## Transitional Provisions to the Federal Act of 30 March 1911
 
-I. The Final Title of the Civil Code[^transitional_provisions_of_the_federal_a-1] is amended as follows:
+I. The Final Title of the Civil Code[^transitional_provisions_to_the_federal_a-1] is amended as follows:
 
-…[^transitional_provisions_of_the_federal_a-2]
+…[^transitional_provisions_to_the_federal_a-2]
 
 II. This Act enters into force on 1 January 1912.
 
-The Federal Council is charged with making arrangements to publicise this Code on the basis of the provisions of the Federal Act of 17 June 1874[^transitional_provisions_of_the_federal_a-3] on Referendums on Federal Acts and Federal Council Decrees.
+The Federal Council is charged with making arrangements to publicise this Code on the basis of the provisions of the Federal Act of 17 June 1874[^transitional_provisions_to_the_federal_a-3] on Referendums on Federal Acts and Federal Council Decrees.
 
-[^transitional_provisions_of_the_federal_a-1]: SR 210. The amendment below is inserted in the said enactment. 
-[^transitional_provisions_of_the_federal_a-2]: The amendments may be consulted under AS 27 317. 
-[^transitional_provisions_of_the_federal_a-3]: [BS 1 173; AS 1962 789 Art. 11 para. 3, 1978 712 Art. 89 No b] 
+[^transitional_provisions_to_the_federal_a-1]: SR 210. The amendment below is inserted in the said enactment. 
+[^transitional_provisions_to_the_federal_a-2]: The amendments may be consulted under AS 27 317. 
+[^transitional_provisions_to_the_federal_a-3]: [BS 1 173; AS 1962 789 Art. 11 para. 3, 1978 712 Art. 89 No b] 
 
-## Final Provisions on the Amendment of 23 March 1962[^final_provisions_on_the_amendment_of_23_-1]
+## Final Provisions to the Amendment of 23 March 1962[^final_provisions_to_the_amendment_of_23_-1]
 
-[^final_provisions_on_the_amendment_of_23_-1]: Inserted by No II of the FA of 23. March 1962, in force since 1 Jan 1963 (AS 1962 1047 1056; BBl 1960 I 523). 
+[^final_provisions_to_the_amendment_of_23_-1]: Inserted by No II of the FA of 23. March 1962, in force since 1 Jan 1963 (AS 1962 1047 1056; BBl 1960 I 523). 
 
 ### A. Preferential payments on bankruptcy
 
@@ -16049,11 +16069,11 @@ The Federal Council is charged with making arrangements to publicise this Code o
 
 The Federal Council determines the date on which this Act enters into force.
 
-## Transitional Provisions on the Amendment of
+## Transitional Provisions to the Amendment of
 
-### 16 December 2005[^16_december_2005628-1]
+### 16 December 2005[^16_december_2005632-1]
 
-[^16_december_2005628-1]: Inserted by No III of the FA of 16. Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^16_december_2005632-1]: Inserted by No III of the FA of 16. Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 #### A. General rule
 
@@ -16151,9 +16171,9 @@ The provision in this amendment applies from the first financial year beginning 
 
 ## Transitional Provision to the Amendment of
 
-### 23 December 2011[^23_december_2011632-1]
+### 23 December 2011[^23_december_2011636-1]
 
-[^23_december_2011632-1]: AS 2012 6679; BBl 2008 1589
+[^23_december_2011636-1]: AS 2012 6679; BBl 2008 1589
 
 #### A. General rule
 
@@ -16179,9 +16199,9 @@ The provision in this amendment applies from the first financial year beginning 
 
 ## Transitional Provisions to the Amendment of
 
-### 12 December 2014[^12_december_2014634-1]
+### 12 December 2014[^12_december_2014638-1]
 
-[^12_december_2014634-1]: AS 2015 1389; BBl 2014 605
+[^12_december_2014638-1]: AS 2015 1389; BBl 2014 605
 
 #### A. General rule
 
@@ -16211,9 +16231,9 @@ The provision in this amendment applies from the first financial year beginning 
 
 ## Transitional Provisions to the Amendment of
 
-### 25 September 2015[^25_september_2015636-1]
+### 25 September 2015[^25_september_2015640-1]
 
-[^25_september_2015636-1]: AS 2016 1507; BBl 2014 9305
+[^25_september_2015640-1]: AS 2016 1507; BBl 2014 9305
 
 #### A. General rule
 
@@ -16237,29 +16257,110 @@ General and limited partnerships and partnerships limited by shares that are ent
 
 If the business name of a general or limited partnership or partnership limited by shares was entered in the commercial register before the Amendment of 25 September 2015 comes into force, its exclusivity is assessed in accordance with Article 946 of the current law and Article 951 of the previous law.
 
+## Transitional provisions to the Amendment of 21 June 2019[^transitional_provisions_to_the_amendment-1] 
+
+[^transitional_provisions_to_the_amendment-1]: AS 2019 3161; BBl 2019 279
+
+### A. General provisions
+
+#### Art. 1 <a id="art-1-7"></a>
+
+<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^art_1-7] apply to this Code unless the following provisions provide otherwise.
+
+<sup>2</sup> The provisions of the Amendment of 21 June 2019 apply on its commencement to existing companies.
+
+[^art_1-7]: SR 210
+
+### B. Reporting exceptions to the commercial register office
+
+#### Art. 2 <a id="art-2-7"></a>
+
+Companies limited by shares and partnerships limited by shares with bearer shares that have equity securities listed on a stock exchange or whose bearer shares are organised as intermediated securities must request registration in accordance with Article 622 paragraph 2<sup>bis</sup> by the commercial register office within 18 months of Article 622 paragraph 1<sup>bis</sup> coming into force.
+
+### C. Companies without listed equity securities with bearer shares not organised as intermediated securities
+
+#### 1. Scope of application
+
+##### Art. 3 <a id="art-3-6"></a>
+
+Articles 4–8 apply to companies that have no equity securities listed on a stock exchange and whose bearer shares are not organised as intermediated securities, and to companies that have not requested registration in accordance with Article 622 paragraph 2<sup>bis</sup>.
+
+#### 2. Conversion of bearer shares into registered shares
+
+##### Art. 4 <a id="art-4-4"></a>
+
+<sup>1</sup> If, 18 months after Article 622 paragraph 1<sup>bis</sup> comes into force, a company limited by shares or partnership limited by shares still has bearer shares that are not registered in accordance with Article 622 paragraph 2<sup>bis</sup>, these shares shall by law be converted into registered shares. The conversion takes effect in relation to any person, irrespective of any provisions of the articles of association or commercial register entries that provide otherwise, and irrespective of whether share certificates have been issued or not.
+
+<sup>2</sup> The Commercial Register Office shall record the amendments resulting from paragraph 1 ex officio. It shall also enter a note to the effect that the documents contain information that is inconsistent with the entry.
+
+<sup>3</sup> The converted shares retain their nominal value, are paid up to the same extent and carry the same voting and property rights. Their transferability is not restricted.
+
+#### 3. Amendment to the articles of association and entry in the commercial register
+
+##### Art. 5 <a id="art-5-3"></a>
+
+<sup>1</sup> Companies limited by shares and partnerships limited by shares, whose shares have been converted must amend their articles of association when the next opportunity arises to do so.
+
+<sup>2</sup> The commercial register office shall reject any application to register any other amendment to the articles of association in the commercial register for as long as this amendment has not been made.
+
+<sup>3</sup> A company that has listed equity securities or that has organised its converted shares as intermediated securities need not amend its articles of association provided:
+
+- a. the general meeting decides to convert the converted shares into bearer shares without changing their number, the nominal value or the share class; and
+- b. the company requests registration in accordance with Article 622 paragraph 2<sup>bis</sup>.
+
+<sup>4</sup> If the company has amended the articles of association in accordance with paragraph 1 to take account of the conversion or if an amendment is not required in accordance with paragraph 3, the commercial register office shall delete the note in accordance with Article 4 paragraph 2.
+
+#### 4. Updating of the share register and suspension of rights
+
+##### Art. 6 <a id="art-6-3"></a>
+
+<sup>1</sup> Following the conversion of bearer shares into registered shares, the company shall enter details of the shareholders that have fulfilled the obligation to give notice in Article 697i of the previous law in the share register.
+
+<sup>2</sup> The membership rights of shareholders who have not complied with the obligation to give notice are suspended and their property rights lapse. The board of directors shall ensure that no shareholders exercise their rights while in breach of this provision.
+
+<sup>3</sup> An entry shall be made in the share register to the effect that these shareholders have failed to comply with their obligation to give notice and that the rights conferred by the shares may not be exercised.
+
+#### 5. Retrospective notice
+
+##### Art. 7 <a id="art-7-3"></a>
+
+<sup>1</sup> Shareholders who have failed to comply with their obligation to give notice in accordance with Article 697i of the previous law and whose bearer shares have been converted into registered shares in accordance with Article 4 may with the prior consent of the company apply to the court within five years of Article 622 paragraph 1<sup>bis</sup>coming into force to be entered in the share register. The court shall grant the application if the shareholder proves his or her shareholder status.
+
+<sup>2</sup> The court decides under the summary procedure. The shareholder bears the court costs.
+
+<sup>3</sup> If the court grants the application, the company makes the entry. The shareholders may claim the property rights that arise from this date.
+
+#### 6. Permanent loss of shareholder status
+
+##### Art. 8 <a id="art-8-3"></a>
+
+<sup>1</sup> Shares belonging to shareholders who have not requested the court to approve their entry in the company’s share register in accordance with Article 7 within five years of Article 622 paragraph 1<sup>bis</sup> coming into force become null and void by law. The shareholders lose the rights conferred by the shares. The shares that are null and void are replaced by the company’s own shares.
+
+<sup>2</sup> Shareholders whose shares have become null and void through no fault of their own and who can prove that they were shareholders on the date that the shares became null and void, may within ten years of this date claim compensation from the company. The compensation corresponds to the true value of the shares at the time of their conversion in accordance with Article 4. If the true value of the shares on pursuing the claim is lower than that at the time of their conversion, the company need only pay the lower value. Compensation is excluded if the company does not have the required freely disposable shareholders’ equity.
+
 ## Final Provisions on Title Eight and Title Eight<sup>bis</sup>[^final_provisions_on_title_eight_and_titl-1]
 
 [^final_provisions_on_title_eight_and_titl-1]: Inserted by No II of the FA of 15 Dec 1989, in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1389). 
 
-### Art. 1 <a id="art-1-7"></a>
+### Art. 1 <a id="art-1-8"></a>
 
-The Federal Decree of 30 June 1972[^art_1-7] on Measures against Abuses in Tenancy Law is repealed.
+The Federal Decree of 30 June 1972[^art_1-8] on Measures against Abuses in Tenancy Law is repealed.
 
-[^art_1-7]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189] 
+[^art_1-8]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189] 
 
-### Art. 2–4 <a id="art-2-7"></a> <a id="art-3-6"></a> <a id="art-4-4"></a>
+### Art. 2–4 <a id="art-2-8"></a> <a id="art-3-7"></a> <a id="art-4-5"></a>
 
 …[^art_2-2]
 
 [^art_2-2]: The amendments may be consulted under AS 1990 802.
 
-### Art. 5 <a id="art-5-3"></a>
+### Art. 5 <a id="art-5-4"></a>
 
 <sup>1</sup> The provisions governing protection against termination in the renting and leasing of residential and commercial accommodation apply to all residential and commercial leases that are terminated following the commencement of this Act.
 
 <sup>2</sup> However, if notice is given of the termination of a residential or commercial lease prior to the commencement of this Act, but with effect from a date thereafter, the time limits for challenging the termination and the request for an extension (Art. 273) begin when this Act comes into force.
 
-### Art. 6 <a id="art-6-3"></a>
+### Art. 6 <a id="art-6-4"></a>
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
@@ -16269,15 +16370,17 @@ The Federal Decree of 30 June 1972[^art_1-7] on Measures against Abuses in Tenan
 
 [^final_and_transitional_provisions_on_tit-1]: Inserted by No II of the FA of 25. June 1971, in force since 1 Jan 1972 (AS 1971 1465; BBl 1967 II 241). 
 
-### Art. 1 <a id="art-1-8"></a>
+### Amendment of the CO
 
-…[^art_1-8]
+#### Art. 1 <a id="art-1-9"></a>
 
-[^art_1-8]: The amendments may be consulted under AS 1971 1465.
+…[^art_1-9]
+
+[^art_1-9]: The amendments may be consulted under AS 1971 1465.
 
 ### Amendment of the CC
 
-#### Art. 2 <a id="art-2-8"></a>
+#### Art. 2 <a id="art-2-9"></a>
 
 …[^art_2-3]
 
@@ -16285,15 +16388,13 @@ The Federal Decree of 30 June 1972[^art_1-7] on Measures against Abuses in Tenan
 
 ### Amendment of the Insurance Contracts Act
 
-#### Art. 3 <a id="art-3-7"></a>
+#### Art. 3 <a id="art-3-8"></a>
 
 …[^art_3-3]
 
 [^art_3-3]: The amendments may be consulted under AS 1971 1465.
 
-### Amendment of the Agriculture Act
-
-#### Art. 4 <a id="art-4-5"></a>
+#### Art. 4 <a id="art-4-6"></a>
 
 …[^art_4-1]
 
@@ -16301,7 +16402,7 @@ The Federal Decree of 30 June 1972[^art_1-7] on Measures against Abuses in Tenan
 
 ### Amendment of the Employment Act
 
-#### Art. 5 <a id="art-5-4"></a>
+#### Art. 5 <a id="art-5-5"></a>
 
 …[^art_5-1]
 
@@ -16309,7 +16410,7 @@ The Federal Decree of 30 June 1972[^art_1-7] on Measures against Abuses in Tenan
 
 ### Repeal of federal law provisions
 
-#### Art. 6 <a id="art-6-4"></a>
+#### Art. 6 <a id="art-6-5"></a>
 
 The following provisions are repealed on the commencement of this Act:
 
@@ -16319,7 +16420,8 @@ The following provisions are repealed on the commencement of this Act:
 - 4. Article 4, 8 paragraphs 1, 2 and 5, 9 and 19 of the Federal Act of 12 December 1940[^art_6-3] on Homeworking,
 - 5. the Federal Act of 13 June 1941[^art_6-4] on Employment Terms for Commercial Travellers,
 - 6. the Federal Act of 1 April 1949[^art_6-5] on Restrictions on the Termination of Employment Contracts while on Military Service,
-- 7. Articles 96 and 97 of the Agriculture Act of 3 October 1951[^art_6-6], 8. Article 32 of the Federal Act of 25 September 1952[^art_6-7] on the System of Compensation for Loss of Earnings for Persons on Military Service or Civil Protection Duty,
+- 7. Articles 96 and 97 of the Agriculture Act of 3 October 1951[^art_6-6],
+- 8. Article 32 of the Federal Act of 25 September 1952[^art_6-7] on the System of Compensation for Loss of Earnings for Persons on Military Service or Civil Protection Duty,
 - 9. Article 19 of the Federal Act of 28. September 1956[^art_6-8] on the Declaration of the General Application of Collective Employment Agreements,
 - 10. Article 49 of the Civil Defence Act[^art_6-9],
 - 11. Art. 20 paragraph 2 and 59 of the Federal Act of 20 September 1963[^art_6-10] on Vocational Education and Training,
@@ -16340,7 +16442,7 @@ The following provisions are repealed on the commencement of this Act:
 
 ### Amendment of legal relations governed by the old law
 
-#### Art. 7 <a id="art-7-3"></a>
+#### Art. 7 <a id="art-7-4"></a>
 
 Contracts of employment in existence when this Act comes into force (individual contracts of employment, standard employment contracts and collective employment contracts) must be amended in accordance with the provisions hereof within one year; on expiry of this time limit, the provisions hereof apply to all contracts of employment.
 
@@ -16351,7 +16453,7 @@ Contracts of employment in existence when this Act comes into force (individual 
 
 ### Commencement of the Act
 
-#### Art. 8 <a id="art-8-3"></a>
+#### Art. 8 <a id="art-8-4"></a>
 
 The Federal Council shall determine the commencement date of this Act.
 
@@ -16361,7 +16463,7 @@ The Federal Council shall determine the commencement date of this Act.
 
 ### A. Transitional law
 
-#### Art. 1 <a id="art-1-9"></a>
+#### Art. 1 <a id="art-1-10"></a>
 
 <sup>1</sup> Articles 418d paragraph 1, 418f paragraph 1, 418k paragraph 2, 418o, 418p, 418r and 418s apply immediately to agency contracts already in existence when the new law comes into force.
 
@@ -16371,7 +16473,7 @@ The Federal Council shall determine the commencement date of this Act.
 
 ### B. Preferential payments on bankruptcy
 
-#### Art. 2 <a id="art-2-9"></a>
+#### Art. 2 <a id="art-2-10"></a>
 
 …[^art_2-4]
 
@@ -16379,29 +16481,30 @@ The Federal Council shall determine the commencement date of this Act.
 
 ### C. Entry into force
 
-#### Art. 3 <a id="art-3-8"></a>
+#### Art. 3 <a id="art-3-9"></a>
 
 The Federal Council determines the commencement date of this Act.
 
-## Transitional provisions on Title XX[^transitional_provisions_on_title_xx663-1]
+## Transitional provisions on Title XX[^transitional_provisions_on_title_xx669-1]
 
 <sup>1</sup> The provisions of the new law apply to all contracts of surety entered into after this Act comes into force.
 
 <sup>2</sup> Contracts of surety entered into after this Act comes into force are subject to the provisions of the new law only with regard to matters that arise subsequently and with following restrictions:
 
-- 1. The new Articles 492 paragraph 3, 496 paragraph 2, 497 paragraphs 3 and 4, 499, 500, 501 paragraph 4, 507 paragraphs 4 and 6, 511 paragraph 1 do not apply. 2. The provisions of the new Articles 493 on form and 494 on the requirement of the spouse's consent apply to contracts of surety under the old law only insofar as they relate to subsequent amendments of the contracts of surety.
+- 1. The new Articles 492 paragraph 3, 496 paragraph 2, 497 paragraphs 3 and 4, 499, 500, 501 paragraph 4, 507 paragraphs 4 and 6, 511 paragraph 1 do not apply.
+- 2. The provisions of the new Articles 493 on form and 494 on the requirement of the spouse's consent apply to contracts of surety under the old law only insofar as they relate to subsequent amendments of the contracts of surety.
 - 3. Article 496 paragraph 1 applies with the requirement that recourse may be had to the surety not only before the principal debtor and before realisation of the property given in pledge, but also before the realisation of other charges, provided the principal debtor is in arrears and has failed to respond to reminders or his inability to pay is obvious.
 - 4. The creditor is granted a period of six months from falling in arrears or at least three months from the commencement of this Act to give notice of the arrears in accordance with Article 505 paragraph 1.
 - 5. Article 505 paragraph 2 applies only to bankruptcy proceedings commenced at least three months after this Act comes into force, and to debt restructuring moratoriums approved at least three months after this Act comes into force.
 - 6. The time limit mentioned in Article 509 paragraph 3 begins to run for contracts of surety under the old law when this Act comes into force.
 
-<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^transitional_provisions_on_title_xx663-2] are reserved.[^transitional_provisions_on_title_xx663-3]
+<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^transitional_provisions_on_title_xx669-2] are reserved.[^transitional_provisions_on_title_xx669-3]
 
 <sup>4</sup> The Federal Council determines the commencement date of this Act.
 
-[^transitional_provisions_on_title_xx663-1]: Inserted by No II of the FA of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). 
-[^transitional_provisions_on_title_xx663-2]: SR 631.0
-[^transitional_provisions_on_title_xx663-3]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567). 
+[^transitional_provisions_on_title_xx669-1]: Inserted by No II of the FA of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). 
+[^transitional_provisions_on_title_xx669-2]: SR 631.0
+[^transitional_provisions_on_title_xx669-3]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567). 
 
 ## Final and Transitional Provisions on Titles XXIV-XXXIII[^final_and_transitional_provisions_on-1] 
 
@@ -16409,15 +16512,17 @@ The Federal Council determines the commencement date of this Act.
 
 ### A. Scope of application of the Final Title
 
-#### Art. 1 <a id="art-1-10"></a>
+#### Art. 1 <a id="art-1-11"></a>
 
-The provisions of the Final Title of the Civil Code[^art_1-9] also apply to this Act.
+The provisions of the Final Title of the Civil Code[^art_1-10] also apply to this Act.
 
-[^art_1-9]: SR 210 
+[^art_1-10]: SR 210 
 
-### B. Adaptation of existing companies to the new
+### B. Adaptation of existing companies to the new law
 
-#### Art. 2 <a id="art-2-10"></a>
+#### I. In general
+
+##### Art. 2 <a id="art-2-11"></a>
 
 <sup>1</sup> Companies limited by shares, partnerships limited by shares and cooperatives that are entered in the commercial register when this Act comes into force, but which do not meet the statutory requirements, must amend their articles of association in accordance with the new provisions within five years.
 
@@ -16429,14 +16534,14 @@ The provisions of the Final Title of the Civil Code[^art_1-9] also apply to this
 
 #### II. Welfare schemes
 
-##### Art. 3 <a id="art-3-9"></a>
+##### Art. 3 <a id="art-3-10"></a>
 
 Where companies limited by shares, partnerships limited by shares and cooperatives have prior to the entry into force of this Act clearly provided funds to establish and support welfare schemes for employees and for members, they must adapt these schemes within five years to the provisions of Articles 673[^art_3-4] and 862[^art_3-5].
 
 [^art_3-4]: This Art. has now been reworded. 
 [^art_3-5]: This Art. has now been reworded. 
 
-##### Art. 4[^art_4-2] <a id="art-4-6"></a>
+##### Art. 4[^art_4-2] <a id="art-4-7"></a>
 
 [^art_4-2]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337). 
 
@@ -16444,7 +16549,7 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 #### I. Exception for extraordinary circumstances
 
-##### Art. 5 <a id="art-5-5"></a>
+##### Art. 5 <a id="art-5-6"></a>
 
 <sup>1</sup> The Federal Council is entitled where extraordinary economic circumstances so require to enact provisions that permit deviations from the requirements relating to balance sheets laid down in this Act. Any resolution of the Federal Council to this effect must be published.
 
@@ -16452,13 +16557,13 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 #### II. …
 
-##### Art. 6[^art_6-13] <a id="art-6-5"></a>
+##### Art. 6[^art_6-13] <a id="art-6-6"></a>
 
 [^art_6-13]: Article no longer relevant. 
 
 ### D. Conditions for liability of members
 
-#### Art. 7 <a id="art-7-4"></a>
+#### Art. 7 <a id="art-7-5"></a>
 
 <sup>1</sup> The rights of creditors existing when this Act comes into force are not adversely affected by changes to the provisions of this law relating to the conditions for liability of members.
 
@@ -16468,9 +16573,7 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 [^art_7-3]: AS 27 317 
 
-### E. Business names
-
-#### Art. 8 <a id="art-8-4"></a>
+#### Art. 8 <a id="art-8-5"></a>
 
 <sup>1</sup> Business names in existence when this Act comes into force that do not comply with its provisions may continue to be used unchanged for a further two years.
 
@@ -16574,17 +16677,17 @@ On the entry into force of this Act, the federal private law provisions that are
 
 ### A. Final Title of the Civil Code
 
-#### Art. 1 <a id="art-1-11"></a>
+#### Art. 1 <a id="art-1-12"></a>
 
-The Final Title of the Civil Code[^art_1-10] applies to this Act.
+The Final Title of the Civil Code[^art_1-11] applies to this Act.
 
-[^art_1-10]: SR 210 
+[^art_1-11]: SR 210 
 
 ### B. Amendment in accordance with the new law
 
 #### I. In general
 
-##### Art. 2 <a id="art-2-11"></a>
+##### Art. 2 <a id="art-2-12"></a>
 
 <sup>1</sup> Companies limited by shares and partnerships limited by shares that are entered in the commercial register when this Act comes into force, but which do not comply with the new statutory provisions, must amend their articles of association to the new provisions within five years.
 
@@ -16596,7 +16699,7 @@ The Final Title of the Civil Code[^art_1-10] applies to this Act.
 
 ##### 1. Participation and dividend rights certificates
 
-###### Art. 3 <a id="art-3-10"></a>
+###### Art. 3 <a id="art-3-11"></a>
 
 <sup>1</sup> Articles 656a, 656b paragraphs 2 and 3, 656c and 656d as well as 656g apply to companies existing when this Act comes into force, including in cases where the articles of association or conditions of issue are contrary to the said articles. They apply to securities that are designated participation certificates or dividend rights certificates, have a nominal value and are recorded as liabilities on the balance sheet.
 
@@ -16606,13 +16709,13 @@ The Final Title of the Civil Code[^art_1-10] applies to this Act.
 
 ##### 2. Refusal to accept registered shareholders
 
-###### Art. 4 <a id="art-4-7"></a>
+###### Art. 4 <a id="art-4-8"></a>
 
 Further to Article 685d paragraph 1, the company may, on the basis of a provision of the articles of association, refuse to accept persons as acquirers of registered shares listed on the stock market, provided and for as long as their acceptance could prevent the company from providing evidence of the composition of the shareholder groups as required by federal legislation.
 
 ##### 3. Shares with preferential voting rights
 
-###### Art. 5 <a id="art-5-6"></a>
+###### Art. 5 <a id="art-5-7"></a>
 
 Companies that retain shares with preferential voting rights with a nominal value of under ten francs, in application of Article 10 of the Final and Transitional provisions of the Federal Act of 18 December 1936[^art_5-2] on the Revision of Titles 24–33 of the Code of Obligations, as well as companies, where the nominal value the larger shares is more than ten times the nominal value of the smaller shares are not required to amend their articles of association in accordance with Article 693 paragraph 2 second sentence. However, they are not permitted to issue any new shares whose nominal value is more than ten times that of the smaller shares or less than ten per cent of the nominal value of the larger shares.
 
@@ -16620,13 +16723,11 @@ Companies that retain shares with preferential voting rights with a nominal valu
 
 ##### 4. Qualified majorities
 
-###### Art. 6 <a id="art-6-6"></a>
+###### Art. 6 <a id="art-6-7"></a>
 
 Where a company has adopted provisions in its articles of association governing qualified majorities for certain resolutions by simply reproducing provisions of the previous law, it may within one year of this Act coming into force resolve to amend such provisions in accordance by an absolute majority of the voting rights represented.
 
-### C. Amendment of federal legislation
-
-#### Art. 7 <a id="art-7-5"></a>
+###### Art. 7 <a id="art-7-6"></a>
 
 …[^art_7-4]
 
@@ -16634,7 +16735,7 @@ Where a company has adopted provisions in its articles of association governing 
 
 ### D. Referendum
 
-#### Art. 8 <a id="art-8-5"></a>
+#### Art. 8 <a id="art-8-6"></a>
 
 This Act is subject to an optional referendum.
 
@@ -16654,9 +16755,10 @@ For resolutions passed after this Act comes into force, the pro-visions of the n
 
 However, if a borrower has already been granted facilitations under the previous law by resolutions of the community of creditors that are equivalent or correspond to those provided for in Article 1170, appropriate account must be taken thereof in the application of this provision.
 
-In all other respects, the Final and Transitional Provisions of the Federal Act of 18 December 1936 on the Revision of Titles XXIV–XXXIII of the Code of Obligations apply. 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^final_provisions_on_the_second_section_o-4]on the Community of Bond Creditors, are repealed.
+In all other respects, the Final and Transitional Provisions of the Federal Act of 18 December 1936 on the Revision of Titles XXIV–XXXIII of the Code of Obligations apply.
 
-5\. The Federal Council determines the commencement date of this Act.
+- 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^final_provisions_on_the_second_section_o-4]on the Community of Bond Creditors, are repealed.
+- 5. The Federal Council determines the commencement date of this Act.
 
 [^final_provisions_on_the_second_section_o-1]: Inserted by No II of the FA of 1. April 1949, in force since 1 Jan 1950 (AS 1949 I 791; BBl 1947 III 869). 
 [^final_provisions_on_the_second_section_o-2]: The amendments may be consulted under AS 1949 I 791.
@@ -16684,7 +16786,9 @@ I. Definition of terms Art. 19
 
 II. Nullity Art. 20
 
-III. Unfair advantage Art. 21 IV. Agreement to conclude a contract Art. 22
+III. Unfair advantage Art. 21
+
+IV. Agreement to conclude a contract Art. 22
 
 ## F. Defect in consent
 
@@ -16720,11 +16824,14 @@ I. With authorisation
 
 ## Section Two: Obligations in Tort A. General principles 
 
-| I. Conditions of liability | Art. 41 |
-|---|---|
-| II. Determining the loss or damage | Art. 42 |
-| III. Determining compensation | Art. 43 |
+I. Conditions of liability Art. 41
+
+II. Determining the loss or damage Art. 42
+
+III. Determining compensation Art. 43
+
 | IV. Grounds for reducing compensation | Art. 44 |
+|---|---|
 | V. Special cases 1. Homicide and personal injury a. Damages for homicide b. Damages for personal injury c. Satisfaction 2. … 3. Injury to personality rights | Art. 45 Art. 46 Art. 47 Art. 48 Art. 49 |
 | VI. Multiple liable parties 1. In tort 2. On different legal grounds | Art. 50 Art. 51 |
 | VII. Self-defence, necessity, legitimate use of force | Art. 52 |
@@ -16742,8 +16849,7 @@ I. With authorisation
 | I. In general | Art. 62 |
 |---|---|
 | II. Payment in satisfaction of a non-existent obligation | Art. 63 |
-| B. Scope of restitution I. Obligations of the unjustly enriched party | Art. 64 |
-| II. Rights in respect of expenditures | Art. 65 |
+| B. Scope of restitution I. Obligations of the unjustly enriched party II. Rights in respect of expenditures | Art. 64 Art. 65 |
 
 ## C. Exclusion of restitution Art. 66 D. Time limits Art. 67 
 
@@ -16765,12 +16871,13 @@ I. With authorisation
 | V. Early performance | Art. 81 |
 | VI. In bilateral contracts 1. Order of performance 2. Allowance for unilateral insolvency | Art. 82 Art. 83 |
 | D. Payment I. National currency II. Allocation 1. Of part payments 2. In the case of multiple debts a. At the discretion of debtor or creditor b. By law III. Receipt and return of borrower’s note 1. Right of the debtor 2. Effect 3. Return of borrower’s note not possible | Art. 84 Art. 85 Art. 86 Art. 87 Art. 88 Art. 89 Art. 90 |
+| E. Default of obligee I. Requirement II. Effect | Art. 91 |
 
-## E. Default of obligee
-
-| I. Requirement | Art. 91 |
-|---|---|
-| II. Effect 1. On obligations relating to objects a. Right to deposit object b. Right to sell c. Right to take back the object 2. On other obligations | Art. 92 Art. 93 Art. 94 Art. 95 |
+- 1. On obligations relating to objects
+- a. Right to deposit object Art. 92
+- b. Right to sell Art. 93
+- c. Right to take back the object Art. 94
+- 2. On other obligations Art. 95
 
 ## F. Performance prevented for other reasons Art. 96 Section Two: The Consequences of Non-Performance of Obligations A. Failure to perform 
 
@@ -16787,8 +16894,7 @@ I. Obligor’s duty to compensate
 | A. Subrogation | Art. 110 |
 |---|---|
 | B. Guarantee of performance by third party | Art. 111 |
-| C. Contracts conferring rights on third parties I. In general | Art. 112 |
-| II. In the case of liability insurance | Art. 113 |
+| C. Contracts conferring rights on third parties I. In general II. In the case of liability insurance | Art. 112 Art. 113 |
 
 ## Title Three: Extinction of Obligations
 
@@ -16839,7 +16945,7 @@ I. Time limits
 
 | I. Requirement | Art. 143 |
 |---|---|
-| II. Relationship between creditor and debtor 1. Effect a. Liability of the debtors b. Objections by the debtors c. Action taken by individual debtors 2. Extinction of the joint and several obligation | Art. 144 Art. 145 Art. 146 Art. 147 |
+| II. Relationship between creditor and debtor 1. Effect a. Liability of the debtors b. Objections by the debtors c. Action taken by individual debtors 2. Extinction of the joint and seeral obligation | Art. 144 Art. 145 Art. 146 Art. 147 |
 | III. Relationship between joint and several debtors 1. Participation 2. Subrogation | Art. 148 Art. 149 |
 
 ## B. Joint and several creditors Art. 150 Section Two: Conditional Obligations A. Condition precedent 
@@ -16864,7 +16970,9 @@ I. Rights of the creditor
 
 - 1. Relation between penalty and contractual performance Art. 160
 - 2. Relation between penalty and damage Art. 161
-- 3. Forfeiture of part payments Art. 162 II. Amount, nullity and reduction of the penalty Art. 163
+- 3. Forfeiture of part payments Art. 162
+
+II. Amount, nullity and reduction of the penalty Art. 163
 
 ## Title Five: Assignment of Claims and Assumption of Debt 
 
@@ -16884,7 +16992,9 @@ I. Requirements
 
 ## Division Two: Types of Contractual Relationship Title Six: Sale and Exchange 
 
-## Section One: General Provisions A. Rights and obligations of the parties in general Art. 184 B. Benefits and risks Art. 185 C. Reservation of cantonal law Art. 186 Section Two: The Chattel Sale A. Object Art. 187 B. Seller’s obligations 
+## Section One: General Provisions A. Rights and obligations of the parties in general Art. 184 
+
+## B. Benefits and risks Art. 185 C. Reservation of cantonal law Art. 186 Section Two: The Chattel Sale A. Object Art. 187 B. Seller’s obligations 
 
 I. Transfer
 
@@ -16895,13 +17005,7 @@ I. Transfer
 | a. Withdrawal from commercial transactions | Art. 190 |
 | b. Liability for and computation of damages | Art. 191 |
 | II. Warranty of title 1. Warranty obligation 2. Procedure a. Third-party notice b. Surrender of object without court decision 3. Rights of the buyer a. Full dispossession b. Partial dispossession c. Objects of cultural heritage | Art. 192 Art. 193 Art. 194 Art. 195 Art. 196 Art. 196a |
-| III. Warranty of quality and fitness 1. Object of the warranty a. In general b. In livestock trading 2. Exclusion of warranty 3. Defects known to the buyer 4. Notice of defects a. In general b. In livestock trading 5. Intentional deceit 6. Remote sale and purchase 7. Types of action | Art. 197 Art. 198 Art. 199 Art. 200 Art. 201 Art. 202 Art. 203 Art. 204 |
-| a. Rescission or reduction | Art. 205 |
-| b. Substitute performance | Art. 206 |
-| c. Rescission when the object is destroyed | Art. 207 |
-| 8. Rescission of the contract of sale |  |
-| a. In general | Art. 208 |
-| b. For sales of batches or sets of objects | Art. 209 |
+| III. Warranty of quality and fitness 1. Object of the warranty a. In general b. In livestock trading 2. Exclusion of warranty 3. Defects known to the buyer 4. Notice of defects a. In general b. In livestock trading 5. Intentional deceit 6. Remote sale and purchase 7. Types of action a. Rescission or reduction b. Substitute performance c. Rescission when the object is destroyed 8. Rescission of the contract of sale a. In general b. For sales of batches or sets of objects | Art. 197 Art. 198 Art. 199 Art. 200 Art. 201 Art. 202 Art. 203 Art. 204 Art. 205 Art. 206 Art. 207 Art. 208 Art. 209 |
 | 9. Time limits | Art. 210 |
 | C. Obligations of the buyer I. Payment of the sale price and acceptance of the object II. Fixing the price III. Time when price falls due, interest IV. Buyer in default 1. Seller’s right of withdrawal 2. Liability for and computation of damages | Art. 211 Art. 212 Art. 213 Art. 214 Art. 215 |
 
@@ -16925,9 +17029,7 @@ I. Transfer
 | II. Inspection on the seller’s premises | Art. 224 |
 | III. Inspection on the buyer’s premises Repealed | Art. 225 Art. 226 |
 
-## C. … Art. 226a-228
-
-## D. Auctions
+## C. … Art. 226a-228 D. Auctions 
 
 | I. Conclusion of the purchase | Art. 229 |
 |---|---|
@@ -16968,7 +17070,9 @@ IV. Death of the donor Art. 252
 |---|---|
 | II. Scope of application 1. Residential and commercial premises 2. Provisions on protection against unfair rents | Art. 253a Art. 253b |
 
-## B. Tie-in transactions Art. 254 C. Duration Art. 255 D. Obligations of the landlord 
+## B. Tie-in transactions Art. 254 C. Duration Art. 255 
+
+## D. Obligations of the landlord
 
 I. In general Art. 256
 
@@ -16999,10 +17103,10 @@ V. Duty of tolerance Art. 257h
 
 | I. Obligation of tenant to carry out minor cleaning and repairs | Art. 259 |
 |---|---|
-| II. Rights of the tenant 1. In general 2. Remedy of defects a. General principle b. Exception 3. Reduction of rent 4. Damages 5. Assumption of litigation 6. Deposit of rent a. General principle b. Release of deposited rent | Art. 259a Art. 259b Art. 259c Art. 259d Art. 259e Art. 259f Art. 259g Art. 259h |
-| c. Procedure | Art. 259i |
+| II. Rights of the tenant 1. In general 2. Remedy of defects a. General principle b. Exception 3. Reduction of rent 4. Damages 5. Assumption of litigation 6. Deposit of rent a. General principle b. Release of deposited rent c. Procedure | Art. 259a Art. 259b Art. 259c Art. 259d Art. 259e Art. 259f Art. 259g Art. 259h Art. 259i |
 | H. Renovations and modifications I. By the landlord II. By the tenant | Art. 260 Art. 260a |
-| J. Change of ownership I. Alienation of the object II. Conferral of limited rights in rem III. Entry under priority notice in the land register | Art. 261 Art. 261a Art. 261b |
+| J. Change of ownership I. Alienation of the object II. Conferral of limited rights in rem | Art. 261 Art. 261a |
+| III. Entry under priority notice in the land register | Art. 261b |
 
 ## K. Sub-letting Art. 262 L. Transfer of lease to a third party Art. 263 M. Early return of the object Art. 264 N. Set-off Art. 265 O. End of lease 
 
@@ -17012,14 +17116,7 @@ V. Duty of tolerance Art. 257h
 | III. Extraordinary notice 1. Good cause 2. Bankruptcy of the tenant or lessee 3. Death of the tenant or lessee 4. Chattels | Art. 266g Art. 266h Art. 266i Art. 266k |
 | IV. Required form of notice for residential and commercial premises 1. In general 2. Family residence a. Notice given by the tenant b. Notice given by the landlord 3. Void notice | Art. 266l Art. 266m Art. 266n Art. 266o |
 | P. Return of the object I. In general II. Inspection of object and notification of tenant or lessee | Art. 267 Art. 267a |
-
-## Q. Landlord’s special lien
-
-I. Scope Art. 268
-
-II. Objects belonging to third parties Art. 268a
-
-III. Exercise of lien Art. 268b
+| Q. Landlord’s special lien I. Scope II. Objects belonging to third parties III. Exercise of lien | Art. 268 Art. 268a Art. 268b |
 
 ## Section Two: Protection against Unfair Rents or other Unfair Claims by the Landlord in respect of Leases of Residential and Commercial Premises A. Unfair rent 
 
@@ -17045,9 +17142,7 @@ I. Request for rent reduction
 | II. Notice served by the landlord | Art. 271a |
 | B. Extension of the lease I. Tenant’s entitlement II. Exclusion of extension III. Length of extension IV. Continued validity of lease V. Notice given during extension | Art. 272 Art. 272a Art. 272b Art. 272c Art. 272d |
 
-## C. Time limits and procedure Art. 273 D. Family residence Art. 273a 
-
-## E. Sub-letting Art. 273b F. Mandatory provisions Art. 273c Section Four: … 
+## C. Time limits and procedure Art. 273 D. Family residence Art. 273a E. Sub-letting Art. 273b F. Mandatory provisions Art. 273c Section Four: … 
 
 ### Art. 274–274g <a id="art-274-2"></a>
 
@@ -17055,9 +17150,10 @@ I. Request for rent reduction
 
 ## A. Definition and scope of application
 
-| I. Definition | Art. 275 |
-|---|---|
-| II. Scope of application 1. Residential and commercial premises 2. Agricultural lease | Art. 276 Art. 276a |
+I. Definition Art. 275 II. Scope of application
+
+- 1. Residential and commercial premises Art. 276
+- 2. Agricultural lease Art. 276a
 
 ## B. Inventory Art. 277 C. Obligations of the lessor 
 
@@ -17084,16 +17180,21 @@ I. By the lessor Art. 289
 
 II. By the lessee Art. 289a
 
-## G. Change of ownership Art. 290 H. Sub-letting Art. 291 J. Transfer of usufructuary lease to a third party Art. 292 K. Early return of the object Art. 293 L. Set-off Art. 294 
-
-## M. End of usufructuary lease
+## G. Change of ownership Art. 290 H. Sub-letting Art. 291 J. Transfer of usufructuary lease to a third party Art. 292 K. Early return of the object Art. 293 L. Set-off Art. 294 M. End of usufructuary lease 
 
 | I. Expiry of agreed duration | Art. 295 |
 |---|---|
 | II. Notice of termination and termination dates | Art. 296 |
 | III. Extraordinary notice 1. Good cause 2. Bankruptcy of the lessee 3. Death of the lessee | Art. 297 Art. 297a Art. 297b |
 | IV. Required form of notice for residential and commercial premises | Art. 298 |
-| N. Return of the object I. In general II. Inspection of object and notification of lessee III. Replacement of inventory items | Art. 299 Art. 299a Art. 299b |
+
+## N. Return of the object
+
+I. In general Art. 299
+
+II. Inspection of object and notification of lessee Art. 299a
+
+III. Replacement of inventory items Art. 299b
 
 ## O. Lessor’s lien Art. 299c P. Protection against termination of usufructuary leases of residential and commercial premises Art. 300 Q. Procedure Art. 301 R. Livestock lease 
 
@@ -17115,8 +17216,9 @@ III. Termination Art. 304
 
 ## Section Two: The Fixed-Term Loan A. Definition Art. 312 B. Effect 
 
-I. Interest 1. Liability for interest Art. 313
+I. Interest
 
+- 1. Liability for interest Art. 313
 - 2. Rules governing interest Art. 314
 
 II. Limitation period for claims for delivery and acceptance Art. 315
@@ -17148,13 +17250,10 @@ I. Salary
 | II. Payment of salary 1. Payment terms and periods 2. Withholding of salary 3. Salary protection | Art. 323 Art. 323a Art. 323b |
 | III. Salary in the event work is not possible 1. Failure by employer to accept performance 2. Employee prevented from working a. General principle b. Exceptions | Art. 324 Art. 324a Art. 324b |
 | IV. Assignment and pledge of salary claims | Art. 325 |
-
-V. Piece work
-
-| 1. Work allocation | Art. 326 |
-|---|---|
-| 2. Piece work rates | Art. 326a |
-| VI. Work tools, materials and expenses 1. Work tools and materials 2. Expenses a. In general b. Motor vehicle c. Payment dates | Art. 327 Art. 327a Art. 327b Art. 327c |
+| V. Piece work 1. Work allocation 2. Piece work rates | Art. 326 Art. 326a |
+| VI. Work tools, materials and expenses 1. Work tools and materials 2. Expenses a. In general | Art. 327 Art. 327a |
+| b. Motor vehicle | Art. 327b |
+| c. Payment dates | Art. 327c |
 | VII. Protection of the employee’s personality rights 1. In general 2. Shared household 3. When handling personal data | Art. 328 Art. 328a Art. 328b |
 | VIII. Days off work, holidays, leave for youth work, maternity leave 1. Days off work 2. Holidays a. Annual entitlement b. Reduction c. Consecutive weeks, timing d. Salary 3. Leave for extracurricular youth work 4. Maternity leave | Art. 329 Art. 329a Art. 329b Art. 329c Art. 329d Art. 329e Art. 329f |
 | IX. Other duties 1. Security 2. Reference 3. Duty of information | Art. 330 Art. 330a Art. 330b |
@@ -17170,14 +17269,20 @@ V. Piece work
 |---|---|
 | 2. Consultation of employees’ organisation | Art. 333a |
 | 3. Transfer of the company on insolvency | Art. 333b |
-| G. End of the employment relationship I. Fixed-term employment relationship II. Open-ended employment relationship 1. Notice in general 2. Notice periods a. In general b. During the probation period c. After the probation period II<sup>bis</sup>. Mass redundancies 1. Definition 2. Scope of application 3. Consultation of employees’ organisation 4. Procedure 5. Social plan a. Definition and principles b. Duty to negotiate c. Preparation by an arbitral tribunal d. During bankruptcy or composition proceedings III. Protection from termination 1. Wrongful termination a. General principle b. Penalties c. Procedure 2. Termination at an inopportune juncture a. By the employer b. By the employee IV. Termination with immediate effect 1. Requirements a. For good cause b. Salary at risk 2. Consequences a. Termination for good cause b. Termination without just cause c. Failure to take up post and departure without just cause | Art. 334 Art. 335 Art. 335a Art. 335b Art. 335c Art. 335d Art. 335e Art. 335f Art. 335g Art. 335h Art. 335i Art. 335j Art. 335k Art. 336 Art. 336a Art. 336b Art. 336c Art. 336d Art. 337 Art. 337a Art. 337b Art. 337c Art. 337d |
-
-V. Death of the employee or employer
-
-| 1. Death of the employee | Art. 338 |
-|---|---|
-| 2. Death of the employer | Art. 338a |
-| VI. Consequences of termination of the employment relationship 1. Maturity of claims 2. Return 3. Severance allowance a. Requirements b. Amount and due date c. Benefits in lieu of allowance | Art. 339 Art. 339a Art. 339b Art. 339c Art. 339d |
+| G. End of the employment relationship I. Fixed-term employment relationship II. Open-ended employment relationship | Art. 334 |
+| 1. Notice in general | Art. 335 |
+| 2. Notice periods |  |
+| a. In general | Art. 335a |
+| b. During the probation period | Art. 335b |
+| c. After the probation period | Art. 335c |
+| II<sup>bis</sup>. Mass redundancies 1. Definition 2. Scope of application 3. Consultation of employees’ organisation 4. Procedure 5. Social plan a. Definition and principles b. Duty to negotiate c. Preparation by an arbitral tribunal d. During bankruptcy or composition proceedings | Art. 335d Art. 335e Art. 335f Art. 335g Art. 335h Art. 335i Art. 335j Art. 335k |
+| III. Protection from termination 1. Wrongful termination a. General principle b. Penalties c. Procedure 2. Termination at an inopportune juncture a. By the employer b. By the employee | Art. 336 Art. 336a Art. 336b Art. 336c Art. 336d |
+| IV. Termination with immediate effect 1. Requirements a. For good cause b. Salary at risk 2. Consequences a. Termination for good cause b. Termination without just cause c. Failure to take up post and departure without just cause | Art. 337 Art. 337a Art. 337b Art. 337c Art. 337d |
+| V. Death of the employee or employer 1. Death of the employee 2. Death of the employer | Art. 338 Art. 338a |
+| VI. Consequences of termination of the employment relationship 1. Maturity of claims 2. Return 3. Severance allowance | Art. 339 Art. 339a |
+| a. Requirements | Art. 339b |
+| b. Amount and due date | Art. 339c |
+| c. Benefits in lieu of allowance | Art. 339d |
 | VII. Prohibition of competition 1. Requirements 2. Restrictions 3. Consequences of infringement 4. Extinction | Art. 340 Art. 340a Art. 340b Art. 340c |
 | H. No right of waiver; time limits | Art. 341 |
 | I. Reservation of public law and effects under civil law | Art. 342 |
@@ -17200,9 +17305,9 @@ I. Definition and conclusion
 | 1. Definition | Art. 347 |
 |---|---|
 | 2. Conclusion and content | Art. 347a |
-| II. Obligations and authority of the commercial traveller 1. Special obligations 2. Del credere | Art. 348 Art. 348a |
-| 3. Authority | Art. 348b |
-| III. Special obligations of the employer 1. Area of activity 2. Salary a. In general b. Commission c. Prevention from travelling 3. Expenses 4. Special lien | Art. 349 Art. 349a Art. 349b Art. 349c Art. 349d Art. 349e |
+| II. Obligations and authority of the commercial traveller 1. Special obligations 2. Del credere 3. Authority | Art. 348 Art. 348a Art. 348b |
+| III. Special obligations of the employer 1. Area of activity 2. Salary a. In general b. Commission c. Prevention from travelling 3. Expenses | Art. 349 Art. 349a Art. 349b Art. 349c Art. 349d |
+| 4. Special lien | Art. 349e |
 | IV. Termination 1. In special circumstances 2. Special consequences | Art. 350 Art. 350a |
 
 ## C. The Homeworker’s Contract
@@ -17229,11 +17334,17 @@ I. Definition, content, form and duration
 | 2. Freedom of association and freedom to practise a profession | Art. 356a |
 | 3. Accession | Art. 356b |
 | 4. Form and duration | Art. 356c |
-| II. Effects 1. On participating employers and employees | Art. 357 |
-| 2. On the contracting parties | Art. 357a |
-| 3. Joint enforcement | Art. 357b |
-| III. Relationship to mandatory law | Art. 358 |
-| B. The Standard Employment Contract I. Definition and content II. Competent authorities and procedure III. Effects IV. Minimum wage 1. Requirements 2. Tripartite commissions 3. Official secrecy 4. Effects 5. Associations’ right of action 6. Notification | Art. 359 Art. 359a Art. 360 Art. 360a Art. 360b Art. 360c Art. 360d Art. 360e Art. 360f |
+| II. Effects 1. On participating employers and employees 2. On the contracting parties 3. Joint enforcement III. Relationship to mandatory law | Art. 357 Art. 357a Art. 357b Art. 358 |
+| B. The Standard Employment Contract I. Definition and content II. Competent authorities and procedure III. Effects | Art. 359 Art. 359a Art. 360 |
+
+IV. Minimum wage
+
+- 1. Requirements Art. 360a
+- 2. Tripartite commissions Art. 360b
+- 3. Official secrecy Art. 360c
+- 4. Effects Art. 360d
+- 5. Associations’ right of action Art. 360e
+- 6. Notification Art. 360f
 
 ## Section Four: Mandatory Provisions A. Provisions from which no derogation is permissible to the detriment of the employer or the employee Art. 361 B. Provisions from which no derogation is permissible to the detriment of the employee Article 362 
 
@@ -17253,9 +17364,9 @@ I. Contractor’s obligations
 | c. Customer’s liability | Art. 369 |
 | d. Approval of the work | Art. 370 |
 | e. Time limits | Art. 371 |
-| II. Customer’s obligations 1. Due date for payment 2. Amount of payment a. Firm commitment | Art. 372 Art. 373 |
-| b. By the value of the work | Art. 374 |
-| C. Termination I. Withdrawal because estimate exceeded II. Destruction of the work III. Withdrawal by the customer against indemnity IV. Impossibility of performance for reasons attributable to the customer V. Death or incapacity of the contractor | Art. 375 Art. 376 Art. 377 Art. 378 Art. 379 |
+| II. Customer’s obligations 1. Due date for payment 2. Amount of payment a. Firm commitment b. By the value of the work | Art. 372 Art. 373 Art. 374 |
+| C. Termination I. Withdrawal because estimate exceeded II. Destruction of the work III. Withdrawal by the customer against indemnity IV. Impossibility of performance for reasons attributable to the customer | Art. 375 Art. 376 Art. 377 Art. 378 |
+| V. Death or incapacity of the contractor | Art. 379 |
 
 ## Title Twelve: The Publishing Contract
 
@@ -17276,62 +17387,34 @@ I. Contractor’s obligations
 
 ## Title Thirteen: The Agency Contract
 
-## Section One: The Simple Agency Contract
+## Section One: The Simple Agency Contract A. Definition Art. 394 B. Conclusion of the contract Art. 395 C. Effects 
 
-| A. Definition | Art. 394 |
+| I. Scope of agency | Art. 396 |
 |---|---|
-| B. Conclusion of the contract | Art. 395 |
-| C. Effects I. Scope of agency II. Obligations of the agent 1. Compliance with instructions | Art. 396 Art. 397 |
-| 1<sup>bis</sup>. Duty to notify | Art. 397a |
+| II. Obligations of the agent 1. Compliance with instructions 1<sup>bis</sup>. Duty to notify 2. Faithful performance a. In general b. In the event of delegation 3. Account of agency 4. Transfer of acquired rights | Art. 397 Art. 397a Art. 398 Art. 399 Art. 400 Art. 401 |
+| III. Obligations of the principal | Art. 402 |
+| IV. Liability of joint principals and agents | Art. 403 |
+| D. Termination I. Grounds 1. Revocation, termination 2. Death, incapacity, bankruptcy II. Effects of extinction of the contract | Art. 404 Art. 405 Art. 406 |
 
-- 2. Faithful performance
-- a. In general Art. 398
-- b. In the event of delegation Art. 399
-- 3. Account of agency Art. 400
-- 4. Transfer of acquired rights Art. 401
+## Section One<sup>bis</sup>: The Marriage or Partnership Brokerage Contract 
 
-III. Obligations of the principal Art. 402
+| A. Definition and applicable law | Art. 406a |
+|---|---|
+| B. Introduction of or to foreign nationals I. Costs of return journey II. Duty to obtain a licence | Art. 406b Art. 406c |
+| C. Form and content of the contract | Art. 406d |
+| D. Entry into force, revocation, notice of termination | Art. 406e |
+| E. … | Art. 406f |
+| F. Information and data protection | Art. 406g |
+| G. Reduction | Art. 406h |
 
-IV. Liability of joint principals and agents Art. 403
+## Section Two: The Letter of Credit and the Loan Authorisation 
 
-## D. Termination
+| A. Letter of credit | Art. 407 |
+|---|---|
+| B. Loan authorisation I. Definition and form II. Incapacity of payee to enter into a contract III. Payment extension granted on own authority IV. Borrower and principal | Art. 408 Art. 409 Art. 410 Art. 411 |
+| Section Three: The Brokerage Contract A. Definition and form B. Broker’s fee I. When due II. Fixing the fee III. Forfeiture IV. … V. Excessive fees C. Reservation of cantonal law | Art. 412 Art. 413 Art. 414 Art. 415 Art. 416 Art. 417 Art. 418 |
 
-I. Grounds
-
-- 1. Revocation, termination Art. 404
-- 2. Death, incapacity, bankruptcy Art. 405
-
-II. Effects of extinction of the contract Art. 406
-
-## Section One<sup>bis</sup>: The Marriage or Partnership Brokerage Contract A. Definition and applicable law Art. 406a B. Introduction of or to foreign nationals 
-
-I. Costs of return journey Art. 406b
-
-II. Duty to obtain a licence Art. 406c
-
-## C. Form and content of the contract Art. 406d D. Entry into force, revocation, notice of termination Art. 406e E. … Art. 406f F. Information and data protection Art. 406g G. Reduction Art. 406h Section Two: The Letter of Credit and the Loan Authorisation A. Letter of credit Art. 407 B. Loan authorisation 
-
-I. Definition and form Art. 408
-
-II. Incapacity of payee to enter into a contract Art. 409
-
-III. Payment extension granted on own authority Art. 410
-
-IV. Borrower and principal Art. 411
-
-## Section Three: The Brokerage Contract A. Definition and form Art. 412 B. Broker’s fee 
-
-I. When due Art. 413
-
-II. Fixing the fee Art. 414
-
-III. Forfeiture Art. 415
-
-IV. … Art. 416
-
-V. Excessive fees Art. 417
-
-## C. Reservation of cantonal law Art. 418 Section Four: The Commercial Agency Contract A. General 
+## Section Four: The Commercial Agency Contract A. General 
 
 | I. Definition | Art. 418a |
 |---|---|
@@ -17356,7 +17439,9 @@ V. Excessive fees Art. 417
 |---|---|
 | II. Liability of the agent in general | Art. 420 |
 | III. Liability of agents lacking capacity to enter into contracts | Art. 421 |
-| B. Position of the principal I. Agency in the principal’s best interests II. Business conducted in the agent’s interests III. Approval of agency activities | Art. 422 Art. 423 Art. 424 |
+| B. Position of the principal I. Agency in the principal’s best interests | Art. 422 |
+| II. Business conducted in the agent’s interests | Art. 423 |
+| III. Approval of agency activities | Art. 424 |
 
 ## Title Fifteen: The Commission Contract
 
@@ -17375,12 +17460,18 @@ V. Excessive fees Art. 417
 
 I. Obligations of the carrier
 
-- 1. Required information Art. 441
-- 2. Packaging Art. 442
-
-| 3. Power of disposal over freight | Art. 443 |
+| 1. Required information | Art. 441 |
 |---|---|
-| II. Position of the carrier 1. Treatment of freight a. Delivery not possible b. Sale c. Liability 2. Liability of the carrier a. Loss or destruction of the goods b. Delay, damage, partial destruction c. Liability for sub-contractors 3. Duty of notification 4. Lien 5. Forfeiture of liability claims 6. Procedure 7. Time limits on actions for damages | Art. 444 Art. 445 Art. 446 Art. 447 Art. 448 Art. 449 Art. 450 Art. 451 Art. 452 Art. 453 Art. 454 |
+| 2. Packaging | Art. 442 |
+| 3. Power of disposal over freight | Art. 443 |
+| II. Position of the carrier 1. Treatment of freight a. Delivery not possible b. Sale c. Liability 2. Liability of the carrier a. Loss or destruction of the goods | Art. 444 Art. 445 Art. 446 Art. 447 |
+| b. Delay, damage, partial destruction | Art. 448 |
+| c. Liability for sub-contractors | Art. 449 |
+| 3. Duty of notification | Art. 450 |
+| 4. Lien | Art. 451 |
+| 5. Forfeiture of liability claims | Art. 452 |
+| 6. Procedure | Art. 453 |
+| 7. Time limits on actions for damages | Art. 454 |
 
 ## C. State-owned and licensed carriers Art. 455 D. Use of state transport facilities Art. 456 E. Liability of the forwarding agent Art. 457 
 
@@ -17388,15 +17479,15 @@ I. Obligations of the carrier
 
 ## A. Registered power of attorney
 
-| I. Definition and conferral | Art. 458 |
-|---|---|
-| II. Scope of authority | Art. 459 |
-| III. Restrictions | Art. 460 |
-| IV. Withdrawal | Art. 461 |
-| B. Other forms of commercial agency | Art. 462 |
-| C. … | Art. 463 |
-| D. Prohibition of competition | Art. 464 |
-| E. Extinction of power of attorney and other forms of commercial agency | Art. 465 |
+I. Definition and conferral Art. 458
+
+II. Scope of authority Art. 459
+
+III. Restrictions Art. 460
+
+IV. Withdrawal Art. 461
+
+## B. Other forms of commercial agency Art. 462 C. … Art. 463 D. Prohibition of competition Art. 464 E. Extinction of power of attorney and other forms of commercial agency Art. 465 
 
 ## Title Eighteen: The Payment Instruction
 
@@ -17414,11 +17505,21 @@ III. Duty to notify non-payment Art. 469
 
 ## A. Bailment in general
 
-| I. Definition | Art. 472 |
-|---|---|
-| II. Obligations of the bailor | Art. 473 |
-| III. Obligations of the bailee 1. Prohibition of use 2. Return a. Rights of the bailor b. Rights of the bailee c. Place of return 3. Liability of joint bailees 4. Third-party rights of title | Art. 474 Art. 475 Art. 476 Art. 477 Art. 478 Art. 479 |
-| IV. Official receiver | Art. 480 |
+I. Definition Art. 472
+
+II. Obligations of the bailor Art. 473
+
+III. Obligations of the bailee
+
+- 1. Prohibition of use Art. 474
+- 2. Return
+- a. Rights of the bailor Art. 475
+- b. Rights of the bailee Art. 476
+- c. Place of return Art. 477
+- 3. Liability of joint bailees Art. 478
+- 4. Third-party rights of title Art. 479
+
+IV. Official receiver Art. 480
 
 ## B. Bailment of fungibles Art. 481 C. Warehousing business 
 
@@ -17463,7 +17564,17 @@ I. Particularities of different types of surety
 | 2. Joint and several surety | Art. 496 |
 | 3. Co-surety | Art. 497 |
 | 4. Collateral surety and counter-surety | Art. 498 |
-| II. Common provisions 1. Relationship between the surety and the creditor a. Scope of liability b. Reduction of liability by court order c. Resort to the surety d. Defences e. Creditor’s duty of diligence and duty to release documents and pledges f. Right to demand acceptance of payment g. Creditor’s duty to notify and to register his claim in bankruptcy and composition proceedings 2. Relationship between surety and principal debtor a. Right to security and release b. Surety’s right of recourse aa. In general bb. Surety’s duty to notify | Art. 499 Art. 500 Art. 501 Art. 502 Art. 503 Art. 504 Art. 505 Art. 506 Art. 507 Art. 508 |
+| II. Common provisions 1. Relationship between the surety and the creditor a. Scope of liability b. Reduction of liability by court order | Art. 499 Art. 500 |
+| c. Resort to the surety | Art. 501 |
+| d. Defences | Art. 502 |
+| e. Creditor’s duty of diligence and duty to release documents and pledges | Art. 503 |
+| f. Right to demand acceptance of payment | Art. 504 |
+| g. Creditor’s duty to notify and to register his claim in bankruptcy and composition proceedings | Art. 505 |
+| 2. Relationship between surety and principal debtor |  |
+| a. Right to security and release | Art. 506 |
+| b. Surety’s right of recourse |  |
+| aa. In general | Art. 507 |
+| bb. Surety’s duty to notify | Art. 508 |
 | C. Termination of the contract of surety I. By operation of law II. Fixed-term contract of surety; revocation III. Open-ended contract of surety IV. Contracts of surety for official and civil service obligations | Art. 509 Art. 510 Art. 511 Art. 512 |
 
 ## Title Twenty-One: Gambling and Betting
@@ -17477,10 +17588,12 @@ I. Particularities of different types of surety
 | I. Nature | Art. 516 |
 |---|---|
 | II. Formal requirement | Art. 517 |
-| III. Rights of the annuitant 1. Exercise of entitlement | Art. 518 |
-| 2. Assignment | Art. 519 |
+| III. Rights of the annuitant 1. Exercise of entitlement 2. Assignment | Art. 518 Art. 519 |
 | IV. Life annuities under the law governing insurance policies | Art. 520 |
-| B. Lifetime maintenance agreement I. Definition II. Conclusion 1. Form 2. Security III. Content IV. Challenge and reduction V. Termination 1. Notice 2. Unilateral termination 3. Termination on the death of the settlor VI. Non-transferable claim, asserting claim in the event of bankruptcy and seizure | Art. 521 Art. 522 Art. 523 Art. 524 Art. 525 Art. 526 Art. 527 Art. 528 Art. 529 |
+| B. Lifetime maintenance agreement I. Definition II. Conclusion 1. Form 2. Security III. Content | Art. 521 Art. 522 Art. 523 Art. 524 |
+| IV. Challenge and reduction | Art. 525 |
+| V. Termination 1. Notice 2. Unilateral termination 3. Termination on the death of the settlor | Art. 526 Art. 527 Art. 528 |
+| VI. Non-transferable claim, asserting claim in the event of bankruptcy and seizure | Art. 529 |
 
 ## Title Twenty-Three: The Simple Partnership
 
@@ -17516,26 +17629,14 @@ I. Grounds for dissolution
 |---|---|
 | B. Non-commercial partnerships | Art. 553 |
 | C. Entry in the commercial register I. Place of registration II. Representation III. Formal requirements | Art. 554 Art. 555 Art. 556 |
+| Section Two: Relationship between Partners A. Freedom of contract, reference to simple partnership B. Financial reporting C. Entitlement to profit, interest and fees D. Losses E. Prohibition of competition | Art. 557 Art. 558 Art. 559 Art. 560 Art. 561 |
 
-## Section Two: Relationship between Partners A. Freedom of contract, reference to simple partnership Art. 557 B. Financial reporting Art. 558 C. Entitlement to profit, interest and fees Art. 559 D. Losses Art. 560 E. Prohibition of competition Art. 561 Section Three: Relationship between the Partnership and Third Parties A. In general Art. 562 B. Representation 
+## Section Three: Relationship between the Partnership and Third Parties 
 
-I. General principle Art. 563
-
-II. Scope Art. 564
-
-III. Withdrawal Art. 565
-
-IV. Registered power of attorney and commercial agency Art. 566
-
-V. Transactions and liability in tort Art. 567
-
-## C. Position of creditors
-
-| I. Partners’ liability | Art. 568 |
+| A. In general | Art. 562 |
 |---|---|
-| II. Liability of new partners | Art. 569 |
-| III. Insolvency of the partnership | Art. 570 |
-| IV. Insolvency of the partnership and bankruptcy of the partners | Art. 571 |
+| B. Representation I. General principle II. Scope III. Withdrawal IV. Registered power of attorney and commercial agency V. Transactions and liability in tort | Art. 563 Art. 564 Art. 565 Art. 566 Art. 567 |
+| C. Position of creditors I. Partners’ liability II. Liability of new partners III. Insolvency of the partnership IV. Insolvency of the partnership and bankruptcy of the partners | Art. 568 Art. 569 Art. 570 Art. 571 |
 | D. Position of personal creditors of partners | Art. 572 |
 | E. Set off | Art. 573 |
 
@@ -17557,9 +17658,8 @@ V. Transactions and liability in tort Art. 567
 |---|---|
 | B. Non-commercial partnerships | Art. 595 |
 | C. Entry in the commercial register I. Place and contributions in kind II. Formal requirements | Art. 596 Art. 597 |
-| Section Two: Relationship between Partners A. Freedom of contract, reference to general partnership B. Management of business C. Position of limited partners D. Share in profit and loss | Art. 598 Art. 599 Art. 600 Art. 601 |
 
-## Section Three: Relationship between the Partnership and Third Parties 
+## Section Two: Relationship between Partners A. Freedom of contract, reference to general partnership Art. 598 B. Management of business Art. 599 C. Position of limited partners Art. 600 D. Share in profit and loss Art. 601 Section Three: Relationship between the Partnership and Third Parties 
 
 | A. In general | Art. 602 |
 |---|---|
@@ -17603,18 +17703,11 @@ I. Deed of incorporation
 
 ## G. Entry in the commercial register
 
-I. Company Art. 640
-
-II. Branch offices Art. 641
-
-III. Contributions and acquisitions in kind, special privileges Art. 642
-
-## H. Acquisition of legal personality
-
-| I. Timing; entry conditions not satisfied | Art. 643 |
+| I. Company | Art. 640 |
 |---|---|
-| II. Shares issued before entry | Art. 644 |
-| III. Obligations contracted prior to entry Repealed | Art. 645 Art. 646 |
+| II. Branch offices | Art. 641 |
+| III. Contributions and acquisitions in kind, special privileges | Art. 642 |
+| H. Acquisition of legal personality I. Timing; entry conditions not satisfied II. Shares issued before entry III. Obligations contracted prior to entry Repealed | Art. 643 Art. 644 Art. 645 Art. 646 |
 | J. Amending the articles of association | Art. 647 |
 | Repealed | Art. 648–649 |
 
@@ -17638,19 +17731,22 @@ I. Ordinary and authorised capital increase
 | h. Amendment of articles of association and statements required | Art. 652g |
 | i. Entry in the commercial register; nullity of previously issued shares | Art. 652h |
 | II. Contingent capital increase 1. General principle 2. Restrictions 3. Basis in articles of association 4. Protection of shareholders 5. Protection of beneficiaries of conversion or option rights 6. Execution of capital increase a. Exercise of rights; capital contribution b. Audit confirmation c. Amendment of the articles of association d. Entry in the commercial register 7. Deletion | Art. 653 Art. 653a Art. 653b Art. 653c Art. 653d Art. 653e Art. 653f Art. 653g Art. 653h Art. 653i |
-| III. Preference shares |  |
-| 1. Requirements | Art. 654 |
-| Repealed | Art. 655 |
-| 2. Status of preference shares | Art. 656 |
-| L. Participation certificates I. Definition; applicable provisions II. Participation and share capital III. Legal position of participation certificate holders 1. In general 2. Notice and resolutions of general meetings 3. Representation on the board of directors 4. Pecuniary rights a. In general b. Subscription rights | Art. 656a Art. 656b Art. 656c Art. 656d Art. 656e Art. 656f Art. 656g |
+| III. Preference shares 1. Requirements Repealed 2. Status of preference shares | Art. 654 Art. 655 Art. 656 |
+| L. Participation certificates I. Definition; applicable provisions II. Participation and share capital III. Legal position of participation certificate holders 1. In general 2. Notice and resolutions of general meetings | Art. 656a Art. 656b Art. 656c Art. 656d |
+| 3. Representation on the board of directors | Art. 656e |
+| 4. Pecuniary rights |  |
+| a. In general | Art. 656f |
+| b. Subscription rights | Art. 656g |
 | M. Dividend rights certificates Repealed | Art. 657 Art. 658 |
 | N. Own shares I. Restrictions on acquisition II. Consequences of acquisition III. Acquisition by subsidiaries | Art. 659 Art. 659a Art. 659b |
 
 ## Section Two: Rights and Obligations of Shareholders A. Entitlement to a share of the profits and proceeds of liquidation 
 
-| I. In general | Art. 660 |
-|---|---|
-| II. Calculation method Repealed | Art. 661 Art. 662–663b |
+I. In general Art. 660
+
+II. Calculation method Art. 661
+
+Repealed Art. 662–663b
 
 ## B. Annual report
 
@@ -17667,23 +17763,26 @@ II. Valuation, revaluation Art. 670
 
 I. Legal reserves
 
-- 1. General reserve Art. 671
-- 2. Reserve for own shares Art. 671a
-- 3. Revaluation reserve Art. 671b
-
-II. Reserves pursuant to the articles of association 1. In general Art. 672
-
-- 2. For staff welfare purposes Art. 673
-
-III. Ratio of the share in the profit to the reserves Art. 674
+| 1. General reserve | Art. 671 |
+|---|---|
+| 2. Reserve for own shares | Art. 671a |
+| 3. Revaluation reserve | Art. 671b |
+| II. Reserves pursuant to the articles of association 1. In general 2. For staff welfare purposes | Art. 672 Art. 673 |
+| III. Ratio of the share in the profit to the reserves | Art. 674 |
 
 ## D. Dividends, interest before commencement of operations and shares of profits paid to board members 
 
-| I. Dividends | Art. 675 |
+I. Dividends Art. 675
+
+II. Interest before commencement of operations Art. 676
+
+III. Shares of profits paid to board members Art. 677
+
+## E. Return of benefits
+
+| I. In general | Art. 678 |
 |---|---|
-| II. Interest before commencement of operations | Art. 676 |
-| III. Shares of profits paid to board members | Art. 677 |
-| E. Return of benefits I. In general II. Shares of profits paid to board members on insolvency | Art. 678 Art. 679 |
+| II. Shares of profits paid to board members on insolvency | Art. 679 |
 | F. Shareholder’s duty to contribute I. Object II. Consequences of default 1. By law and the articles of association 2. Call for performance | Art. 680 Art. 681 Art. 682 |
 | G. Issue and transfer of shares I. Bearer shares II. Registered shares | Art. 683 Art. 684 |
 | H. Restricted transferability I. Statutory restriction II. Restrictions under the articles of association 1. General principles 2. Unlisted registered shares a. Requirements for refusal b. Effect 3. Listed registered shares a. Requirements for refusal b. Duty of notification c. Transfer of rights d. Time limit for refusal 4. Share register a. Entry b. Deletion 5. Registered shares not fully paid in III. Interim certificates | Art. 685 Art. 685a Art. 685b Art. 685c Art. 685d Art. 685e Art. 685f Art. 685g Art. 686 Art. 686a Art. 687 Art. 688 |
@@ -17692,29 +17791,31 @@ III. Ratio of the share in the profit to the reserves Art. 674
 
 I. Participation in general meetings of shareholders
 
-| 1. General principle | Art. 689 |
+- 1. General principle Art. 689
+- 2. Entitlement as against the company Art. 689a
+- 3. Representation of the shareholder
+- a. In general Art. 689b
+- b. Governing officer as representative Art. 689c
+- c. Custodian as representative Art. 689d
+- d. Disclosure Art. 689e
+- 4. Multiple beneficiaries Art. 690
+
+II. Unauthorised participation Art. 691 III. Voting rights at general meetings of shareholders
+
+| 1. General principle | Art. 692 |
 |---|---|
-| 2. Entitlement as against the company | Art. 689a |
-| 3. Representation of the shareholder |  |
-| a. In general | Art. 689b |
-| b. Governing officer as representative | Art. 689c |
-| c. Custodian as representative | Art. 689d |
-| d. Disclosure | Art. 689e |
-| 4. Multiple beneficiaries | Art. 690 |
-| II. Unauthorised participation | Art. 691 |
-| III. Voting rights at general meetings of shareholders 1. General principle 2. Shares with privileged voting rights 3. Entitlement to exercise voting right 4. Exclusion of voting right | Art. 692 Art. 693 Art. 694 Art. 695 |
+| 2. Shares with privileged voting rights | Art. 693 |
+| 3. Entitlement to exercise voting right | Art. 694 |
+| 4. Exclusion of voting right | Art. 695 |
 | IV. Shareholders’ rights of control 1. Availability of the annual report 2. Information and inspection | Art. 696 Art. 697 |
 | V. Right to instigate a special audit 1. With approval of the general meeting 2. If motion rejected by the general meeting 3. Appointment 4. Audit activities 5. Report 6. Procedure and publication 7. Costs Repealed | Art. 697a Art. 697b Art. 697c Art. 697d Art. 697e Art. 697f Art. 697g Art. 697h |
 | K. Shareholder’s obligation to report I. Notice of acquisition of bearer shares II. Notice of beneficial owner of shares III. Notice to a financial intermediary and obligation of the financial intermediary to provide information IV. Register V. Failure to comply with obligations to give notice | Art. 697i Art. 697j Art. 697k Art. 697l Art. 697m |
 
 ## Section Three: Organisation of the Company Limited by Shares A. The General Meeting 
 
-I. Powers Art. 698 II. Convocation and agenda items
-
-| 1. Right and duty | Art. 699 |
+| I. Powers | Art. 698 |
 |---|---|
-| 2. Form | Art. 700 |
-| 3. Universal meeting | Art. 701 |
+| II. Convocation and agenda items 1. Right and duty 2. Form 3. Universal meeting | Art. 699 Art. 700 Art. 701 |
 | III. Preparatory measures; minutes | Art. 702 |
 | IV. Participation of members of the board of directors | Art. 702a |
 | V. Resolutions and elections 1. In general 2. Important resolutions 3. Conversion of bearer shares into registered shares | Art. 703 Art. 704 Art. 704a |
@@ -17735,9 +17836,7 @@ I. In general
 | II. Organisation 1. Chairman and secretary 2. Resolutions 3. Void resolutions 4. Right to convene meetings 5. Right to information and inspection | Art. 712 Art. 713 Art. 714 Art. 715 Art. 715a |
 | III. Duties 1. In general 2. Non-transferable duties 3. Delegation of business management | Art. 716 Art. 716a Art. 716b |
 | IV. Duty of care and loyalty | Art. 717 |
-| V. Representation 1. In general 2. Scope and restriction 3. Contracts between the company and its representative 3. Signatures | Art. 718 Art. 718a Art. 718b Art. 719 |
-| 4. Registration | Art. 720 |
-| 5. Registered attorneys and commercial agents | Art. 721 |
+| V. Representation 1. In general 2. Scope and restriction 3. Contracts between the company and its representative 3. Signatures 4. Registration 5. Registered attorneys and commercial agents | Art. 718 Art. 718a Art. 718b Art. 719 Art. 720 Art. 721 |
 | VI. Directors’ and officers’ liability | Art. 722 |
 | Repealed | Art. 723–724 |
 
@@ -17766,10 +17865,12 @@ I. Audit requirement
 
 ## Section Four: Reduction of the Share Capital A. Resolution to reduce the capital Art. 732 B. Cancellation of shares in the event of restructuring Art. 732a B. Call on creditors Art. 733 C. Implementation of the reduction Art. 734 D. Reduction in the case of negative net worth Art. 735 Section Five: Dissolution of a Company Limited by Shares A. Dissolution in general 
 
-| I. Grounds | Art. 736 |
-|---|---|
-| II. Notification for entry in the commercial register | Art. 737 |
+I. Grounds Art. 736
+
+II. Notification for entry in the commercial register Art. 737
+
 | III. Consequences | Art. 738 |
+|---|---|
 | B. Dissolution with liquidation I. Consequences of liquidation; powers II. Appointment and dismissal of the liquidators 1. Appointment 2. Dismissal III. Liquidation process 1. Balance sheet, call on creditors 2. Other duties 3. Protection of creditors 4. Distribution of assets IV. Deletion from the commercial register V. Retention of the share register, accounting records and register | Art. 739 Art. 740 Art. 741 Art. 742 Art. 743 Art. 744 Art. 745 Art. 746 Art. 747 |
 | C. Dissolution without liquidation |  |
 | I. … | Art. 748─750 |
@@ -17782,11 +17883,11 @@ I. Audit requirement
 | II. Founder members’ liability | Art. 753 |
 | III. Liability for administration, business management and liquidation | Art. 754 |
 | IV. Auditors’ liability | Art. 755 |
-| B. Damage to the company I. Claims outside insolvency | Art. 756 |
-| II. Claims in insolvency | Art. 757 |
-| III. Effect of the resolution of release | Art. 758 |
-| C. Joint and several liability and recourse | Art. 759 |
-| D. Time limits Repealed | Art. 760 Art. 761 |
+| B. Damage to the company I. Claims outside insolvency II. Claims in insolvency III. Effect of the resolution of release | Art. 756 Art. 757 Art. 758 |
+
+## C. Joint and several liability and recourse Art. 759 D. Time limits Art. 760 
+
+Repealed Art. 761
 
 ## Section Seven: Involvement of Public Sector Corporations
 
@@ -17810,24 +17911,18 @@ I. Audit requirement
 
 ## Title Twenty-Eight: The Limited Liability Company
 
-## Section One: General Provisions
+## Section One: General Provisions A. Definition Art. 772 B. Nominal capital Art. 773 C. Capital contributions Art. 774 D. Profit sharing certificates Art. 774a E. Company members Art. 775 F. Articles of association 
 
-| A. Definition | Art. 772 |
+| I. Content prescribed by law | Art. 776 |
 |---|---|
-| B. Nominal capital | Art. 773 |
-| C. Capital contributions | Art. 774 |
-| D. Profit sharing certificates | Art. 774a |
-| E. Company members | Art. 775 |
-| F. Articles of association I. Content prescribed by law II. Conditional requirements as to content | Art. 776 Art. 776a |
-| G. Establishment |  |
-| I. Certificate of incorporation | Art. 777 |
-| II. Subscription for capital contributions | Art. 777a |
-| III. Documents | Art. 777b |
-| IV. Capital contributions | Art. 777c |
+| II. Conditional requirements as to content | Art. 776a |
+| G. Establishment I. Certificate of incorporation II. Subscription for capital contributions III. Documents IV. Capital contributions | Art. 777 Art. 777a Art. 777b Art. 777c |
 | H. Entry in the commercial register I. Company II. Branch offices | Art. 778 Art. 778a |
 | J. Acquisition of legal personality I. Time; Failure to meet requirements II. Obligations entered into before registration | Art. 779 Art. 779a |
 
-## K. Amendment of the articles of association Art. 780 L. Increase in the nominal capital Art. 781 M. Reduction of the nominal capital Art. 782 N. Acquisition of own capital contributions Art. 783 Section Two: Rights and Obligations of Company Members A. Capital contributions 
+## K. Amendment of the articles of association Art. 780
+
+## L. Increase in the nominal capital Art. 781 M. Reduction of the nominal capital Art. 782 N. Acquisition of own capital contributions Art. 783 Section Two: Rights and Obligations of Company Members A. Capital contributions 
 
 | I. Official document | Art. 784 |
 |---|---|
@@ -17841,24 +17936,19 @@ I. Audit requirement
 
 I. Additional financial contributions
 
-- 1. Principle and amount Art. 795
-
-| 2. Call for additional financial contributions | Art. 795a |
+| 1. Principle and amount | Art. 795 |
 |---|---|
+| 2. Call for additional financial contributions | Art. 795a |
 | 3. Repayment | Art. 795b |
 | 4. Reduction | Art. 795c |
 | 5. Continuation | Art. 795d |
 | II. Further material contributions | Art. 796 |
 | III. Retrospective introduction | Art. 797 |
 | E. Dividends, interest, shares of profits I. Dividends II. Interest III. Shares of profits | Art. 798 Art. 798a Art. 798b |
-| F. Preferential capital contributions | Art. 799 |
-| G. Refund of payments | Art. 800 |
-| H. Reserves | Art. 801 |
-| J. Notification of the annual report | Art. 801a |
-| K. Right to information and to inspect documents | Art. 802 |
-| L. Duty of loyalty and prohibition of competition | Art. 803 |
 
-## Section Three: Organisation of the Company A. Members' general meeting 
+## F. Preferential capital contributions Art. 799 G. Refund of payments Art. 800 
+
+## H. Reserves Art. 801 J. Notification of the annual report Art. 801a K. Right to information and to inspect documents Art. 802 L. Duty of loyalty and prohibition of competition Art. 803 Section Three: Organisation of the Company A. Members' general meeting 
 
 | I. Responsibilities | Art. 804 |
 |---|---|
@@ -17867,20 +17957,22 @@ I. Additional financial contributions
 | IV. Right of veto | Art. 807 |
 | V. Resolutions 1. In general 2. Casting vote 3. Important resolutions | Art. 808 Art. 808a Art. 808b |
 | VI. Contesting resolutions of the members' general meeting | Art. 808c |
-| B. Management and representation I. designation the managing director and organisation II. Duties of the managing directors III. Approval by the members' general meeting IV. Duty of care and of loyalty; prohibition of competition V. Equal treatment VI. Representation | Art. 809 Art. 810 Art. 811 Art. 812 Art. 813 Art. 814 |
-
-VII. Removal of managing directors; Revocation of the right to represent the company Art. 815
-
-VIII. Nullity of decisions Art. 816
-
-IX. Liability Art. 817
+| B. Management and representation I. designation the managing director and organisation II. Duties of the managing directors III. Approval by the members' general meeting IV. Duty of care and of loyalty; prohibition of competition V. Equal treatment VI. Representation VII. Removal of managing directors; Revocation of the right to represent the company VIII. Nullity of decisions IX. Liability | Art. 809 Art. 810 Art. 811 Art. 812 Art. 813 Art. 814 Art. 815 Art. 816 Art. 817 |
 
 ## C. Auditor Art. 818 D. Defects in the organisation the company Art. 819 E. Loss of capital and overindebtedness Art. 820 Section Four: Dissolution and Resignation A. Dissolution 
 
-| I. Grounds | Art. 821 |
+I. Grounds Art. 821
+
+II. Consequences Art. 821a
+
+## B. Resignation of company members
+
+| I. Resignation | Art. 822 |
 |---|---|
-| II. Consequences | Art. 821a |
-| B. Resignation of company members I. Resignation II. Follow-up resignations III. Exclusion IV. Interim measures V. Financial settlement 1. Entitlement and amount 2. Payment | Art. 822 Art. 822a Art. 823 Art. 824 Art. 825 Art. 825a |
+| II. Follow-up resignations | Art. 822a |
+| III. Exclusion | Art. 823 |
+| IV. Interim measures | Art. 824 |
+| V. Financial settlement 1. Entitlement and amount 2. Payment | Art. 825 Art. 825a |
 
 ## C. Liquidation Art. 826 Section Five: Liability 
 
@@ -17897,16 +17989,12 @@ I. Requirements
 | 2. Number of members | Art. 831 |
 | II. Articles of association 1. Content prescribed by law 2. Further provisions | Art. 832 Art. 833 |
 | III. Constituent assembly | Art. 834 |
-| IV. Entry in the commercial register 1. Cooperative | Art. 835 |
-| 2. Branch offices | Art. 836 |
-| 3. Register of members | Art. 837 |
+| IV. Entry in the commercial register 1. Cooperative 2. Branch offices 3. Register of members | Art. 835 Art. 836 Art. 837 |
 | V. Acquisition of legal personality | Art. 838 |
 
 ## Section Two: Acquisition of Membership A. General principle Art. 839 B. Declaration of accession Art. 840 C. In connection with an insurance policy Art. 841 Section Three: Loss of Membership A. Departure 
 
-I. Freedom to leave Art. 842
-
-II. Restriction of departure Art. 843
+I. Freedom to leave Art. 842 II. Restriction of departure Art. 843
 
 III. Notice and timing of departure Art. 844
 
@@ -17923,10 +18011,18 @@ II. By transfer of land or commercial exploitation Art. 850
 | I. Voting right | Art. 855 |
 |---|---|
 | II. Control by the members 1. Disclosure of the balance sheet 2. Release of information | Art. 856 Art. 857 |
-| III. Rights to share the net profit 1. … 2. Profit distribution principles 3. Duty to form and accumulate a reserve fund 4. Net profit at credit cooperatives 5. Welfare funds | Art. 858 Art. 859 Art. 860 Art. 861 Art. 862 |
-| 6. Further allocations to reserves | Art. 863 |
+| III. Rights to share the net profit 1. … 2. Profit distribution principles 3. Duty to form and accumulate a reserve fund 4. Net profit at credit cooperatives 5. Welfare funds 6. Further allocations to reserves | Art. 858 Art. 859 Art. 860 Art. 861 Art. 862 Art. 863 |
 | IV. Entitlement to settlement 1. Under the articles of association 2. By law | Art. 864 Art. 865 |
-| E. Duties I. Duty of loyalty II. Duty to make contributions III. Liability 1. Of the cooperative 2. Of the members a. Unlimited liability b. Limited liability c. Liability to make additional contributions d. Inadmissible restrictions e. Procedure in insolvency f. Amendment of liability provisions g. Liability of new members h. Liability after departure or dissolution i. Notification of accessions and departures for entry in the commercial register k. Limitation periods for liability | Art. 866 Art. 867 Art. 868 Art. 869 Art. 870 Art. 871 Art. 872 Art. 873 Art. 874 Art. 875 Art. 876 Art. 877 Art. 878 |
+| E. Duties I. Duty of loyalty II. Duty to make contributions III. Liability 1. Of the cooperative 2. Of the members a. Unlimited liability | Art. 866 Art. 867 Art. 868 Art. 869 |
+| b. Limited liability | Art. 870 |
+| c. Liability to make additional contributions | Art. 871 |
+| d. Inadmissible restrictions | Art. 872 |
+| e. Procedure in insolvency | Art. 873 |
+| f. Amendment of liability provisions | Art. 874 |
+| g. Liability of new members | Art. 875 |
+| h. Liability after departure or dissolution | Art. 876 |
+| i. Notification of accessions and departures for entry in the commercial register | Art. 877 |
+| k. Limitation periods for liability | Art. 878 |
 
 ## Section Five: Organisation of the Cooperative A. General assembly of members 
 
@@ -17952,24 +18048,22 @@ I. Eligibility
 | 2…. | Art. 895 |
 | II. Term of office | Art. 896 |
 | III. Administrative committees | Art. 897 |
-| IV. Business management and representation 1. Delegation 2. Scope and restriction 3. Contracts between the cooperative and its representatives 4. Signatures 5. Entry | Art. 898 Art. 899 Art. 899a Art. 900 Art. 901 |
+| IV. Business management and representation 1. Delegation 2. Scope and restriction | Art. 898 Art. 899 |
+| 3. Contracts between the cooperative and its representatives | Art. 899a |
+| 4. Signatures | Art. 900 |
+| 5. Entry | Art. 901 |
 | V. Duties 1. In general 2. Duty to notify capital loss and overindebtedness | Art. 902 Art. 903 |
 | VI. Return of payments to members | Art. 904 |
 | VII. Dismissal and suspension | Art. 905 |
 | C. Auditor I. In general II. Verification of the membership list | Art. 906 Art. 907 |
-| D. Defects in organisation Repealed Art. 909 | Art. 908 and 910 |
+| D. Defects in organisation Repealed | Art. 908 Art. 909 and 910 |
+| Section Six: Dissolution of the Cooperative A. Grounds for dissolution B. Notification for entry in the commercial register C. Liquidation, distribution of assets D. … E. Takeover by a public sector corporation | Art. 911 Art. 912 Art. 913 Art. 914 Art. 915 |
 
-## Section Six: Dissolution of the Cooperative A. Grounds for dissolution Art. 911 B. Notification for entry in the commercial register Art. 912 C. Liquidation, distribution of assets Art. 913 D. … Art. 914 E. Takeover by a public sector corporation Art. 915 Section Seven: Liability A. Liability to the cooperative Art. 916 B. Liability to the cooperative, members and creditors Art. 917 C. Joint and several liability and recourse Art. 918 D. Time limits Art. 919 E. Liability in credit and insurance cooperatives Art. 920 
+## Section Seven: Liability A. Liability to the cooperative Art. 916 B. Liability to the cooperative, members and creditors Art. 917 C. Joint and several liability and recourse Art. 918 D. Time limits Art. 919 E. Liability in credit and insurance cooperatives Art. 920 Section Eight: Cooperative Unions 
 
-## Section Eight: Cooperative Unions A. Requirements Art. 921 B. Organisation 
-
-I. Assembly of delegates Art. 922
-
-II. Board of directors Art. 923
-
-III. Monitoring, challenge Art. 924
-
-IV. Exclusion of new obligations Art. 925
+| A. Requirements | Art. 921 |
+|---|---|
+| B. Organisation I. Assembly of delegates II. Board of directors III. Monitoring, challenge IV. Exclusion of new obligations | Art. 922 Art. 923 Art. 924 Art. 925 |
 
 ## Section Nine: Involvement of Public Sector Corporations
 
@@ -17985,19 +18079,19 @@ IV. Exclusion of new obligations Art. 925
 | III. Federal Council ordinances 1. In general 2. Electronic commercial registers | Art. 929 Art. 929a |
 | IV. Public register | Art. 930 |
 | V. Swiss Official Gazette of Commerce | Art. 931 |
-| B. Entries I. Application II. Entry into force III. Effects IV. Entry in the commercial register 1. Right and duty 2. Branch offices 3. Implementing provisions 4. Business Identification number V. Changes VI. Deletion 1. Duty to delete 2. Ex officio deletion 3. Executive officers and powers of representation VII. Insolvency of commercial enterprises and cooperatives VIII. Duties of the registrar | Art. 931a Art. 932 Art. 933 Art. 934 Art. 935 Art. 936 Art. 936a Art. 937 Art. 938 Art. 938a Art. 938b Art. 939 |
-| 1. Duty of verification | Art. 940 |
-| 2. Reminder, ex officio entry | Art. 941 |
-| 3. Application to the court or supervisory authority | Art. 941a |
-| IX. Failure to comply with provisions 1. Liability for losses 2. Administrative fines | Art. 942 Art. 943 |
+| B. Entries I. Application II. Entry into force III. Effects IV. Entry in the commercial register 1. Right and duty 2. Branch offices 3. Implementing provisions 4. Business Identification number V. Changes VI. Deletion 1. Duty to delete 2. Ex officio deletion 3. Executive officers and powers of representation VII. Insolvency of commercial enterprises and cooperatives VIII. Duties of the registrar 1. Duty of verification 2. Reminder, ex officio entry 3. Application to the court or supervisory authority IX. Failure to comply with provisions 1. Liability for losses 2. Administrative fines | Art. 931a Art. 932 Art. 933 Art. 934 Art. 935 Art. 936 Art. 936a Art. 937 Art. 938 Art. 938a Art. 938b Art. 939 Art. 940 Art. 941 Art. 941a Art. 942 Art. 943 |
 
 ## Title Thirty-One: Business Names
 
 ## A. General principles of business name composition
 
-| I. General provisions | Art. 944 |
+I. General provisions Art. 944
+
+II. Names of sole proprietorships
+
+| 1. Essential content | Art. 945 |
 |---|---|
-| II. Names of sole proprietorships 1. Essential content 2. Exclusivity of the registered business name | Art. 945 Art. 946 |
+| 2. Exclusivity of the registered business name | Art. 946 |
 | III. Company names Repealed Art. 947 Repealed 1. Composition of the business name 2. Exclusivity of the registered business name | and 948 Art. 949 Art. 950 Art. 951 |
 | IV. Branch offices | Art. 952 |
 | V. … | Art. 953 |
@@ -18017,14 +18111,18 @@ IV. Exclusion of new obligations Art. 925
 
 ## D. Publication and inspection Art. 958e E. Keeping and retaining accounting records Art. 958f Section Two: Annual Accounts A. Balance sheet 
 
-I. Purpose of the balance sheet, duty to prepare a balance sheet
+I. Purpose of the balance sheet, duty to prepare a balance sheet and balance sheet eligibility Art. 959
 
-| and balance sheet eligibility | Art. 959 |
+II. Minimum structure Art. 959a
+
+## B. Profit and loss account; minimum structure Art. 959b C. Notes to the accounts Art. 959c 
+
+## D. Valuation
+
+| I. Principles | Art. 960 |
 |---|---|
-| II. Minimum structure | Art. 959a |
-| B. Profit and loss account; minimum structure | Art. 959b |
-| C. Notes to the accounts | Art. 959c |
-| D. Valuation I. Principles II. Assets 1. In general 2. Assets with observable market prices 3. Inventories and non-invoiced services 4. Capital assets III. Liabilities | Art. 960 Art. 960a Art. 960b Art. 960c Art. 960d Art. 960e |
+| II. Assets 1. In general 2. Assets with observable market prices 3. Inventories and non-invoiced services 4. Capital assets | Art. 960a Art. 960b Art. 960c Art. 960d |
+| III. Liabilities | Art. 960e |
 | Section Three: Financial Report for Larger Undertakings A. Additional requirements for the annual report B. Additional information in the notes to the annual accounts C. Cash flow statement D. Management report E. Simplification due to consolidated accounts | Art. 961 Art. 961a Art. 961b Art. 961c Art. 961d |
 
 ## Section Four: Financial Statements in accordance with Recognised Financial Reporting Standards A. General Art. 962 B. Recognised financial reporting standards Art. 962a Section Five: Consolidated accounts A. Duty to prepare Art. 963 B. Exemption from the duty to prepare accounts Art. 963a C. Recognised financial reporting standards Art. 963b 
@@ -18033,11 +18131,13 @@ I. Purpose of the balance sheet, duty to prepare a balance sheet
 
 ## Division Five: Negotiable Securities Title Thirty-Three: Registered Securities, Bearer Securities and Instruments to Order 
 
-## Section One: General Provisions A. Definition of negotiable security Art. 965 B. Obligation under the security Art. 966 C. Transfer of the security 
+## Section One: General Provisions
 
-| I. General form | Art. 967 |
+| A. Definition of negotiable security | Art. 965 |
 |---|---|
-| II. Endorsement 1. Form 2. Effect | Art. 968 Art. 969 |
+| B. Obligation under the security | Art. 966 |
+| C. Transfer of the security I. General form II. Endorsement 1. Form | Art. 967 Art. 968 |
+| 2. Effect | Art. 969 |
 
 ## D. Conversion Art. 970 E. Cancellation 
 
@@ -18064,7 +18164,8 @@ I. In general
 
 - 1. Application Art. 981
 - 2. Attachment order Art. 982
-- 3. Public call for presentation, time limit Art. 983 4. Form of public notice Art. 984
+- 3. Public call for presentation, time limit Art. 983
+- 4. Form of public notice Art. 984
 - 5. Effect
 - a. Where the security is presented Art. 985
 - b. Where the security is not presented Art. 986
@@ -18090,9 +18191,14 @@ III. In the case of banknotes and the like Art. 988
 | 8. Unauthorised signature | Art. 998 |
 | 9. Liability of the drawer | Art. 999 |
 | 10. Blank bill | Art. 1000 |
-| II. Endorsement 1. Transferability 2. Requirements 3. Form 4. Effects a. Transfer function b. Guarantee function c. Proof of bearer’s entitlement 5. Defences 6. Procuration endorsement 7. Pledging endorsement | Art. 1001 Art. 1002 Art. 1003 Art. 1004 Art. 1005 Art. 1006 Art. 1007 Art. 1008 Art. 1009 |
-| 8. Subsequent endorsement | Art. 1010 |
-| III. Acceptance 1. Right to present bill 2. Presentation compulsory or prohibited 3. Duty to present after-sight bills 4. Repeat presentation 5. Form of acceptance 6. Restrictions on acceptance 7. Domiciliate and bill domicile 8. Effect of acceptance a. In general b. In the case of deletion | Art. 1011 Art. 1012 Art. 1013 Art. 1014 Art. 1015 Art. 1016 Art. 1017 Art. 1018 Art. 1019 |
+| II. Endorsement 1. Transferability 2. Requirements 3. Form 4. Effects a. Transfer function b. Guarantee function c. Proof of bearer’s entitlement 5. Defences 6. Procuration endorsement 7. Pledging endorsement 8. Subsequent endorsement | Art. 1001 Art. 1002 Art. 1003 Art. 1004 Art. 1005 Art. 1006 Art. 1007 Art. 1008 Art. 1009 Art. 1010 |
+| III. Acceptance 1. Right to present bill 2. Presentation compulsory or prohibited 3. Duty to present after-sight bills 4. Repeat presentation 5. Form of acceptance 6. Restrictions on acceptance 7. Domiciliate and bill domicile | Art. 1011 Art. 1012 Art. 1013 Art. 1014 Art. 1015 Art. 1016 Art. 1017 |
+
+### 8. Effect of acceptance
+
+| a. In general | Art. 1018 |
+|---|---|
+| b. In the case of deletion | Art. 1019 |
 | IV. Bill Guarantees 1. Bill guarantor 2. Form 3. Effects | Art. 1020 Art. 1021 Art. 1022 |
 | V. Maturity 1. In general 2. In the case of sight bills 3. In the case of after-sight bills 4. Computation of time limits 5. Computation by the old method | Art. 1023 Art. 1024 Art. 1025 Art. 1026 Art. 1027 |
 | VI. Payment 1. Presentation for payment 2. Right to receipt, part payment 3. Payment before and at maturity 4. Payment in foreign currency 5. Deposit | Art. 1028 Art. 1029 Art. 1030 Art. 1031 Art. 1032 |
@@ -18101,20 +18207,10 @@ III. In the case of banknotes and the like Art. 988
 
 | 1. Recourse of the holder | Art. 1033 |
 |---|---|
-| 2. Protest a. Time limits and requirements | Art. 1034 |
-| b. Responsibility | Art. 1035 |
-| c. Content | Art. 1036 |
-| d. Form | Art. 1037 |
-| e. For partial acceptance | Art. 1038 |
-| f. Against several persons | Art. 1039 |
-| g. Copy of the protest document | Art. 1040 |
-| h. Defective protest | Art. 1041 |
-
-### 3. Notification Art. 1042
-
-### 4. Waiver of protest Art. 1043
-
-### 5. Joint and several liability of the parties Art. 1044
+| 2. Protest a. Time limits and requirements b. Responsibility c. Content d. Form e. For partial acceptance f. Against several persons g. Copy of the protest document h. Defective protest | Art. 1034 Art. 1035 Art. 1036 Art. 1037 Art. 1038 Art. 1039 Art. 1040 Art. 1041 |
+| 3. Notification | Art. 1042 |
+| 4. Waiver of protest | Art. 1043 |
+| 5. Joint and several liability of the parties | Art. 1044 |
 
 ### 6. Nature of recourse
 
@@ -18190,14 +18286,19 @@ III. In the case of banknotes and the like Art. 988
 
 ### 2. Place for actions in connection with bills of exchange Art. 1084
 
-### 3. Signature by hand; blind person’s signature Art. 1085
+### 3. Signature by hand; blind person’s signature Art. 1085 XV. Applicable Jurisdiction 
 
-## XV. Applicable Jurisdiction
+### 1. Capacity to incur liability as a party to a bill Art. 1086
 
-| 1. Capacity to incur liability as a party to a bill | Art. 1086 |
+### 2. Form and time limits of declaration on bills of exchange
+
+| a. In general | Art. 1087 |
 |---|---|
-| 2. Form and time limits of declaration on bills of exchange a. In general b. Actions to exercise and safeguard rights under bills of exchange c. Exercise of right of recourse | Art. 1087 Art. 1088 Art. 1089 |
-| 3. Effect of declarations on bills of exchange a. In general b. Partial acceptance and part payment c. Payment d. Claims for unjust enrichment e. Devolution of cover f. Annulment | Art. 1090 Art. 1091 Art. 1092 Art. 1093 Art. 1094 Art. 1095 |
+| b. Actions to exercise and safeguard rights under bills of exchange | Art. 1088 |
+| c. Exercise of right of recourse | Art. 1089 |
+| 3. Effect of declarations on bills of exchange a. In general b. Partial acceptance and part payment c. Payment d. Claims for unjust enrichment | Art. 1090 Art. 1091 Art. 1092 Art. 1093 |
+| e. Devolution of cover | Art. 1094 |
+| f. Annulment | Art. 1095 |
 | C. The Promissory Note 1. Requirements 2. Required content lacking 3. Reference to bill of exchange 4. Liability of the maker; presentation for sight | Art. 1096 Art. 1097 Art. 1098 Art. 1099 |
 
 ## Section Five: The Cheque I. Issue and Formal Requirements of Cheques 
@@ -18211,13 +18312,11 @@ III. In the case of banknotes and the like Art. 988
 | 6. Designation of payee | Art. 1105 |
 | 7. Interest comment | Art. 1106 |
 | 8. Paying agents, domiciled cheques | Art. 1107 |
-| II. Transfer 1. Transferability 2. Requirements 3. Proof of bearer’s entitlement 4. Bearer cheque | Art. 1108 Art. 1109 Art. 1110 Art. 1111 |
+| II. Transfer 1. Transferability 2. Requirements 3. Proof of bearer’s entitlement 4. Bearer cheque 5. Lost cheques 6. Rights stemming from subsequent endorsement | Art. 1108 Art. 1109 Art. 1110 Art. 1111 Art. 1112 Art. 1113 |
 
-### 5. Lost cheques Art. 1112
+## III. Cheque Guarantees
 
-### 6. Rights stemming from subsequent endorsement Art. 1113 III. Cheque Guarantees 
-
-#### Art. 1114 <a id="art-1114-2"></a>
+### Art. 1114 <a id="art-1114-2"></a>
 
 ## IV. Presentation and Payment
 
@@ -18226,11 +18325,12 @@ III. In the case of banknotes and the like Art. 988
 | 2. Presentation for payment | Art. 1116 |
 | 3. Computation by the old method | Art. 1117 |
 | 4. Delivery to clearing house | Art. 1118 |
-| 5. Revocation a. In general b. Death, incapacity, bankruptcy | Art. 1119 Art. 1120 |
-| 6. Verification of endorsements | Art. 1121 |
-| 7. Payment in foreign currency | Art. 1122 |
+| 5. Revocation a. In general | Art. 1119 |
+| b. Death, incapacity, bankruptcy | Art. 1120 |
 
-## V. The Crossed Cheque and the Account-Payee-Only Cheque 
+### 6. Verification of endorsements Art. 1121
+
+### 7. Payment in foreign currency Art. 1122 V. The Crossed Cheque and the Account-Payee-Only Cheque 
 
 ### 1. Crossed cheques
 
@@ -18257,7 +18357,9 @@ III. In the case of banknotes and the like Art. 988
 | 1. Definition of ‘banker’ | Art. 1135 |
 |---|---|
 | 2. Setting time limits a. Holidays b. Computing time limits | Art. 1136 Art. 1137 |
-| XI. Applicable Jurisdiction 1. Capacity to act as drawee of a cheque 2. Form and time limits for declarations on cheques 3. Effect of cheque declarations a. Law of the place of issue b. Law of the place of payment c. Law of domicile | Art. 1138 Art. 1139 Art. 1040 Art. 1141 Art. 1142 |
+| XI. Applicable Jurisdiction 1. Capacity to act as drawee of a cheque 2. Form and time limits for declarations on cheques 3. Effect of cheque declarations a. Law of the place of issue | Art. 1138 Art. 1139 Art. 1040 |
+| b. Law of the place of payment | Art. 1141 |
+| c. Law of domicile | Art. 1142 |
 
 ## XII. Applicability of the Law on Bills of Exchange
 
@@ -18269,13 +18371,22 @@ III. In the case of banknotes and the like Art. 988
 
 ## Section Six: Bill-like Securities and Other Instruments to Order A. In general 
 
-| I. Requirements | Art. 1145 |
-|---|---|
-| II. Defences of the obligor | Art. 1146 |
-| B. Bill-like securities I. Payment instructions to order 1. In general 2. No duty to accept 3. Consequences of acceptance 4. No enforcement of bills of exchange II. Promise to pay to order | Art. 1147 Art. 1148 Art. 1149 Art. 1150 Art. 1151 |
-| C. Other endorsable securities | Art. 1152 |
+I. Requirements Art. 1145
 
-## Section Seven: Documents of Title to Goods A. Requirements Art. 1153 B. The warrant Art. 1154 C. Significance of the formal requirements Art. 1155 
+II. Defences of the obligor Art. 1146
+
+## B. Bill-like securities
+
+I. Payment instructions to order
+
+- 1. In general Art. 1147
+- 2. No duty to accept Art. 1148
+- 3. Consequences of acceptance Art. 1149
+- 4. No enforcement of bills of exchange Art. 1150
+
+II. Promise to pay to order Art. 1151
+
+## C. Other endorsable securities Art. 1152 Section Seven: Documents of Title to Goods A. Requirements Art. 1153 B. The warrant Art. 1154 C. Significance of the formal requirements Art. 1155 
 
 ## Title Thirty-Four: Bonds
 
@@ -18297,20 +18408,20 @@ III. In the case of banknotes and the like Art. 988
 I. Encroachment on creditors’ rights
 
 - 1. Admissibility and required majority
-- a. In the case of only one community of creditors Art. 1170
-- b. In the case of several communities of creditors Art. 1171
-- c. Determining the majority Art. 1172
-- 2. Restrictions
-- a. In general Art. 1173
-- b. Equal treatment Art. 1174
-- c. Statement and balance sheet Art. 1175
-- 3. Official approval
-- a. In general Art. 1176
-- b. Requirements Art. 1177
-- c. Appeal Art. 1178
 
-| d. Revocation | Art. 1179 |
+| a. In the case of only one community of creditors | Art. 1170 |
 |---|---|
+| b. In the case of several communities of creditors | Art. 1171 |
+| c. Determining the majority | Art. 1172 |
+| 2. Restrictions |  |
+| a. In general | Art. 1173 |
+| b. Equal treatment | Art. 1174 |
+| c. Statement and balance sheet | Art. 1175 |
+| 3. Official approval |  |
+| a. In general | Art. 1176 |
+| b. Requirements | Art. 1177 |
+| c. Appeal | Art. 1178 |
+| d. Revocation | Art. 1179 |
 | II. Other resolutions 1. Authority of the bond representative 2. On other matters 3. Challenge | Art. 1180 Art. 1181 Art. 1182 |
 | E. Special cases I. Insolvency of the borrower II. Composition agreement III. Bonds issued by railway or inland waterways transport companies | Art. 1183 Art. 1184 Art. 1185 |
 
@@ -18351,7 +18462,9 @@ I. Encroachment on creditors’ rights
 
 ### 12 December 2014
 
-## A. General rule Art. 1 B. Adapting articles of association and regulations Art. 2 C. Obligations to give notice Art. 3 
+## A. General rule Art. 1
+
+## B. Adapting articles of association and regulations Art. 2 C. Obligations to give notice Art. 3 
 
 ## Transitional Provisions to the Amendment of
 
@@ -18361,11 +18474,11 @@ I. Encroachment on creditors’ rights
 
 ## Final Provisions on Title Eight and Title Eight<sup>bis</sup>
 
-### Art. 1 Repealed Art. 2–4 <a id="art-1-12"></a>
+### Art. 1 Repealed Art. 2–4 <a id="art-1-13"></a>
 
-### Art. 5 <a id="art-5-7"></a>
+### Art. 5 <a id="art-5-8"></a>
 
-### Art. 6 <a id="art-6-7"></a>
+### Art. 6 <a id="art-6-8"></a>
 
 ## Final and Transitional Provisions on Title X
 
@@ -18379,23 +18492,28 @@ I. Encroachment on creditors’ rights
 
 | A. Scope of application of the Final Title | Art. 1 |
 |---|---|
-| B. Adaptation of existing companies to the new law I. In general II. Welfare schemes Repealed | Art. 2 Art. 3 Art. 4 |
+| B. Adaptation of existing companies to the new law I. In general | Art. 2 |
+| II. Welfare schemes Repealed | Art. 3 Art. 4 |
 | C. Balance sheet provisions I. Exception for extraordinary circumstances II. … | Art. 5 Art. 6 |
-| D. Conditions for liability of members | Art. 7 |
-| E. Business names | Art. 8 |
-| F. Securities I. Registered securities II. Shares 1. Nominal value 2. Bearer shares not fully paid up III. Bills of exchange and cheques | Art. 9 Art. 10 Art. 11 Art. 12 |
-| G. Community of creditors | Art. 13 |
-| H. … | Art. 14 |
-| J. Amendment of the Debt Collection and Bankruptcy Act | Art. 15 |
-| K. Relationship to the Banking Act I. General reservation II. Amendment of individual provisions | Art. 16 Art. 17 |
-| L. Repeal of federal private law | Art. 18 |
-| M. Commencement of this Act | Art. 19 |
+
+## D. Conditions for liability of members Art. 7 E. Business names Art. 8 F. Securities 
+
+| I. Registered securities | Art. 9 |
+|---|---|
+| II. Shares 1. Nominal value 2. Bearer shares not fully paid up | Art. 10 Art. 11 |
+| III. Bills of exchange and cheques | Art. 12 |
+
+## G. Community of creditors Art. 13 H. … Art. 14 J. Amendment of the Debt Collection and Bankruptcy Act Art. 15 K. Relationship to the Banking Act 
+
+I. General reservation Art. 16
+
+II. Amendment of individual provisions Art. 17
+
+## L. Repeal of federal private law Art. 18 M. Commencement of this Act Art. 19 
 
 ## Final Provisions on the Twenty-Sixth Title
 
-## A. Final Title of the Civil Code Art. 1
-
-## B. Amendment in accordance with the new law
+## A. Final Title of the Civil Code Art. 1 B. Amendment in accordance with the new law 
 
 | I. In general | Art. 2 |
 |---|---|
@@ -18405,6 +18523,6 @@ I. Encroachment on creditors’ rights
 
 ## Final Provisions on the Second Section of Title XXXIV.
 
-<sup>1992</sup> 288 Annex No 37 2350, 1995 511. AS 1995 1328 Annex No 1]
-
 <sup>1982</sup> 1676 Annex No 6, 1988 640, 1989 504 Art. 33 No c, 1991 362 No II 51 857 Annex No 25 2611, 1992 1860 Art. 75 No 5 1986 Art. 36 para. 1, 1993 1410 Art. 92 No 4 1571 2080 Annex No 11, 1994 28, 1995 1469 Art. 59 No 3 1837 3517 No I 2, 1996 2588 Annex No 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Annex No c] 
+
+<sup>1992</sup> 288 Annex No 37 2350, 1995 511. AS 1995 1328 Annex No 1]
