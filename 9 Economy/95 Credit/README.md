@@ -2,12 +2,13 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 13](https://img.shields.io/badge/Acts-13-A3261F)
+![Acts: 14](https://img.shields.io/badge/Acts-14-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
+| [950](950%20Financial%20services/) | Financial services | <details><summary>1 acts, show contents</summary>📄 <a href="950%20Financial%20services/950.1%20Federal%20Act%20on%20Financial%20Services%20%28Financial%20Services%20Act%2C%20FinSA%29.md">950.1</a> Federal Act of 15 June 2018 on Financial Services (Financial Services Act, FinSA)</details> |
 | [951](951%20Credit%20institutions/) | Credit institutions | <details><summary>5 acts, show contents</summary>📂 <a href="951%20Credit%20institutions/951.1%20Schweizerische%20Nationalbank/">951.1</a> Schweizerische Nationalbank (2)<br>📂 <a href="951%20Credit%20institutions/951.3%20Kollektive%20Kapitalanlage/">951.3</a> Kollektive Kapitalanlage (3)</details> |
 | [952](952%20Banks%20and%20savings%20banks/) | Banks and savings banks | <details><summary>1 acts, show contents</summary>📄 <a href="952%20Banks%20and%20savings%20banks/952.05%20Ordinance%20of%20the%20Swiss%20Financial%20Market%20Supervisory%20Authority%E2%80%A6%20%28Banking%20Insolvency%20Ordinance%2C%20BIO-FINMA%29.md">952.05</a> Ordinance of 30 August 2012 of the Swiss Financial Market Supervisory Authority on the Insolvency of Banks and Securities Dealers (Banking Insolvency Ordinance, BIO-FINMA)</details> |
 | [955](955%20Money%20laundering/) | Money laundering | <details><summary>1 acts, show contents</summary>📄 <a href="955%20Money%20laundering/955.0%20Federal%20Act%20on%20Combating%20Money%20Laundering%20and%20Terrorist%20Financing%E2%80%A6%20%28Anti-Money%20Laundering%20Act%2C%20AMLA%29.md">955.0</a> Federal Act of 10 October 1997 on Combating Money Laundering and Terrorist Financing in the Financial Sector (Anti-Money Laundering Act, AMLA)</details> |
