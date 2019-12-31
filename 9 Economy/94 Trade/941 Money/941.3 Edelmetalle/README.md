@@ -8,5 +8,5 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [941.31](941.31%20Federal%20Act%20on%20the%20Control%20of%20the%20Trade%20in%20Precious%20Metals%E2%80%A6%20%28Precious%20Metals%20Control%20Act%2C%20PMCA%29.md) | Federal Act of 20 June 1933 on the Control of the Trade in Precious Metals and Precious Metal Articles (Precious Metals Control Act, PMCA) | PMCA | 1934-07-01 | 2011-01-01 ([AS 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
+| [941.31](941.31%20Federal%20Act%20on%20the%20Control%20of%20the%20Trade%20in%20Precious%20Metals%E2%80%A6%20%28Precious%20Metals%20Control%20Act%2C%20PMCA%29.md) | Federal Act of 20 June 1933 on the Control of the Trade in Precious Metals and Precious Metal Articles (Precious Metals Control Act, PMCA) | PMCA | 1934-07-01 | 2020-01-01 ([AS 2018 5247](https://fedlex.data.admin.ch/eli/oc/2018/801)) |
 | [941.311](941.311%20Ordinance%20on%20the%20Control%20of%20Trade%20in%20Precious%20Metals%E2%80%A6%20%28Precious%20Metals%20Control%20Ordinance%2C%20PMCO%29.md) | Ordinance of 8 May 1934 on the Control of Trade in Precious Metals and Articles of Precious Metals (Precious Metals Control Ordinance, PMCO) | PMCO | 1934-07-01 | 2020-01-01 ([AS 2019 3771](https://fedlex.data.admin.ch/eli/oc/2019/684)) |
