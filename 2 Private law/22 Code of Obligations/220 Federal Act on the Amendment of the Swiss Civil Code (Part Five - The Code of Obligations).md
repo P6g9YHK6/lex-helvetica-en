@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/en"
-version_date: "2020-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20200401/en"
+version_date: "2020-04-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 ## (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 1 November 2019)
+of 30 March 1911 (Status as of 1 April 2020)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -224,7 +224,7 @@ An acknowledgment of debt is valid even if it does not state the cause of the ob
 
 ##### Art. 21 <a id="art-21"></a>
 
-<sup>1</sup> Where there is a clear discrepancy between performance and consideration under a contract concluded as a result of one party’s exploitation of the other’s straitened circumstances, inexperience or thoughtlessness, the injured party may declare within one year that he will not honour the contract and demand restitution of any performance already made.
+<sup>1</sup> Where there is a clear discrepancy between performance and consideration under a contract concluded as a result of one party’s exploitation of the other’s straitened circumstances, inexperience or thoughtlessness, the person suffering damage may declare within one year that he will not honour the contract and demand restitution of any performance already made.
 
 <sup>2</sup> The one-year period commences on conclusion of the contract.
 
@@ -273,9 +273,9 @@ A party labouring under a fundamental error when entering into a contract is not
 
 ###### Art. 26 <a id="art-26"></a>
 
-<sup>1</sup> A party acting in error and invoking that error to repudiate a contract is liable for any loss or damage arising from the nullity of the agreement where the error is attributable to his own negligence, unless the other party knew or should have known of the error.
+<sup>1</sup> A party acting in error and invoking that error to repudiate a contract is liable for any damage arising from the nullity of the agreement where the error is attributable to his own negligence, unless the other party knew or should have known of the error.
 
-<sup>2</sup> In the interests of equity, the court may award further damages to the injured party.
+<sup>2</sup> In the interests of equity, the court may award further damages to the person suffering damage.
 
 ##### 5. Incorrect intermediation
 
@@ -377,7 +377,7 @@ Where an offer to enter into a contract or the acceptance of that offer has been
 
 <sup>1</sup> Where an agent has been issued with an instrument setting out his authority, he must return it or deposit it with the court when that au-thority has ended.
 
-<sup>2</sup> Where the principal or his legal successors have omitted to insist on the return of such instrument, they are liable to bona fide third parties for any loss or damage arising from that omission.
+<sup>2</sup> Where the principal or his legal successors have omitted to insist on the return of such instrument, they are liable to bona fide third parties for any damage arising from that omission.
 
 ###### d. Time from which end of authority takes effect
 
@@ -424,11 +424,13 @@ The special provisions governing the authority of agents and governing bodies of
 - a. the supplier of the goods or services acted in a professional or commercial capacity and
 - b. the consideration from the buyer exceeds 100 francs.
 
-<sup>2</sup> These provisions do not apply to insurance policies.
+<sup>2</sup> These provisions do not apply to insurance policies and to legal transactions that are entered into by financial institutions and banks within the framework of existing financial services contracts in accordance with the Federal Act of 15 June 2018[^art_40a-2].[^art_40a-3]
 
 <sup>3</sup> In the event of significant change to the purchasing power of the national currency, the Federal Council shall adjust the sum indicated in para. 1 let. b accordingly.
 
 [^art_40a-1]: Inserted by No I of the FA of 5 Oct. 1990, in force since 1 July 1991 (AS 1991 846; BBl 1986 II 354). 
+[^art_40a-2]: SR 950.1 
+[^art_40a-3]: Amended by Annex No 1 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901). 
 
 #### II. General principle
 
@@ -451,7 +453,8 @@ A customer may revoke his offer to enter into a contract or his acceptance of su
 
 The customer has no right of revocation:
 
-- a. if he expressly requested the contractual negotiations; b. if he declared his offer or acceptance at a stand at a market or trade fair.
+- a. if he expressly requested the contractual negotiations;
+- b. if he declared his offer or acceptance at a stand at a market or trade fair.
 
 [^art_40c-1]: Inserted by No I of the FA of 5 Oct. 1990 (AS 1991 846; BBl 1986 II 354). Amended by No I of the FA of 18 June 1993, in force since 1 Jan 1994 (AS 1993 3120; BBl 1993 I 757). 
 
@@ -477,23 +480,22 @@ The customer has no right of revocation:
 
 <sup>1</sup> Revocation need not be in any particular form. The onus is on the customer to prove that he has revoked the contract within the time limit.[^art_40e-2]
 
-<sup>2</sup> The limitation period for revocation is 14 days and commences as soon as the customer:[^art_40e-3]
+<sup>2</sup> The prescriptive period for revocation is 14 days and commences as soon as the customer:[^art_40e-3]
 
 - a. has proposed or accepted the contract; and
 - b. has become aware of the information stipulated in Art. 40d.
 
 <sup>3</sup> The onus is on the supplier to prove when the customer received the information stipulated in Art. 40d.
 
-<sup>4</sup> The time limit is observed if, on the last day of the limitation period, the customer informs the supplier of revocation or posts his written notice of revocation.[^art_40e-4]
+<sup>4</sup> The time limit is observed if, on the last day of the prescriptive period, the customer informs the supplier of revocation or posts his written notice of revocation.<sup>21</sup>
 
 [^art_40e-1]: Inserted by No I of the FA of 5 October 1990 (AS 1991 846; BBl 1986 II 354). Amended by No I of the FA of 18 June 1993, in force since 1 Jan 1994 (AS 1993 3120; BBl 1993 I 757). 
 [^art_40e-2]: Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993). 
 [^art_40e-3]: Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993). 
-[^art_40e-4]: Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993). 
 
 ##### 2. Consequences
 
-###### Art. 40f<sup>20</sup> <a id="art-40f"></a>
+###### Art. 40f<sup>22</sup> <a id="art-40f"></a>
 
 <sup>1</sup> Where the customer has revoked the contract, the parties must pro-vide restitution for any performance already made.
 
@@ -503,7 +505,7 @@ The customer has no right of revocation:
 
 <sup>4</sup> The customer does not owe the supplier any further compensation.
 
-###### Art. 40g<sup>21</sup> <a id="art-40g"></a>
+###### Art. 40g<sup>23</sup> <a id="art-40g"></a>
 
 ## Section Two: Obligations in Tort
 
@@ -513,17 +515,19 @@ The customer has no right of revocation:
 
 ##### Art. 41 <a id="art-41"></a>
 
-<sup>1</sup> Any person who unlawfully causes loss or damage to another, whether wilfully or negligently, is obliged to provide compensation.
+<sup>1</sup> Any person who unlawfully causes damage to another, whether wilfully or negligently, is obliged to provide compensation.
 
-<sup>2</sup> A person who wilfully causes loss or damage to another in an immoral manner is likewise obliged to provide compensation.
+<sup>2</sup> A person who wilfully causes damage to another in an immoral manner is likewise obliged to provide compensation.
 
-#### II. Determining the loss or damage
+#### II. Determining the damage
 
-##### Art. 42 <a id="art-42"></a>
+##### 21 Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993). 22 Inserted by No I of the FA of 5 Oct. 1990, in force since 1 July 1991 (AS 1991 846; BBl 1986 II 354). 23 Inserted by No I of the FA of 5 Oct. 1990 (AS 1991 846; BBl 1986 II 354). Repealed by Annex No 5 to the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
 
-<sup>1</sup> A person claiming damages must prove that loss or damage occurred.
+###### Art. 42 <a id="art-42"></a>
 
-<sup>2</sup> Where the exact value of the loss or damage cannot be quantified, the court shall estimate the value at its discretion in the light of the normal course of events and the steps taken by the injured party.
+<sup>1</sup> A person claiming damages must prove that damage occurred.
+
+<sup>2</sup> Where the exact value of the damage cannot be quantified, the court shall estimate the value at its discretion in the light of the normal course of events and the steps taken by the person suffering damage.
 
 <sup>3</sup> The costs of treating animals kept as pets rather than for investment or commercial purposes may be claimed within appropriate limits as a loss even if they exceed the value of the animal.[^art_42-1]
 
@@ -531,11 +535,9 @@ The customer has no right of revocation:
 
 #### III. Determining compensation
 
-##### 20 Inserted by No I of the FA of 5 Oct. 1990, in force since 1 July 1991 (AS 1991 846; BBl 1986 II 354). 21 Inserted by No I of the FA of 5 Oct. 1990 (AS 1991 846; BBl 1986 II 354). Repealed by Annex No 5 to the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
+##### Art. 43 <a id="art-43"></a>
 
-###### Art. 43 <a id="art-43"></a>
-
-<sup>1</sup> The court determines the form and extent of the compensation pro-vided for loss or damage incurred, with due regard to the circumstances and the degree of culpability.
+<sup>1</sup> The court determines the form and extent of the compensation pro-vided for damage incurred, with due regard to the circumstances and the degree of culpability.
 
 <sup>1bis</sup> Where an animal kept as a pet rather than for investment or commercial purposes has been injured or killed, the court may take appropriate account of its sentimental value to its owner or his dependants.[^art_43-1]
 
@@ -547,9 +549,9 @@ The customer has no right of revocation:
 
 ##### Art. 44 <a id="art-44"></a>
 
-<sup>1</sup> Where the injured party consented to the action which caused the loss or damage or circumstances attributable to him helped give rise to or compound the loss or damage or otherwise exacerbated the position of the party liable for it, the court may reduce the compensation due or even dispense with it entirely.
+<sup>1</sup> Where the person suffering damage consented to the harmful act or circumstances attributable to him helped give rise to or compound the damage or otherwise exacerbated the position of the party liable for it, the court may reduce the compensation due or even dispense with it entirely.
 
-<sup>2</sup> The court may also reduce the compensation award in cases in which the loss or damage was caused neither wilfully nor by gross negligence and where payment of such compensation would leave the liable party in financial hardship.
+<sup>2</sup> The court may also reduce the compensation award in cases in which the damage was caused neither wilfully nor by gross negligence and where payment of such compensation would leave the liable party in financial hardship.
 
 #### V. Special cases
 
@@ -579,7 +581,7 @@ The customer has no right of revocation:
 
 In cases of homicide or personal injury, the court may award the victim of personal injury or the dependants of the deceased an appropriate sum by way of satisfaction.
 
-##### 2. …
+##### 2. ...
 
 ###### Art. 48[^art_48-1] <a id="art-48"></a>
 
@@ -601,17 +603,17 @@ In cases of homicide or personal injury, the court may award the victim of perso
 
 ###### Art. 50 <a id="art-50"></a>
 
-<sup>1</sup> Where two or more persons have together caused damage, whether as instigator, perpetrator or accomplice, they are jointly and severally liable to the injured party.
+<sup>1</sup> Where two or more persons have together caused damage, whether as instigator, perpetrator or accomplice, they are jointly and severally liable to the person suffering damage.
 
 <sup>2</sup> The court determines at its discretion whether and to what extent they have right of recourse against each other.
 
-<sup>3</sup> Abettors are liable in damages only to the extent that they received a share in the gains or caused loss or damage due to their involvement.
+<sup>3</sup> Abettors are liable in damages only to the extent that they received a share in the gains or caused damage due to their involvement.
 
 ##### 2. On different legal grounds
 
 ###### Art. 51 <a id="art-51"></a>
 
-<sup>1</sup> Where two or more persons are liable for the same loss or damage on different legal grounds, whether under tort law, contract law or by statute, the provision governing recourse among persons who have jointly caused damage is applicable mutatis mutandis.
+<sup>1</sup> Where two or more persons are liable for the same damage on different legal grounds, whether under tort law, contract law or by statute, the provision governing recourse among persons who have jointly caused damage is applicable mutatis mutandis.
 
 <sup>2</sup> As a rule, compensation is provided first by those who are liable in tort and last by those who are deemed liable by statutory provision without being at fault or in breach of contractual obligation.
 
@@ -619,7 +621,7 @@ In cases of homicide or personal injury, the court may award the victim of perso
 
 ##### Art. 52 <a id="art-52"></a>
 
-<sup>1</sup> Where a person has acted in self-defence, he is not liable to pay compensation for loss or damage caused to the person or property of the aggressor.
+<sup>1</sup> Where a person has acted in self-defence, he is not liable to pay compensation for damage caused to the person or property of the aggressor.
 
 <sup>2</sup> A person who damages the property of another in order to protect himself or another person against imminent damage or danger must pay damages at the court’s discretion.
 
@@ -637,17 +639,17 @@ In cases of homicide or personal injury, the court may award the victim of perso
 
 #### Art. 54 <a id="art-54"></a>
 
-<sup>1</sup> On grounds of equity, the court may also order a person who lacks capacity to consent to provide total or partial compensation for the loss or damage he has caused.
+<sup>1</sup> On grounds of equity, the court may also order a person who lacks capacity to consent to provide total or partial compensation for the damage he has caused.
 
-<sup>2</sup> A person who has temporarily lost his capacity to consent is liable for any loss or damage caused when in that state unless he can prove that said state arose through no fault of his own.
+<sup>2</sup> A person who has temporarily lost his capacity to consent is liable for any damage caused when in that state unless he can prove that said state arose through no fault of his own.
 
 ### C. Liability of employers
 
 #### Art. 55 <a id="art-55"></a>
 
-<sup>1</sup> An employer is liable for the loss or damage caused by his employees or ancillary staff in the performance of their work unless he proves that he took all due care to avoid a loss or damage of this type or that the loss or damage would have occurred even if all due care had been taken.[^art_55-1]
+<sup>1</sup> An employer is liable for the damage caused by his employees or ancillary staff in the performance of their work unless he proves that he took all due care to avoid a damage of this type or that the damage would have occurred even if all due care had been taken.[^art_55-1]
 
-<sup>2</sup> The employer has a right of recourse against the person who caused the loss or damage to the extent that such person is liable in damages.
+<sup>2</sup> The employer has a right of recourse against the person who caused the damage to the extent that such person is liable in damages.
 
 [^art_55-1]: Amended by No II Art. 1 No 2 of the FA of 25 June 1971, in force since 1 Jan 1972 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of Title X, at the end of this Code. 
 
@@ -657,7 +659,7 @@ In cases of homicide or personal injury, the court may award the victim of perso
 
 ##### Art. 56 <a id="art-56"></a>
 
-<sup>1</sup> In the event of loss or damage caused by an animal, its keeper is liable unless he proves that in keeping and supervising the animal he took all due care or that the damage would have occurred even if all due care had been taken.
+<sup>1</sup> In the event of damage caused by an animal, its keeper is liable unless he proves that in keeping and supervising the animal he took all due care or that the damage would have occurred even if all due care had been taken.
 
 <sup>2</sup> He has a right of recourse if the animal was provoked either by another person or by an animal belonging to another person.
 
@@ -687,15 +689,15 @@ In cases of homicide or personal injury, the court may award the victim of perso
 
 ##### Art. 59 <a id="art-59"></a>
 
-<sup>1</sup> A person who is at risk of suffering loss or damage due to a building or structure belonging to another may insist that the owner take the necessary steps to avert the danger.
+<sup>1</sup> A person who is at risk of suffering damage due to a building or structure belonging to another may insist that the owner take the necessary steps to avert the danger.
 
 <sup>2</sup> Orders given by the police for the protection of persons and property are unaffected.
 
-### F. Liability in respect of cryptographic keys
+### F. Liability in respect of cryptographic
 
 #### Art. 59a[^art_59a-1] <a id="art-59a"></a>
 
-<sup>1</sup> The owner of a cryptographic key used to generate electronic signatures or seals is liable to third parties for any loss or damage they have suffered as a result of relying on a valid certificate issued by a provider of certification services within the meaning of the Federal Act of 18 March 2016[^art_59a-2] on Electronic Signatures.
+<sup>1</sup> The owner of a cryptographic key used to generate electronic signatures or seals is liable to third parties for any damage they have suffered as a result of relying on a valid certificate issued by a provider of certification services within the meaning of the Federal Act of 18 March 2016[^art_59a-2] on Electronic Signatures.
 
 <sup>2</sup> The owner is absolved of liability if he can satisfy the court that he took all the security precautions that could reasonably be expected in the circumstances to prevent misuse of the cryptographic key.
 
@@ -704,17 +706,23 @@ In cases of homicide or personal injury, the court may award the victim of perso
 [^art_59a-1]: Inserted by Annex No 2 to the FA of 19 Dec 2003 on Electronic Signatures (AS 2004 5085; BBl 2001 5679). Amended by Annex No II 4 of the FA of 18 March 2016 on Electronic Signatures, in force since 1 Jan 2017 (AS 2016 4651; BBl 2014 1001) 
 [^art_59a-2]: SR 943.03 
 
-### G. Time limits[^g_time_limits-1]
+### G. Prescription[^g_prescription-1]
 
-[^g_time_limits-1]: Amended by Annex No 2 to the FA of 19 Dec 2003 on Electronic Signatures, in force since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679.03). 
+[^g_prescription-1]: Amended by Annex No 2 to the FA of 19 Dec 2003 on Electronic Signatures, in force since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679.03). 
 
 #### Art. 60 <a id="art-60"></a>
 
-<sup>1</sup> A claim for damages or satisfaction becomes time-barred one year from the date on which the injured party became aware of the loss or damage and of the identity of the person liable for it but in any event ten years after the date on which the loss or damage was caused.
+<sup>1</sup> The right to claim damages or satisfaction prescribes three years from the date on which the person suffering damage became aware of the loss, damage or injury and of the identity of the person liable for it but in any event ten years after the date on which the harmful conduct took place or ceased.[^art_60-1].
 
-<sup>2</sup> However, if the action for damages is derived from an offence for which criminal law envisages a longer limitation period, that longer period also applies to the civil law claim.
+<sup>1bis</sup> In cases death or injury, the right to claim damages or satisfaction prescribes three years from the date on which the person suffering damage became aware of the damage and of the identity of person liable for it, but in any event twenty years after the date on which the harmful conduct took place or ceased.[^art_60-2]
 
-<sup>3</sup> Where the tort has given rise to a claim against the injured party, he may refuse to satisfy the claim even if his own claim in tort is timebarred.
+<sup>2</sup> If the person liable has committed a criminal offence through his or her harmful conduct, then notwithstanding the foregoing paragraphs the right to damages or satisfaction prescribes at the earliest when the right to prosecute the offence becomes time-barred. If the right to prosecute is no longer liable to become time-barred because a first instance criminal judgment has been issued, the right to claim damages or satisfaction prescribes at the earliest three years after notice of the judgment is given.[^art_60-3]
+
+<sup>3</sup> Where the tort has given rise to a claim against the person suffering damage, he may refuse to satisfy the claim even if his own claim in tort is time-barred.
+
+[^art_60-1]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_60-2]: Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_60-3]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ### H. Liability of civil servants and public officials[^h_liability_of_civil_servants_and_public-1]
 
@@ -744,7 +752,7 @@ In cases of homicide or personal injury, the court may award the victim of perso
 
 <sup>1</sup> A person who has voluntarily satisfied a non-existent debt has a right to restitution of the sum paid only if he can prove that he paid it in the erroneous belief that the debt was owed.
 
-<sup>2</sup> Restitution is excluded where payment was made in satisfaction of a debt that has become time-barred or of a moral obligation.
+<sup>2</sup> Restitution is excluded where payment was made in satisfaction of a debt that has prescribe or of a moral obligation.
 
 <sup>3</sup> The provisions of federal debt collection and bankruptcy law governing the right to the restitution of payments made in satisfaction of non-existent claims are unaffected.
 
@@ -756,7 +764,7 @@ In cases of homicide or personal injury, the court may award the victim of perso
 
 There is no right of restitution where the recipient can show that he is no longer enriched at the time the claim for restitution is brought, unless he alienated the money benefits in bad faith or in the certain knowledge that he would be bound to return them.
 
-#### II. Rights in respect of expenditures
+#### II. Rights in respect of
 
 ##### Art. 65 <a id="art-65"></a>
 
@@ -770,13 +778,15 @@ There is no right of restitution where the recipient can show that he is no long
 
 No right to restitution exists in respect of anything given with a view to producing an unlawful or immoral outcome.
 
-### D. Time limits
+### D. Prescription
 
 #### Art. 67 <a id="art-67"></a>
 
-<sup>1</sup> A claim for restitution for unjust enrichment becomes time-barred one year after the date on which the injured party learned of his claim and in any event ten years after the date on which the claim first arose.
+<sup>1</sup> The right to claim restitution for unjust enrichment prescribes three years after the date on which the person suffering damage learned of his or her claim and in any event ten years after the date on which the claim first arose.[^art_67-1]
 
-<sup>2</sup> Where the unjust enrichment consists of a claim against the injured party, he may refuse to satisfy the claim even if his own claim for restitution is time-barred.
+<sup>2</sup> Where the unjust enrichment consists of a claim against the person suffering damage, he or she may refuse to satisfy the claim even if his or her own claim for restitution has prescribed.
+
+[^art_67-1]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ## Title Two: Effect of Obligations Section One: Performance of Obligations 
 
@@ -802,9 +812,9 @@ An obligor is not obliged to discharge his obligation in person unless so requir
 
 ###### Art. 70 <a id="art-70"></a>
 
-<sup>1</sup> Where an indivisible performance is owed to several obligees, the obligor must make performance to all of them jointly, and each obligee may demand that performance be rendered to all of them jointly.
+<sup>1</sup> Where indivisible performance is due to several obligees, the obligor must make performance to all of them jointly, and each obligee may demand that performance be made to all of them jointly.
 
-<sup>2</sup> Where an indivisible performance is owed by several obligors, each of them has an obligation to render performance in full.
+<sup>2</sup> Where indivisible performance is due by several obligors, each of them has an obligation to make performance in full.
 
 <sup>3</sup> Unless circumstances dictate otherwise, an obligor who has satisfied the obligee may then claim proportionate compensation from the other obligors and to that extent the claim of the satisfied obligee passes to him.
 
@@ -821,6 +831,8 @@ An obligor is not obliged to discharge his obligation in person unless so requir
 ###### Art. 72 <a id="art-72"></a>
 
 Where an obligation may be discharged by one of several alternative types of performance, the obligor may choose which performance to make unless otherwise stipulated under the legal relationship.
+
+##### 5. Interest
 
 ###### Art. 73 <a id="art-73"></a>
 
@@ -866,7 +878,8 @@ Where no time of performance is stated in the contract or evident from the natur
 
 <sup>1</sup> Where an obligation must be discharged or some other transaction accomplished within a certain time limit subsequent to conclusion of the contract, the time limit is defined as follows:
 
-- 1. where the time limit is expressed as a number of days, performance falls due on the last thereof, not including the date on which the contract was concluded, and where the number stipulated is eight or fifteen days, this means not one or two weeks but a full eight or fifteen days; 2. where the time limit is expressed as a number of weeks, performance falls due in the last week of the period on the same day of the week as the one on which the contract was concluded;
+- 1. where the time limit is expressed as a number of days, performance falls due on the last thereof, not including the date on which the contract was concluded, and where the number stipulated is eight or fifteen days, this means not one or two weeks but a full eight or fifteen days;
+- 2. where the time limit is expressed as a number of weeks, performance falls due in the last week of the period on the same day of the week as the one on which the contract was concluded;
 - 3. where the time limit is expressed as a number of months or as a period comprising several months (a year, half-year or quarter), performance falls due in the last month of the period on the same day of the month as the one on which the contract was concluded or, where the last month of the period contains no such day, on the last day of that month.
 
 The term ‘half-month’ has the same meaning as a time limit of fifteen days; if the time limit is expressed as a period of one or more months plus one half-month, the fifteen days are counted last.
@@ -896,6 +909,8 @@ Performance of the obligation must be made and accepted during normal business h
 ##### Art. 80 <a id="art-80"></a>
 
 Where the agreed time limit for performance is extended, in the absence of an agreement to the contrary, the new time limit runs from the first day following expiry of the previous time limit.
+
+#### V. Early performance
 
 ##### Art. 81 <a id="art-81"></a>
 
@@ -963,9 +978,7 @@ A party to a bilateral contract may not demand performance until he has discharg
 
 #### III. Receipt and return of borrower’s note
 
-##### 1. Right of the debtor
-
-###### Art. 88 <a id="art-88"></a>
+##### Art. 88 <a id="art-88"></a>
 
 <sup>1</sup> A debtor making a payment is entitled to demand a receipt and, provided the debt is fully redeemed, the return or annulment of the borrower’s note.
 
@@ -1049,7 +1062,7 @@ The obligor is entitled to deposit his performance or to withdraw from the contr
 
 ###### Art. 97 <a id="art-97"></a>
 
-<sup>1</sup> An obligor who fails to discharge an obligation at all or as required must make amends for the resulting loss or damage unless he can prove that he was not at fault.
+<sup>1</sup> An obligor who fails to discharge an obligation at all or as required must make amends for the resulting damage unless he can prove that he was not at fault.
 
 <sup>2</sup> The procedure for debt enforcement is governed by the provisions of the Federal Act of 11 April 1889[^art_97-1] on Debt Collection and Bankruptcy and the Civil Procedure Code of 19 December 2008[^art_97-2] (CPC).[^art_97-3]
 
@@ -1063,7 +1076,7 @@ The obligor is entitled to deposit his performance or to withdraw from the contr
 
 <sup>1</sup> Where the obligation is to take certain action, the obligee may without prejudice to his claims for damages obtain authority to perform the obligation at the obligor’s expense.
 
-<sup>2</sup> Where the obligation is to refrain from taking certain action, any breach of such obligation renders the obligor liable to make amends for the loss or damage caused.
+<sup>2</sup> Where the obligation is to refrain from taking certain action, any breach of such obligation renders the obligor liable to make amends for the damage caused.
 
 <sup>3</sup> In addition, the obligee may request that the situation constituting a breach of the obligation be rectified and may obtain authority to rectify it at the obligor’s expense.
 
@@ -1093,7 +1106,7 @@ The obligor is entitled to deposit his performance or to withdraw from the contr
 
 ###### Art. 101 <a id="art-101"></a>
 
-<sup>1</sup> A person who delegates the performance of an obligation or the exercise of a right arising from a contractual obligation to an associate, such as a member of his household or an employee is liable to the other party for any loss or damage the associate causes in carrying out such tasks, even if their delegation was entirely authorised.[^art_101-1]
+<sup>1</sup> A person who delegates the performance of an obligation or the exercise of a right arising from a contractual obligation to an associate, such as a member of his household or an employee is liable to the other party for any damage the associate causes in carrying out such tasks, even if their delegation was entirely authorised.[^art_101-1]
 
 <sup>2</sup> This liability may be limited or excluded by prior agreement.
 
@@ -1117,9 +1130,9 @@ The obligor is entitled to deposit his performance or to withdraw from the contr
 
 ###### Art. 103 <a id="art-103"></a>
 
-<sup>1</sup> An obligor in default is liable in damages for late performance and even for accidental loss or damage.
+<sup>1</sup> An obligor in default is liable in damages for late performance and even for accidental damage.
 
-<sup>2</sup> He may discharge himself from such liability by proving that his default occurred through no fault of his own or that the object of performance would have suffered the accidental loss or damage to the detriment of the obligee even if performance had taken place promptly.
+<sup>2</sup> He may discharge himself from such liability by proving that his default occurred through no fault of his own or that the object of performance would have suffered the accidental damage to the detriment of the obligee even if performance had taken place promptly.
 
 ##### 2. Default interest
 
@@ -1147,7 +1160,7 @@ The obligor is entitled to deposit his performance or to withdraw from the contr
 
 ###### Art. 106 <a id="art-106"></a>
 
-<sup>1</sup> Where the value of the loss or damage suffered by the creditor ex-ceeds the default interest, the debtor is liable also for this additional loss or damage unless he can prove that he is not at fault.
+<sup>1</sup> Where the value of the damage suffered by the creditor exceeds the default interest, the debtor is liable also for this additional damage unless he can prove that he is not at fault.
 
 <sup>2</sup> Where the additional damage can be anticipated, the court may award compensation for such damage in its judgment on the main claim.
 
@@ -1185,9 +1198,8 @@ No time limit need be set:
 
 #### Art. 110 <a id="art-110"></a>
 
-A third party who satisfies the creditor is by operation of law subrogated to his rights:
+A third party who satisfies the creditor is by operation of law subrogated to his rights: 1. if he redeems an object given in pledge for the debt of another and he owns said object or has a limited right in rem in it;
 
-- 1. if he redeems an object given in pledge for the debt of another and he owns said object or has a limited right in rem in it;
 - 2. if the debtor notifies the creditor that the third party who is paying is to take the creditor’s place.
 
 ### B. Guarantee of performance by third party
@@ -1332,21 +1344,21 @@ The following obligations may not be discharged by set-off except with the credi
 
 The debtor may waive his right of set-off in advance.
 
-### G. Time limits
+### G. Prescription
 
-#### I. Time limits
+#### I. Periods
 
 ##### 1. Ten years
 
 ###### Art. 127 <a id="art-127"></a>
 
-All claims become time-barred after ten years unless otherwise pro-vided by federal civil law.
+All claims prescribe after ten years unless otherwise provided by federal civil law.
 
 ##### 2. Five years
 
 ###### Art. 128 <a id="art-128"></a>
 
-The following become time-barred after five years:
+The following prescribe after five years:
 
 - 1. claims for agricultural and commercial rent and other rent, interest on capital and all other periodic payments;
 - 2. claims in connection with delivery of foodstuffs, payments for board and lodging and hotel expenses;
@@ -1354,49 +1366,57 @@ The following become time-barred after five years:
 
 [^art_128-1]: Amended by No II Art. 1 No 4 of the FA of 25 June 1971, in force since 1 Jan 1972 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of Title X, at the end of this Code. 
 
-##### 3. Mandatory limitation periods
+###### 2a. Twenty years
+
+###### Art. 128a[^art_128a-1] <a id="art-128a"></a>
+
+Claims for damages or satisfaction arising from an injury or death in breach of contract prescribe three years from the date on which the person suffering damage became aware of the damage, but in any event twenty years after the date on which the harmful conduct took place or ceased.
+
+[^art_128a-1]: Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+
+##### 3. Mandatory prescriptive
 
 ###### Art. 129 <a id="art-129"></a>
 
-The limitation periods laid down under this Title may not be altered by contract.
+The prescriptive periods laid down under this Title may not be altered by contract.
 
-##### 4. Start of limitation period
+##### 4. Start of prescriptive period
 
 ###### a. In general
 
 ###### Art. 130 <a id="art-130"></a>
 
-<sup>1</sup> The limitation period commences as soon as the debt is due.
+<sup>1</sup> The prescriptive period commences as soon as the debt is due.
 
-<sup>2</sup> Where a debt falls due on notification, the limitation period commences on the first date on which such notice is admissible.
+<sup>2</sup> Where a debt falls due on notification, the prescriptive period commences on the first date on which such notice is admissible.
 
 ###### b. For periodic obligations
 
 ###### Art. 131 <a id="art-131"></a>
 
-<sup>1</sup> In the case of life annuities and similar periodic obligations, the limitation period for the principal claim commences on the date on which the first instalment in arrears was due.
+<sup>1</sup> In the case of life annuities and similar periodic obligations, the prescriptive period for the principal claim commences on the date on which the first instalment in arrears was due.
 
-<sup>2</sup> When the principal claim becomes time-barred, so too do all claims in respect of individual payments.
+<sup>2</sup> When the principal claim prescribes, so too do all claims in respect of individual payments.
 
-##### 5. Computation of limitation periods
+##### 5. Computation of prescriptive periods
 
 ###### Art. 132 <a id="art-132"></a>
 
-<sup>1</sup> When computing limitation periods, the date on which the limitation period commences is not included and the period is not deemed to have expired until the end of its last day.
+<sup>1</sup> When computing prescriptive periods, the date on which the prescriptive period commences is not included and the period is not deemed to have expired until the end of its last day.
 
-<sup>2</sup> In other respects the provisions governing computation of time limits for performance also apply to the time limits.
+<sup>2</sup> In other respects the provisions governing computation of time limits for performance also apply to prescription.
 
 #### II. Effect on accessory claims
 
 ##### Art. 133 <a id="art-133"></a>
 
-When the principal claim becomes time-barred, so too do all claims for interest and other accessory claims.
+When the principal claim prescribes, so too do all claims for interest and other accessory claims.
 
-#### III. Prevention and suspension of the limitation period
+#### III. Prevention and suspension of the prescriptive period
 
 ##### Art. 134 <a id="art-134"></a>
 
-<sup>1</sup> The limitation period does not commence and, if it has begun, is suspended:
+<sup>1</sup> The prescriptive period does not commence and, if it has begun, is suspended:
 
 - 1.[^art_134-1] in respect of the claims of children against their parents, until the children reach the age of majority;
 - 2.[^art_134-2] in respect of the claim of person lacking capacity of judgement against his or her carer, for the duration of the advance care directive;
@@ -1406,9 +1426,11 @@ When the principal claim becomes time-barred, so too do all claims for interest 
 
 - 4.[^art_134-4] in respect of the claim of an employee against his employer with whom he shares a household, for the duration of the employment relationship;
 - 5. for as long as the debtor has the usufruct of the claim;
-- 6. for as long as the claim cannot be brought before a Swiss court.
+- 6.[^art_134-5] for as long as the claim cannot be brought before a court for objective reasons.
+- 7.[^art_134-6] for claims made by or against a testator, for the duration of the public inventory procedure;
+- 8.[^art_134-7] for the duration of settlement talks, mediation proceedings or any other extra-judicial dispute resolution procedure, provided the parties agree thereon in writing.
 
-<sup>2</sup> The limitation period begins or resumes at the end of the day on which the cause of prevention or suspension ceases to obtain.
+<sup>2</sup> The prescriptive period begins or resumes at the end of the day on which the cause of prevention or suspension ceases to apply.
 
 <sup>3</sup> The specific provisions of debt collection and bankruptcy law are unaffected.
 
@@ -1416,14 +1438,17 @@ When the principal claim becomes time-barred, so too do all claims for interest 
 [^art_134-2]: Amended by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001). 
 [^art_134-3]: Inserted by Annex No 11 to the AS 2005 5097; BBl 2004 4955 4965 of 18 June 2004, in force since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288). 
 [^art_134-4]: Amended by No II Art. 1 No 5 of the FA of 25 June 1971, in force since 1 Jan 1972 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of Title X, at the end of this Code. 
+[^art_134-5]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_134-6]: Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_134-7]: Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
 
-#### IV. Interruption of limitation period
+#### IV. Interruption of prescriptive period
 
 ##### 1. Grounds for interruption
 
 ###### Art. 135 <a id="art-135"></a>
 
-The limitation period is interrupted:
+The prescriptive period is interrupted:
 
 - 1. if the debtor acknowledges the claim and in particular if he makes interest payments or part payments, gives an item in pledge or provides surety;
 - 2.[^art_135-1] by debt enforcement proceedings, an application for conciliation, submission of a statement of claim or defence to a court or arbitral tribunal, or a petition for bankruptcy.
@@ -1432,63 +1457,79 @@ The limitation period is interrupted:
 
 ##### 2. Effect of interruption on co-obligors
 
-###### Art. 136 <a id="art-136"></a>
+###### Art. 136[^art_136-1] <a id="art-136"></a>
 
-<sup>1</sup> Where the limitation period for one person who is jointly and severally liable for a debt or jointly liable in respect of an indivisible performance is interrupted, it is likewise interrupted for all other co-obligors.
+<sup>1</sup> Where the prescriptive period for one person who is jointly and severally liable for a debt or jointly liable for indivisible performance is interrupted, it is likewise interrupted for all other co-obligors, pro-vided the interruption is due to an act by the creditor.
 
-<sup>2</sup> Where the limitation period for the principal debtor is interrupted, it is likewise interrupted for the surety.
+<sup>2</sup> Where the prescriptive period for the principal debtor is interrupted, it is likewise interrupted for the surety, provided the interruption is due to an act by the creditor.
 
-<sup>3</sup> However, where the limitation period for the guarantor is interrupted, it is not interrupted for the principal debtor.
+<sup>3</sup> However, where the prescriptive period for the guarantor is inter-rupted, it is not interrupted for the principal debtor.
 
-##### 3. Start of new limitation period
+<sup>4</sup> An interruption effective against an insurer is also effective against the debtor and vice-versa, provided there is a direct claim against the insurer.
+
+[^art_136-1]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+
+##### 3. Start of new prescriptive period
 
 ###### a. In the event of acknowledgment or judgment
 
 ###### Art. 137 <a id="art-137"></a>
 
-<sup>1</sup> A new limitation period commences as of the date of the interruption.
+<sup>1</sup> A new prescriptive period commences as of the date of the interruption.
 
-<sup>2</sup> If the claim has been acknowledged by public deed or confirmed by court judgment, the new limitation period is always ten years.
+<sup>2</sup> If the claim has been acknowledged by public deed or confirmed by court judgment, the new prescriptive period is always ten years.
 
 ###### b. By action of the creditor
 
 ###### Art. 138 <a id="art-138"></a>
 
-<sup>1</sup> Where the limitation period has been interrupted by an application for conciliation, or the submission of a statement of claim or defence, a new limitation period commences when the dispute is settled before the relevant court.[^art_138-1]
+<sup>1</sup> Where the prescriptive period has been interrupted by an application for conciliation, or the submission of a statement of claim or defence, a new prescriptive period commences when the dispute is settled before the relevant court.[^art_138-1]
 
-<sup>2</sup> Where the limitation period has been interrupted by debt enforcement proceedings, a new limitation period commences as of each step taken in the proceedings.
+<sup>2</sup> Where the prescriptive period has been interrupted by debt enforcement proceedings, a new prescriptive period commences as of each step taken in the proceedings.
 
-<sup>3</sup> Where the limitation period has been interrupted by a petition for bankruptcy, a new limitation period commences as of the time specified by bankruptcy law at which it once again becomes possible to assert the claim.
+<sup>3</sup> Where the prescriptive period has been interrupted by a petition for bankruptcy, a new prescriptive period commences as of the time specified by bankruptcy law at which it once again becomes possible to assert the claim.
 
 [^art_138-1]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
 
-#### V. …
+#### V. Prescription of the right of recourse
 
 ##### Art. 139[^art_139-1] <a id="art-139"></a>
 
-[^art_139-1]: Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
+Where two or more debtors are jointly and severally liable, the right of recourse of each debtor who has satisfied the creditor prescribes three years from date on which he satisfies the creditor and is aware of his co-debtors.
 
-#### VI. Limitation of liens on chattels
+[^art_139-1]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+
+#### VI. Prescription of a charge on chattels
 
 ##### Art. 140 <a id="art-140"></a>
 
-The existence of a charge on chattels does not prevent a claim from becoming time-barred, although the fact of its becoming time-barred does not prevent the creditor from asserting his right under the charge.
+The existence of a charge on chattels does not prevent the prescription of a claim, although the fact of its prescription does not prevent the creditor from asserting his right under the charge.
 
-#### VII. Waiver of time limits
+#### VII. Waiver of the prescription defence [^vii_waiver_of_the_prescription_defence-1]
+
+[^vii_waiver_of_the_prescription_defence-1]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ##### Art. 141 <a id="art-141"></a>
 
-<sup>1</sup> The time limits may not be waived in advance.
+<sup>1</sup> The debtor may waive the right to object on the grounds of prescription, in each case for a maximum of ten years from the start of the prescriptive period.[^art_141-1]
 
-<sup>2</sup> A waiver of the time limits by one jointly and severally liable debtor may not be invoked against the others.
+<sup>1bis</sup> The waiver must be made in writing. Only the user of general terms and conditions of business may waive the defence of prescription in such terms and conditions.[^art_141-2]
+
+<sup>2</sup> A waiver granted by a joint and several debtor does not bind the other joint and several debtors.
 
 <sup>3</sup> The same applies to co-obligors of an indivisible debt and to the surety in the event of waiver by the principal debtor.
 
-#### VIII. Assertion
+<sup>4</sup> A waiver granted by a debtor shall bind the debtor’s insurers and vice-versa, provided a direct claim exists against the insurer.[^art_141-3]
+
+[^art_141-1]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_141-2]: Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+[^art_141-3]: Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+
+#### VIII. Application
 
 ##### Art. 142 <a id="art-142"></a>
 
-The court may not consider the time limits of its own accord.
+A court may not apply the prescriptive defence of its own accord.
 
 ## Title Four: Special Relationships relating to Obligations Section One: Joint and Several Obligations 
 
@@ -1522,7 +1563,7 @@ The court may not consider the time limits of its own accord.
 
 <sup>2</sup> Each joint and several debtor is liable to the others if he fails to raise the objections which all of them are entitled to raise.
 
-###### c. Action taken by individual
+###### c. Action taken by individual debtors
 
 ###### Art. 146 <a id="art-146"></a>
 
@@ -1570,7 +1611,9 @@ Unless otherwise provided, a joint and several debtor must not take any action w
 
 ### A. Condition precedent
 
-#### Art. 151 <a id="art-151"></a>
+#### I. In general
+
+##### Art. 151 <a id="art-151"></a>
 
 <sup>1</sup> A contract is conditional if its binding nature is made dependent on the occurrence of an event that is not certain to happen.
 
@@ -1634,7 +1677,7 @@ Where a condition is attached with the intention of encouraging an unlawful or i
 
 <sup>3</sup> Where a sum of forfeit money has been agreed, the party that paid the sum may withdraw from the contract by relinquishing it and the party that received it by returning twice the amount.
 
-### B. …
+### B. ...
 
 #### Art. 159[^art_159-1] <a id="art-159"></a>
 
@@ -1658,9 +1701,9 @@ Where a condition is attached with the intention of encouraging an unlawful or i
 
 ###### Art. 161 <a id="art-161"></a>
 
-<sup>1</sup> The penalty is payable even if the creditor has not suffered any loss or damage.
+<sup>1</sup> The penalty is payable even if the creditor has not suffered any damage.
 
-<sup>2</sup> Where the loss or damage suffered exceeds the penalty amount, the creditor may claim further compensation only if he can prove that the debtor was at fault.
+<sup>2</sup> Where the damage suffered exceeds the penalty amount, the creditor may claim further compensation only if he can prove that the debtor was at fault.
 
 ##### 3. Forfeiture of part payments
 
@@ -1842,7 +1885,7 @@ Where the law envisages special provisions governing the assignment of claims, t
 
 <sup>2</sup> The creditor may also claim damages from the would-be debt acquirer for any damage suffered as a result of the loss of security previously obtained or for similar reasons, unless the would-be debt acquirer can prove that he was in no way to blame for the failure of the debt assumption contract or the damage caused to the creditor.
 
-#### V. Assignment of assets or a
+#### V. Assignment of assets or a business with assets and liabilities
 
 ##### Art. 181 <a id="art-181"></a>
 
@@ -1858,13 +1901,13 @@ Where the law envisages special provisions governing the assignment of claims, t
 [^art_181-2]: SR 221.301 
 [^art_181-3]: Inserted by Annex No 2 to the Mergers Act of 3 Oct. 2003 (AS 2004 2617; BBl 2000 4337). Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
-#### VI. …
+#### VI. ...
 
 ##### Art. 182[^art_182-1] <a id="art-182"></a>
 
 [^art_182-1]: Repealed by Annex No 2 to the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337). 
 
-#### VII. In relation to division of estate and land purchase
+#### VII. In relation to division of
 
 ##### Art. 183 <a id="art-183"></a>
 
@@ -1942,7 +1985,7 @@ Unless otherwise provided by agreement or custom, the seller bears the costs of 
 
 ###### Art. 191 <a id="art-191"></a>
 
-<sup>1</sup> A seller who fails to discharge his contractual obligation is liable for the resultant loss or damage to the buyer.
+<sup>1</sup> A seller who fails to discharge his contractual obligation is liable for the resultant damage to the buyer.
 
 <sup>2</sup> The buyer in a commercial transaction is entitled to compensation of the difference between the sale price and the price he has paid in good faith to replace the object that was not delivered to him.
 
@@ -1991,7 +2034,7 @@ Unless otherwise provided by agreement or custom, the seller bears the costs of 
 
 - 1. restitution of the price paid, with interest, less the value of any fruits the buyer has obtained or neglected to obtain from the object and other benefits derived therefrom;
 - 2. reimbursement of his expenditures on the object, to the extent this cannot be obtained from the third party with the superior right;
-- 3. reimbursement of all judicial and extrajudicial costs arising from the proceedings, apart from those he would have avoided by serving third-party notice on the seller;
+- 3. reimbursement of all judicial and extra-judicial costs arising from the proceedings, apart from those he would have avoided by serving third-party notice on the seller;
 - 4. compensation for all other damage directly caused by the dispossession.
 
 <sup>2</sup> The seller is also obliged to make good any further loss suffered by the buyer unless the seller can prove that he is not at fault.
@@ -2008,9 +2051,9 @@ Unless otherwise provided by agreement or custom, the seller bears the costs of 
 
 ###### c. Objects of cultural heritage
 
-###### Art. 196a<sup>55</sup> <a id="art-196a"></a>
+###### Art. 196a<sup>70</sup> <a id="art-196a"></a>
 
-In the case of objects of cultural heritage within the meaning of Article 2 paragraph 1 of the Cultural Property Transfer Act of 20 June 2003[^art_196a-1], actions for breach of warranty of title become time-barred one year after the buyer discovered the defect of title but in any event 30 years after the contract was concluded.
+In the case of objects of cultural heritage within the meaning of Article 2 paragraph 1 of the Cultural Property Transfer Act of 20 June 2003[^art_196a-1], actions for breach of warranty of title prescribe one year after the buyer discovered the defect of title but in any event 30 years after the contract was concluded.
 
 [^art_196a-1]: 
 
@@ -2034,37 +2077,37 @@ There is no warranty obligation in sales of livestock (horses, donkeys, mules, c
 
 ##### 2. Exclusion of warranty
 
+###### 70 Inserted by Art. 32 No 2 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535).
+
 ###### Art. 199 <a id="art-199"></a>
 
 Any agreement to exclude or limit the warranty obligation is void if the seller has fraudulently concealed the failure to comply with warranty from the buyer.
 
-##### 3. Defects known to the buyer
+## SR 444.1
 
-###### Art. 200 <a id="art-200"></a>
+### 3. Defects known to the buyer
+
+#### Art. 200 <a id="art-200"></a>
 
 <sup>1</sup> The seller is not liable for defects known to the buyer at the time of purchase.
 
 <sup>2</sup> He is not liable for defects that any normally attentive buyer should have discovered unless he assured the buyer that they do not exist.
 
-##### 4. Notice of defects
+### 4. Notice of defects
 
-###### a. In general
+#### a. In general
 
-###### 55 Inserted by Art. 32 No 2 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535).
-
-###### Art. 201 <a id="art-201"></a>
+##### Art. 201 <a id="art-201"></a>
 
 <sup>1</sup> The buyer must inspect the condition of the purchased object as soon as feasible in the normal course of business and, if he discovers defects for which the seller is liable under warranty, must notify him without delay.
 
 <sup>2</sup> Should he fail to do so, the purchased object is deemed accepted except in the case of defects that would not be revealed by the customary inspection.
 
-## SR 444.1
-
 <sup>3</sup> Where such defects come to light subsequently, the seller must be notified immediately, failing which the object will be deemed accepted even in respect of such defects.
 
-### b. In livestock trading
+#### b. In livestock trading
 
-#### Art. 202 <a id="art-202"></a>
+##### Art. 202 <a id="art-202"></a>
 
 <sup>1</sup> Where in a sale of livestock a written assurance includes no time limit and does not warrant that an animal is pregnant, the seller is not liable to the buyer unless a defect is discovered and notified within nine days of delivery or of the notice of default in taking delivery and an application is made to the competent authority within the same time limit to have the animal examined by experts.
 
@@ -2106,7 +2149,7 @@ Where the seller has wilfully misled the buyer, liability for breach of warranty
 
 <sup>1</sup> Where the contract of sale is for delivery of a specified quantity of fungibles, the buyer may choose to bring action either for rescission or for a reduction in the sale price or to request other acceptable goods of the same kind.
 
-<sup>2</sup> Where the purchased objects have not been sent from another place, the seller may discharge his obligation to the buyer by immediately delivering acceptable items of the same kind and making good any loss or damage the buyer has suffered.
+<sup>2</sup> Where the purchased objects have not been sent from another place, the seller may discharge his obligation to the buyer by immediately delivering acceptable items of the same kind and making good any damage the buyer has suffered.
 
 #### c. Rescission when the object is destroyed
 
@@ -2126,9 +2169,9 @@ Where the seller has wilfully misled the buyer, liability for breach of warranty
 
 <sup>1</sup> In the event of rescission of the contract of sale the buyer must return the object to the seller together with any benefits derived from it in the interim.
 
-<sup>2</sup> The seller must reimburse to the buyer the sale price paid together with interest and, in accordance with the provisions governing full dispossession, compensation for litigation costs, expenses and the loss or damage incurred by the buyer as a result of the delivery of defective goods.
+<sup>2</sup> The seller must reimburse to the buyer the sale price paid together with interest and, in accordance with the provisions governing full dispossession, compensation for litigation costs, expenses and the damage incurred by the buyer as a result of the delivery of defective goods.
 
-<sup>3</sup> The seller is obliged to compensate the buyer for any further loss or damage unless he can prove that no fault is attributable to him.
+<sup>3</sup> The seller is obliged to compensate the buyer for any further damage unless he can prove that no fault is attributable to him.
 
 #### b. For sales of batches or sets of objects
 
@@ -2140,31 +2183,31 @@ Where the seller has wilfully misled the buyer, liability for breach of warranty
 
 <sup>3</sup> Rescission in respect of the main sale object necessarily involves rescission in respect of all accessory objects even if they are priced separately, whereas rescission in respect of accessory objects does not extend to the main object.
 
-### 9. Time limits
+### 9. Prescription
 
-#### 57 Amended by No I of the FA of 16 March 2012 (Limitation Periods for Guarantee Claims. Extension and Coordination), in force since 1 Jan 2013 (AS 2012 5415; BBl 2011 2889 3903).
+#### 72 Amended by No I of the FA of 16 March 2012 (Prescription of Guarantee Claims. Extension and Coordination), in force since 1 Jan 2013 (AS 2012 5415; BBl 2011 2889 3903).
 
-##### Art. 210<sup>57</sup> <a id="art-210"></a>
+##### Art. 210<sup>72</sup> <a id="art-210"></a>
 
-<sup>1</sup> An action for breach of warranty of quality and fitness becomes time-barred two years after delivery of the object to the buyer, even if he does not discover the defects until later, unless the seller has assumed liability under warranty for a longer period.
+<sup>1</sup> An action for breach of warranty of quality and fitness prescribes two years after delivery of the object to the buyer, even if he does not discover the defects until later, unless the seller has assumed liability under warranty for a longer period.
 
 <sup>2</sup> The period amounts to five years where defects in an object that has been incorporated in an immovable work in a manner consistent with its nature and purpose have caused the work to be defective.
 
-<sup>3</sup> In the case of cultural property within the meaning of Article 2 paragraph 1 of the Cultural Property Transfer Act of 20 June 2003[^art_210-1], actions for breach of warranty of quality and fitness become timebarred one year after the buyer discovered the defect but in any event 30 years after the contract was concluded.
-
-<sup>4</sup> An agreement to reduce the limitation period is null and void if:
-
-- a. the limitation period is reduced to less than two years, or less than one year in the case of second-hand goods;
-- b. the object is intended to be used by the buyer or his or her family; and
-- c. the seller is acting in the course of his or her professional or commercial activities.
-
-<sup>5</sup> The defence of defective goods remains available to the buyer pro-vided he has notified the seller within the limitation period.
-
-<sup>6</sup> The seller may not invoke the limitation period if it is proved that he wilfully misled the buyer. The foregoing does not apply to the 30-year period under paragraph 3.
+<sup>3</sup> In the case of cultural property within the meaning of Article 2 paragraph 1 of the Cultural Property Transfer Act of 20 June 2003[^art_210-1], actions for breach of warranty of quality and fitness prescribe one year after the buyer discovered the defect but in any event 30 years after the contract was concluded.
 
 [^art_210-1]: 
 
 ## SR 444.1
+
+<sup>4</sup> An agreement to reduce the prescriptive period is null and void if:
+
+- a. the prescriptive period is reduced to less than two years, or less than one year in the case of second-hand goods;
+- b. the object is intended to be used by the buyer or his or her family; and
+- c. the seller is acting in the course of his or her professional or commercial activities.
+
+<sup>5</sup> The defence of defective goods remains available to the buyer pro-vided he has notified the seller within the prescriptive period.
+
+<sup>6</sup> The seller may not invoke the prescriptive period if it is proved that he wilfully misled the buyer. The foregoing does not apply to the 30- year period under paragraph 3.
 
 ### C. Obligations of the buyer
 
@@ -2206,7 +2249,7 @@ Where the seller has wilfully misled the buyer, liability for breach of warranty
 
 <sup>3</sup> Where the purchased object has passed into the buyer’s possession prior to payment, the seller may withdraw from the contract on the grounds that the buyer is in default and demand the return of the object only if he has expressly reserved the right to do so.
 
-##### 2. Liability for and computation
+##### 2. Liability for and computation of damages
 
 ###### Art. 215 <a id="art-215"></a>
 
@@ -2228,8 +2271,6 @@ Where the seller has wilfully misled the buyer, liability for breach of warranty
 
 [^art_216-1]: Amended by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994 (AS 1993 1404; BBl 1988 III 889). 
 [^art_216-2]: Amended by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994 (AS 1993 1404; BBl 1988 III 889). 
-
-### Abis. Duration and priority notice
 
 #### Art. 216a[^art_216a-1] <a id="art-216a"></a>
 
@@ -2304,7 +2345,7 @@ The Federal Act of 4 October 1991[^art_218-2] on Rural Land Rights applies to th
 
 <sup>2</sup> Where the property is not of the size entered in the land register based on an official survey, the seller must compensate the buyer only where he gave express warranty to that effect.
 
-<sup>3</sup> The warranty obligation in respect of defects in a building becomes time-barred five years after ownership is acquired.
+<sup>3</sup> The warranty obligation in respect of defects in a building prescribes five years after ownership is acquired.
 
 ### E. Benefits and risks
 
@@ -2360,7 +2401,7 @@ In other respects the provisions governing chattel sale apply mutatis mutandis t
 
 [^art_226-1]: Repealed by No I of the FA of 23 March 1962, with effect from 1 Jan 1963 (AS 1962 1047; BBl 1960 I 523). 
 
-### C. …
+### C. ...
 
 #### Art. 226a-226d[^art_226a-1] <a id="art-226a"></a> <a id="art-226b"></a> <a id="art-226c"></a> <a id="art-226d"></a>
 
@@ -2543,10 +2584,6 @@ A party to the exchange who is dispossessed of the object received or has return
 
 A person who bestows an object on another person by way of a gift may reverse the bestowal at any time before the recipient has accepted it, even where he has effectively separated it from his assets.
 
-### D. Conditions and provisos
-
-#### I. In general
-
 ##### Art. 245 <a id="art-245"></a>
 
 <sup>1</sup> Conditions or provisos may be attached to a gift.
@@ -2575,7 +2612,7 @@ A person who bestows an object on another person by way of a gift may reverse th
 
 #### Art. 248 <a id="art-248"></a>
 
-<sup>1</sup> The donor is liable for loss or damage caused by the gift to the recipient only in the event of wilful injury or gross negligence.
+<sup>1</sup> The donor is liable for damage caused by the gift to the recipient only in the event of wilful injury or gross negligence.
 
 <sup>2</sup> He need give only such warranty as he has promised in respect of the object given or the claim assigned.
 
@@ -2605,7 +2642,7 @@ Where a gift has been made from hand to hand or a promise to give has been fulfi
 
 <sup>2</sup> All promises to give are annulled when a certificate of loss is issued against the donor or he is declared bankrupt.
 
-#### III. Time limits and heirs’ right of action
+#### III. Prescription and heirs’ right of action
 
 ##### Art. 251 <a id="art-251"></a>
 
@@ -2621,17 +2658,15 @@ Where a gift has been made from hand to hand or a promise to give has been fulfi
 
 Unless otherwise provided, where the donor has undertaken to make periodic payments or performance, his obligation is extinguished on his death.
 
-## Title Eight:[^title_eight_80_the_lease-1] The Lease
+## Title Eight:[^title_eight_95_the_lease-1] The Lease
 
-[^title_eight_80_the_lease-1]: Amended by No I of the FA of 15 Dec 1989, in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1369). See also the financial provisions of Titles VIII and VIIIbis Art. 5, at the end of this Code. 
+[^title_eight_95_the_lease-1]: Amended by No I of the FA of 15 Dec 1989, in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1369). See also the financial provisions of Titles VIII and VIIIbis Art. 5, at the end of this Code. 
 
 ## Section One: General Provisions
 
-### A. Definition and scope of application
+### A. Definition and scope of
 
-#### I. Definition
-
-##### Art. 253 <a id="art-253"></a>
+#### Art. 253 <a id="art-253"></a>
 
 Leases are contracts in which a landlord or lessor grants a tenant or lessee the use of an object in exchange for rent.
 
@@ -2700,15 +2735,19 @@ A tie-in transaction linked to a lease of residential or commercial premises is 
 
 The landlord or lessor bears all taxes and charges in connection with the leased object.
 
-### E. Obligations of the tenant or
+### E. Obligations of the tenant or lessee
 
-#### Art. 257 <a id="art-257"></a>
+#### I. Payment of rent and accessory charges
+
+##### 1. Rent
+
+###### Art. 257 <a id="art-257"></a>
 
 The rent is the consideration owed by the tenant or lessee to the landlord or lessor for the transfer of the use of the object.
 
-#### 2. Accessory charges
+##### 2. Accessory charges
 
-##### a. In general
+###### a. In general
 
 ###### Art. 257a <a id="art-257a"></a>
 
@@ -2716,7 +2755,7 @@ The rent is the consideration owed by the tenant or lessee to the landlord or le
 
 <sup>2</sup> They are payable by the tenant or lessee only where this has been specifically agreed with the landlord or lessor.
 
-##### b. Residential and commercial premises
+###### b. Residential and commercial premises
 
 ###### Art. 257b <a id="art-257b"></a>
 
@@ -2724,15 +2763,15 @@ The rent is the consideration owed by the tenant or lessee to the landlord or le
 
 <sup>2</sup> The landlord must allow the tenant on his request to inspect the documentation for such outlays.
 
-#### 3. Payment deadlines
+##### 3. Payment deadlines
 
-##### Art. 257c <a id="art-257c"></a>
+###### Art. 257c <a id="art-257c"></a>
 
 The tenant or lessee must pay the rent and, where applicable, the accessory charges at the end of each month and at the latest on expiry of the lease, unless otherwise agreed or required by local custom.
 
-#### 4. Tenant in arrears
+##### 4. Tenant in arrears
 
-##### Art. 257d <a id="art-257d"></a>
+###### Art. 257d <a id="art-257d"></a>
 
 <sup>1</sup> Where, having accepted the property, the tenant or lessee is in arrears with payments of rent or accessory charges, the landlord or lessor may set a time limit for payment and notify him that in the event of non-payment the landlord or lessor will terminate the lease on expiry of that time limit. The minimum time limit is ten days, and 30 days for leases of residential or commercial premises.
 
@@ -2768,7 +2807,7 @@ The tenant or lessee must pay the rent and, where applicable, the accessory char
 
 <sup>1</sup> On learning of defects which he himself is not obliged to remedy, the tenant or lessee must inform the landlord or lessor.
 
-<sup>2</sup> Failure to notify renders the tenant or lessee liable for any loss or damage incurred by the landlord or lessor as a result.
+<sup>2</sup> Failure to notify renders the tenant or lessee liable for any damage incurred by the landlord or lessor as a result.
 
 #### V. Duty of tolerance
 
@@ -2780,7 +2819,7 @@ The tenant or lessee must pay the rent and, where applicable, the accessory char
 
 <sup>3</sup> The landlord or lessor must inform the tenant or lessee of works and inspections in good time and take all due account of the latter’s inter-ests when they are carried out; all claims of the tenant or lessee for reduction of the rent (Art. 259d) and for damages (Art. 259e) are reserved.
 
-### F. Non-performance or defective
+### F. Non-performance or defective performance when object handed over
 
 #### Art. 258 <a id="art-258"></a>
 
@@ -2795,9 +2834,7 @@ The tenant or lessee must pay the rent and, where applicable, the accessory char
 
 ### G. Defects during the contract
 
-#### I. Obligation of tenant to carry out minor cleaning and repairs
-
-##### Art. 259 <a id="art-259"></a>
+#### Art. 259 <a id="art-259"></a>
 
 The tenant or lessee must remedy defects which can be dealt with by minor cleaning or repairs as part of regular maintenance and, depending on local custom, must do so at his own expense.
 
@@ -3066,8 +3103,6 @@ A lessee of a chattel hired for his own private use and leased to him on a comme
 
 ##### 2. Family residence
 
-###### a. Notice given by the tenant
-
 ###### Art. 266m <a id="art-266m"></a>
 
 <sup>1</sup> Where the leased property serves as the family residence, one spouse may not terminate the lease without the express consent of the other.
@@ -3197,9 +3232,7 @@ An agreement to increase the rent periodically by fixed amounts is valid only wh
 
 #### I. Request for rent reduction
 
-##### 1. Initial rent
-
-###### Art. 270 <a id="art-270"></a>
+##### Art. 270 <a id="art-270"></a>
 
 <sup>1</sup> Within 30 days of taking possession of the property, the tenant may challenge the initial rent as unfair within the meaning of Articles 269 and 269a before the conciliation authority and request said authority to order a reduction of the rent:
 
@@ -3232,7 +3265,7 @@ An agreement to increase the rent periodically by fixed amounts is valid only wh
 
 Without prejudice to the right to challenge the initial rent, a party may argue before the conciliation authority only that the rent increase or reduction requested by the other party is not justified by a corresponding change in the index.
 
-#### IV. Challenging periodical rent increases
+#### IV. Challenging periodical rent
 
 ##### Art. 270d <a id="art-270d"></a>
 
@@ -3295,8 +3328,9 @@ The existing lease remains in force without change:
 
 <sup>1</sup> The tenant may request the extension of a fixed-term or open-ended lease where termination of the lease would cause a degree of hardship for him or his family that cannot be justified by the interests of the landlord.
 
-<sup>2</sup> When weighing the respective interests, the competent authority has particular regard to: a. the circumstances in which the lease was contracted and the terms of the lease;
+<sup>2</sup> When weighing the respective interests, the competent authority has particular regard to:
 
+- a. the circumstances in which the lease was contracted and the terms of the lease;
 - b. the duration of the lease;
 - c. the personal, family and financial circumstances of the parties, as well as their conduct;
 - d. any need that the landlord might have to use the premises for himself, his family members or his in-laws and the urgency of such need;
@@ -3312,8 +3346,7 @@ The existing lease remains in force without change:
 
 - a. because the tenant is in default on his payments (Art. 257d);
 - b. because the tenant is in serious breach of his duty of care and consideration (Art. 257f para. 3 and 4);
-- c. because the tenant is bankrupt (Art. 266h);
-- d. in respect of a lease expressly concluded for a limited period until refurbishment or demolition works begin or the requisite planning permission is obtained.
+- c. because the tenant is bankrupt (Art. 266h); d. in respect of a lease expressly concluded for a limited period until refurbishment or demolition works begin or the requisite planning permission is obtained.
 
 <sup>2</sup> As a general rule, no extension is granted where the landlord offers the tenant equivalent residential or commercial premises.
 
@@ -3361,7 +3394,7 @@ Unless the decision on extension or the extension agreement stipulates otherwise
 
 <sup>5</sup> Where the competent authority rejects a request made by the tenant relating to challenging termination, it must examine ex officio whether the lease may be extended.[^art_273-3]
 
-[^art_273-1]: SR 272 
+[^art_273-1]: SR 272
 [^art_273-2]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
 [^art_273-3]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
 
@@ -3393,19 +3426,21 @@ Unless the decision on extension or the extension agreement stipulates otherwise
 
 <sup>2</sup> All agreements to the contrary are void.
 
-## Section Four:[^section_four_90-1] …
+## Section Four:[^section_four_105-1] ...
 
-[^section_four_90-1]: Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
+[^section_four_105-1]: Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
 
 ### Art. 274–274g <a id="art-274"></a>
 
-## Title Eight<sup>bis</sup>:[^title_eightbis_91_the_usufructuary_lease-1] The Usufructuary Lease
+## Title Eight<sup>bis</sup>:[^title_eightbis_106_the_usufructuary_leas-1] The Usufructuary Lease
 
-[^title_eightbis_91_the_usufructuary_lease-1]: Inserted by No I of the FA of 15 Dec 1989, in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1369). See also the Final Provisions of Titles VIII and VIIIbis Art. 5 at the end of this Code. 
+[^title_eightbis_106_the_usufructuary_leas-1]: Inserted by No I of the FA of 15 Dec 1989, in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1369). See also the Final Provisions of Titles VIII and VIIIbis Art. 5 at the end of this Code. 
 
 ### A. Definition and scope of application
 
-#### Art. 275 <a id="art-275"></a>
+#### I. Definition
+
+##### Art. 275 <a id="art-275"></a>
 
 The usufructuary lease is a contract whereby the lessor undertakes to grant the lessee the use of a productive object or right and the benefit of its fruits or proceeds in exchange for rent.
 
@@ -3436,9 +3471,7 @@ Where machinery, livestock or supplies are included in the lease, each party mus
 
 ### C. Obligations of the lessor
 
-#### I. Hand-over of object
-
-##### Art. 278 <a id="art-278"></a>
+#### Art. 278 <a id="art-278"></a>
 
 <sup>1</sup> The lessor is required to make the object available on the agreed date in a condition fit for its designated use and operation.
 
@@ -3451,6 +3484,8 @@ Where machinery, livestock or supplies are included in the lease, each party mus
 ##### Art. 279 <a id="art-279"></a>
 
 The lessor is obliged to carry out major repairs to the object that become necessary during the lease at his own expense and as soon as the lessee has informed him of the need for such repairs.
+
+#### III. Charges and taxes
 
 ##### Art. 280 <a id="art-280"></a>
 
@@ -3520,7 +3555,7 @@ The lessor bears all taxes and charges in connection with the object.
 
 <sup>3</sup> The lessor must inform the lessee of works and inspections in good time and take all due account of the latter’s interests when they are carried out; the provisions on leases in Title 8 (Art. 259d and 259e) apply mutatis mutandis to all claims of the lessee for reduction of the rent and for damages.
 
-### E. Rights of the lessee on non-performance or defective performance
+### E. Rights of the lessee on non-
 
 #### Art. 288 <a id="art-288"></a>
 
@@ -3563,8 +3598,7 @@ The lessor bears all taxes and charges in connection with the object.
 
 The provisions on leases in Title 8 (Art. 261–261b) apply mutatis mutandis:
 
-- a. where the leased object is alienated;
-- b. where limited rights in rem are established on the leased object;
+- a. where the leased object is alienated; b. where limited rights in rem are established on the leased object;
 - c. where the lease is entered under priority notice in the land register.
 
 ### H. Sub-letting
@@ -3705,7 +3739,7 @@ In the event of the death of the lessee, his heirs and the lessor may terminate 
 
 The lessor of commercial premises has the same right of lien in respect of the rent for the past year and the current year of a usufructuary lease as the landlord under the provisions governing leases and rental agreements (Art. 268 et seq.).
 
-### P. Protection against termination of usufruc-
+### P. Protection against termination of usufructuary leases of residential and commercial premises
 
 #### Art. 300 <a id="art-300"></a>
 
@@ -3720,7 +3754,7 @@ The lessor of commercial premises has the same right of lien in respect of the r
 The procedure is governed by the CPO[^art_301-2].
 
 [^art_301-1]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since 1 Jan 2011 (AS 2010 1739; BBl 2006 7221). 
-[^art_301-2]: SR 272 
+[^art_301-2]: SR 272
 
 ### R. Livestock lease
 
@@ -3836,11 +3870,11 @@ A fixed-term loan is a contract whereby the lender undertakes to transfer the ow
 
 <sup>3</sup> Any prior agreement that interest will be added to the loan principal and become subject to further interest is void, subject to standard business practices and in particular those of savings banks for calculating interest on current accounts and similar commercial instruments under which the calculation of compound interest is customary.
 
-#### II. Limitation period for claims for delivery and acceptance
+#### II. Prescriptive period for claims for delivery and acceptance
 
 ##### Art. 315 <a id="art-315"></a>
 
-The borrower’s claim for delivery and the lender’s claim for acceptance of the fixed-term loan become time-barred six months after the date on which the other party defaults.
+The borrower’s claim for delivery and the lender’s claim for acceptance of the fixed-term loan prescribe six months after the date on which the other party defaults.
 
 #### III. Insolvency of the borrower
 
@@ -3864,9 +3898,9 @@ The borrower’s claim for delivery and the lender’s claim for acceptance of t
 
 Where a fixed-term loan contract does not stipulate the repayment date or the period of notice to terminate the contract or the expiry of the contract at any time on first request, the borrower must repay the loan within six weeks of the first request by the lender.
 
-## Title Ten:[^title_ten_96_the_employment_contract-1] The Employment Contract
+## Title Ten:[^title_ten_111_the_employment_contract-1] The Employment Contract
 
-[^title_ten_96_the_employment_contract-1]: Amended by No I of the FA of 25 June 1971, in force since 1 Jan 1972 (AS 1971 1465; BBl 1967 II 241). See also the Transitional and Final Provisions of Title X Art. 7 at the end of this Code. 
+[^title_ten_111_the_employment_contract-1]: Amended by No I of the FA of 25 June 1971, in force since 1 Jan 1972 (AS 1971 1465; BBl 1967 II 241). See also the Transitional and Final Provisions of Title X Art. 7 at the end of this Code. 
 
 ## Section One: The Individual Employment Contract
 
@@ -3940,7 +3974,7 @@ The employee must carry out the contractually assumed tasks in person, unless ot
 
 ##### Art. 321e <a id="art-321e"></a>
 
-<sup>1</sup> The employee is liable for any loss or damage he causes to the employer whether wilfully or by negligence.
+<sup>1</sup> The employee is liable for any damage he causes to the employer whether wilfully or by negligence.
 
 <sup>2</sup> The extent of the duty of care owed by the employee is determined by the individual employment contract, taking due account of the occupational risk, level of training and technical knowledge associated with the work as well as the employee’s aptitudes and skills of which the employer was or should have been aware.
 
@@ -4092,8 +4126,6 @@ The employee must carry out the contractually assumed tasks in person, unless ot
 <sup>3</sup> If the rate of pay for such time work is not fixed by individual agreement, standard employment contract or collective employment contract, the employer must pay the employee the average salary he previously earned on a piece work basis.
 
 <sup>4</sup> An employer who is unable to allocate sufficient piece work or time work remains nonetheless obliged pursuant to the provisions governing failure to accept performance to pay the salary that he would have paid for time work.
-
-##### 2. Piece work rates
 
 ###### Art. 326a <a id="art-326a"></a>
 
@@ -4376,7 +4408,8 @@ Occupational benefits schemes may make reservations on medical grounds in relati
 
 <sup>7</sup> The Federal Council determines:
 
-- a. the purposes for which the pledge is permissible and the definition of ‘own personal use’; b. the conditions to be fulfilled for the pledging of entitlements to acquire shares in a housing cooperative or similar participatory venture.
+- a. the purposes for which the pledge is permissible and the definition of ‘own personal use’;
+- b. the conditions to be fulfilled for the pledging of entitlements to acquire shares in a housing cooperative or similar participatory venture.
 
 [^art_331d-1]: Inserted by No II of the FA of 17 Dec 1993 on the Promotion of Home Ownership using Occupational Pension Benefits, in force since 1 Jan 1995 (AS 1994 2372; BBl 1992 VI 237). 
 [^art_331d-2]: Second sentence amended by Annex No 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887). 
@@ -4549,9 +4582,8 @@ If the company or part thereof is transferred during a debt restructuring morato
 
 ###### Art. 335d[^art_335d-1] <a id="art-335d"></a>
 
-Mass redundancies are notices of termination given by the employer to employees of a business within 30 days of each other for reasons not pertaining personally to the employees and which affect:
+Mass redundancies are notices of termination given by the employer to employees of a business within 30 days of each other for reasons not pertaining personally to the employees and which affect: 1. at least 10 employees in a business normally employing more than 20 and fewer than 100 employees;
 
-- 1. at least 10 employees in a business normally employing more than 20 and fewer than 100 employees;
 - 2. at least 10% of the employees of a business normally employing at least 100 and fewer than 300 employees;
 - 3. at least 30 employees in a business normally employing at least 300 employees.
 
@@ -4626,8 +4658,7 @@ Mass redundancies are notices of termination given by the employer to employees 
 
 <sup>3</sup> The employer negotiates:
 
-- a. with the employee associations that are party to the collective employment contract if he is a party to this collective employment contract;
-- b. with the organisation representing the employees; or
+- a. with the employee associations that are party to the collective employment contract if he is a party to this collective employment contract; b. with the organisation representing the employees; or
 - c. directly with the employees if there is no organisation representing the employees.
 
 <sup>4</sup> The employee associations, the organisation representing the employees or the employees may invite specialist advisers to the negotiations. These persons must preserve confidentiality in dealings with persons outside the company.
@@ -4700,7 +4731,7 @@ The provisions on the social plan (Art. 335h–335j) do not apply to mass redund
 
 <sup>1</sup> A party seeking compensation pursuant to Articles 336 and 336a must submit his objection to the notice of termination in writing to the party giving such notice not later than the end of the notice period.
 
-<sup>2</sup> Where the objection has been properly submitted and the parties cannot reach agreement on the continuation of the employment relationship, the party on whom notice was served may bring his claim for compensation. The claim becomes time-barred if not brought before the courts within 180 days of the end of the employment relationship.
+<sup>2</sup> Where the objection has been properly submitted and the parties cannot reach agreement on the continuation of the employment relationship, the party on whom notice was served may bring his claim for compensation. The claim prescribes if not brought before the courts within 180 days of the end of the employment relationship.
 
 [^art_336b-1]: Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989 (AS 1988 1472; BBl 1984 II 551). 
 
@@ -4787,7 +4818,7 @@ In the event of the employer’s insolvency, the employee may terminate the empl
 
 <sup>2</sup> Where the employer has suffered no losses or lower losses than the value of the compensation stipulated in the previous paragraph, the court may reduce the compensation at its discretion.
 
-<sup>3</sup> Where the claim for damages is not extinguished by set-off, it must be asserted by means of legal action or debt enforcement proceedings within 30 days of the failure to take up the post or departure from it, failing which it becomes time-barred.[^art_337d-1]
+<sup>3</sup> Where the claim for damages is not extinguished by set-off, it must be asserted by means of legal action or debt enforcement proceedings within 30 days of the failure to take up the post or departure from it, failing which it prescribes.[^art_337d-1]
 
 <sup>4</sup> …[^art_337d-2]
 
@@ -4906,13 +4937,13 @@ In the event of the employer’s insolvency, the employee may terminate the empl
 
 <sup>2</sup> The prohibition is likewise extinguished if the employer terminates the employment relationship without the employee having given him any good cause to do so, or if the employee terminates it for good cause attributable to the employer.
 
-### H. No right of waiver; time limits
+### H. No right of waiver and prescription
 
 #### Art. 341 <a id="art-341"></a>
 
 <sup>1</sup> For the period of the employment relationship and for one month after its end, the employee may not waive claims arising from mandatory provisions of law or the mandatory provisions of a collective employment contract.
 
-<sup>2</sup> General provisions governing limitation periods are applicable to claims under the employment relationship.
+<sup>2</sup> General provisions governing prescriptive periods are applicable to claims under the employment relationship.
 
 #### I. Reservation of public law and effects under civil law
 
@@ -4992,8 +5023,7 @@ An apprenticeship contract is a contract whereby the employer undertakes to prov
 <sup>2</sup> The apprenticeship relationship may be terminated with immediate effect for good cause within the meaning of Article 337, and in particular where:
 
 - a. the specialist supervising the training lacks the professional skills or personal qualities required to train the apprentice;
-- b. the apprentice does not have the physical or intellectual aptitude required for his training or if his health or morals are in doubt; the apprentice and, where applicable, his legal representative must be heard beforehand;
-- c. the training cannot be completed or can only be completed under fundamentally different conditions.
+- b. the apprentice does not have the physical or intellectual aptitude required for his training or if his health or morals are in doubt; the apprentice and, where applicable, his legal representative must be heard beforehand; c. the training cannot be completed or can only be completed under fundamentally different conditions.
 
 #### 2. Certificate of apprenticeship
 
@@ -5032,7 +5062,7 @@ An apprenticeship contract is a contract whereby the employer undertakes to prov
 
 ### II. Obligations and authority of the commercial traveller
 
-#### 1. Special
+#### 1. Special obligations
 
 ##### Art. 348 <a id="art-348"></a>
 
@@ -5417,7 +5447,9 @@ A canton issuing a standard employment contract pursuant to Article 360a must fo
 
 Article 321c: paragraph 1 (overtime);
 
-Article 323: paragraph 4 (advances); Article 323b: paragraph 2 (set-off against countervailing claims);
+Article 323: paragraph 4 (advances);
+
+Article 323b: paragraph 2 (set-off against countervailing claims);
 
 Article 325: paragraph 2 (assignment and pledge of salary claims);
 
@@ -5448,9 +5480,7 @@ Article 336d: (termination by the employee at an inopportune juncture);
 
 Article 337: paragraphs 1 and 2 (termination with immediate effect for good cause);
 
-Article 337b: paragraph 1 (consequences of justified termination);
-
-Article 337d: (consequences of failure to take up post or departure without just cause);
+Article 337b: paragraph 1 (consequences of justified termination); Article 337d: (consequences of failure to take up post or departure without just cause);
 
 Article 339: paragraph 1 (maturity of claims);
 
@@ -5460,7 +5490,9 @@ Article 340b: paragraph 1 and 2 (consequences of infringement of the prohibition
 
 Article 342: paragraph 2 (civil law effects of public law);
 
-…[^art_361-4] Article 346: (early termination of apprenticeship contract);
+…[^art_361-4]
+
+Article 346: (early termination of apprenticeship contract);
 
 Article 349c: paragraph 3 (prevention from travelling);
 
@@ -5500,9 +5532,7 @@ Article 324b: (salary where employee has compulsory insurance);
 
 Article 326: paragraphs 1, 3 and 4 (piece work);
 
-Article 326a: (piece work rates);
-
-Article 327a: paragraph 1 (reimbursement of expenses in general);
+Article 326a: (piece work rates); Article 327a: paragraph 1 (reimbursement of expenses in general);
 
 Article 327b: paragraph 1 (reimbursement of expenses for motor vehicles);
 
@@ -5512,7 +5542,9 @@ Article 328: (protection of the employee’s personality rights in general);
 
 Article 328a: (protection of personality rights of employees living in the employer’s household);
 
-Article 328b: (protection when handling personal data);[^art_362-2] Article 329: paragraphs 1, 2 and 3 (days off work);
+Article 328b: (protection when handling personal data);[^art_362-2]
+
+Article 329: paragraphs 1, 2 and 3 (days off work);
 
 Article 329a: paragraphs 1 and 3 (holiday entitlement);
 
@@ -5549,7 +5581,9 @@ Article 337a: (termination with immediate effect because salary is at risk);
 
 Article 337c: paragraph 1 (consequences of termination without just cause);
 
-Article 338: (death of the employee); Article 338a: (death of the employer);
+Article 338: (death of the employee);
+
+Article 338a: (death of the employer);
 
 Article. 339b: (Requirements for severance allowance);
 
@@ -5633,7 +5667,7 @@ A contract for work and services is a contract whereby the contractor undertakes
 
 <sup>3</sup> Where in the course of his work the contractor notes defects in the materials supplied or the designated construction site or any other circumstance arises which might compromise the correct or timely performance of the work, he must inform the customer immediately, failing which he himself will be liable for any adverse consequences.
 
-##### 3. Prompt commencement and contractual performance of work
+##### 3. Prompt commencement and contractual
 
 ###### Art. 366 <a id="art-366"></a>
 
@@ -5677,15 +5711,15 @@ The rights accruing to the customer in respect of defects in the work are forfei
 
 <sup>3</sup> Where defects come to light only subsequently, the customer must notify the contractor as soon as he becomes aware of them, failing which the work is deemed to have been approved even in respect of such defects.
 
-###### e. Time limits
+###### e. Prescription
 
 ###### Art. 371[^art_371-1] <a id="art-371"></a>
 
-<sup>1</sup> The right of the customer to bring claims due to defects in the work is limited to two years from acceptance of the work. However, the period amounts to five years where defects in a movable object that has been incorporated in an immovable work in a manner consistent with its nature and purpose have caused the work to be defective.
+<sup>1</sup> The right of the customer to bring claims due to defects in the work prescribe two years from acceptance of the work. However, the prescriptive period amounts to five years where defects in a movable object that has been incorporated in an immovable work in a manner consistent with its nature and purpose have caused the work to be defective.
 
-<sup>2</sup> The customer’s claims in respect of defects in an immovable work against both the contractor and any architect or engineer who rendered services in connection with such work become time-barred five years after completion of the work.
+<sup>2</sup> The customer’s claims in respect of defects in an immovable work against both the contractor and any architect or engineer who rendered services in connection with such work prescribe five years after completion of the work.
 
-<sup>3</sup> Otherwise the rules governing time limits for the corresponding rights of a buyer apply mutatis mutandis.
+<sup>3</sup> Otherwise the rules governing prescription of the corresponding rights of a buyer apply mutatis mutandis.
 
 [^art_371-1]: Amended by No I of the FA of 16 March 2012 (Limitation Periods for Guarantee Claims. Extension and Coordination), in force since 1 Jan 2013 (AS 2012 5415; BBl 2011 2889 3903). 
 
@@ -5909,7 +5943,7 @@ An agency contract is deemed to have been accepted where it has not been decline
 
 ### C. Effects
 
-#### I. Scope of agency
+#### I. Scope of
 
 ##### Art. 396 <a id="art-396"></a>
 
@@ -5987,7 +6021,7 @@ If it is anticipated that the principal will become permanently incapable of jud
 
 <sup>1</sup> The principal is obliged to reimburse the agent for expenses incurred in the proper performance of the agency contract plus interest and to release him from obligations entered into.
 
-<sup>2</sup> The principal must also compensate the agent for any loss or damage incurred in performance of the agency contract unless the principal can prove that the damage occurred through no fault of his own.
+<sup>2</sup> The principal must also compensate the agent for any damage incurred in performance of the agency contract unless the principal can prove that the damage occurred through no fault of his own.
 
 #### IV. Liability of joint principals and agents
 
@@ -6025,9 +6059,9 @@ If it is anticipated that the principal will become permanently incapable of jud
 
 Actions taken by the agent before he became aware of the termination of the agency contract are binding on the principal or his heir as if the contract had still been in force.
 
-## Section One<sup>bis</sup>:[^section_onebis_216-1]
+## Section One<sup>bis</sup>:[^section_onebis_231-1]
 
-[^section_onebis_216-1]: Inserted by Annex No 2 to the FA of 26 June 1998, in force since 1 Jan 2000 (AS 1999 1118; BBl 1996 I 1). 
+[^section_onebis_231-1]: Inserted by Annex No 2 to the FA of 26 June 1998, in force since 1 Jan 2000 (AS 1999 1118; BBl 1996 I 1). 
 
 ## The Marriage or Partnership Brokerage Contract
 
@@ -6041,9 +6075,7 @@ Actions taken by the agent before he became aware of the termination of the agen
 
 ### B. Introduction of or to foreign nationals
 
-#### I. Costs of return journey
-
-##### Art. 406b <a id="art-406b"></a>
+#### Art. 406b <a id="art-406b"></a>
 
 <sup>1</sup> Where the person to be introduced travels from or to a foreign destination, the agent must reimburse the costs of the return journey if this takes place within six months of arrival.
 
@@ -6080,7 +6112,7 @@ The contract must be done in writing and contain the following information:
 [^art_406d-1]: Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993). 
 [^art_406d-2]: Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993). 
 
-### D. Entry into force, revoca-
+### D. Entry into force, revocation, notice of termination
 
 #### Art. 406e[^art_406e-1] <a id="art-406e"></a>
 
@@ -6092,7 +6124,7 @@ The contract must be done in writing and contain the following information:
 
 [^art_406e-1]: Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993). 
 
-### E. …
+### E. ...
 
 #### Art. 406f[^art_406f-1] <a id="art-406f"></a>
 
@@ -6188,7 +6220,7 @@ Where the amount of remuneration is not stipulated, the parties are deemed to ha
 
 Where the broker acts in the interests of a third party in breach of the contract or procures a promise of remuneration from such party in circumstances tantamount to bad faith, he forfeits his right to a fee and to any reimbursement of expenses.
 
-#### IV. …
+#### IV. ...
 
 ##### Art. 416[^art_416-1] <a id="art-416"></a>
 
@@ -6208,9 +6240,9 @@ Where an excessive fee has been agreed for identifying an opportunity to enter i
 
 The cantons reserve the right to enact special regulations governing stockbrokers, official brokers and employment agencies.
 
-## Section Four:[^section_four_224_the_commercial_agency_c-1] The Commercial Agency Contract
+## Section Four:[^section_four_239_the_commercial_agency_c-1] The Commercial Agency Contract
 
-[^section_four_224_the_commercial_agency_c-1]: Inserted by No I of the FA of 4 Feb. 1949, in force since 1. Jan 1950 (AS 1949 I 802; BBl 1947 III 661). See also the Final and Transitional Provisions of Title XIII, at the end of this Code. 
+[^section_four_239_the_commercial_agency_c-1]: Inserted by No I of the FA of 4 Feb. 1949, in force since 1. Jan 1950 (AS 1949 I 802; BBl 1947 III 661). See also the Final and Transitional Provisions of Title XIII, at the end of this Code. 
 
 ### A. General
 
@@ -6504,7 +6536,7 @@ Where the agent’s actions are subsequently approved by the principal, the prov
 
 ###### Art. 428 <a id="art-428"></a>
 
-<sup>1</sup> Where the commission agent sells goods below the minimum price instructed, he is liable to the principal for the difference unless he can prove that such sale averted loss or damage that the principal would otherwise have incurred and that he was unable to seek the principal’s instructions in the time available.
+<sup>1</sup> Where the commission agent sells goods below the minimum price instructed, he is liable to the principal for the difference unless he can prove that such sale averted damage that the principal would otherwise have incurred and that he was unable to seek the principal’s instructions in the time available.
 
 <sup>2</sup> Furthermore, where the commission agent is at fault, he must compensate the principal for any other damage caused by the breach of contract.
 
@@ -6535,6 +6567,10 @@ Where the agent’s actions are subsequently approved by the principal, the prov
 <sup>1</sup> The commission agent is entitled to reimbursement of all advances, expenses and other costs incurred on the principal’s behalf plus inter-est on all such amounts.
 
 <sup>2</sup> He may also claim remuneration for storage and transport costs, though not for the wages of his employees.
+
+##### 2. Commission
+
+###### a. Entitlement
 
 ###### Art. 432 <a id="art-432"></a>
 
@@ -6618,8 +6654,6 @@ A forwarding agent or carrier who in return for payment undertakes to carry or f
 
 <sup>2</sup> The consignor is liable for any detriment arising from missing or inaccurate details.
 
-##### 2. Packaging
-
 ###### Art. 442 <a id="art-442"></a>
 
 <sup>1</sup> The consignor ensures that the goods are properly packaged.
@@ -6699,6 +6733,8 @@ The carrier is liable for all accidents and errors occurring during the carriage
 
 The carrier must notify the consignee immediately on arrival of the goods.
 
+##### 4. Lien
+
 ###### Art. 451 <a id="art-451"></a>
 
 <sup>1</sup> Where the consignee disputes claims attaching to the goods, he may demand delivery only if the disputed amount is deposited with the court.
@@ -6723,17 +6759,17 @@ The carrier must notify the consignee immediately on arrival of the goods.
 
 <sup>2</sup> The sale may be forestalled by satisfying all claims allegedly attaching to the goods or by depositing the amount of such claims with the court.
 
-##### 7. Time limits on actions for damages
+##### 7. Prescription of actions for damages
 
 ###### Art. 454 <a id="art-454"></a>
 
-<sup>1</sup> Actions for damages against the carrier become time-barred one year after the scheduled delivery date in the case of destruction, loss or delay and one year after the date on which the goods were delivered to the consignee in the case of damage.
+<sup>1</sup> Actions for damages against the carrier prescribe one year after the scheduled delivery date in the case of destruction, loss or delay and one year after the date on which the goods were delivered to the consignee in the case of damage.
 
 <sup>2</sup> The consignee and the consignor may always assert their claims against the carrier by way of defence, provided that objections are lodged within one year and that the claim is not extinguished by acceptance of the goods.
 
 <sup>3</sup> The above does not apply to cases of malice or gross negligence on the part of the carrier.
 
-### C. State-owned and licensed
+### C. State-owned and licensed carriers
 
 #### Art. 455 <a id="art-455"></a>
 
@@ -6809,7 +6845,7 @@ A forwarding agent who uses a state transport facility in order to perform oblig
 
 <sup>2</sup> However, a commercial agent is not authorised to sign bills of ex-change, take out loans or conduct litigation unless expressly granted such powers.
 
-### C. …
+### C. ...
 
 #### Art. 463[^art_463-1] <a id="art-463"></a>
 
@@ -6821,7 +6857,7 @@ A forwarding agent who uses a state transport facility in order to perform oblig
 
 <sup>1</sup> A registered attorney or commercial agent appointed to manage the affairs of the business as a whole or employed by the owner of the business may not without the owner’s consent engage in transactions for his own account or that of a third party in the economic sectors in which the owner himself is active.[^art_464-1]
 
-<sup>2</sup> In the event of any violation of this provision, the owner of the business may seek compensation for the resultant loss or damage and appropriate the relevant transactions for his own account.
+<sup>2</sup> In the event of any violation of this provision, the owner of the business may seek compensation for the resultant damage and appropriate the relevant transactions for his own account.
 
 [^art_464-1]: Amended by No II Art. 1 No 10 of the FA of 25 June 1971, in force since 1 Jan 1972 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of Title X, at the end of this Code. 
 
@@ -6911,7 +6947,7 @@ Where the agent refuses to make the payment called for by the payee or declares 
 
 <sup>1</sup> The bailor must reimburse the bailee for expenses incurred in performance of the contract.
 
-<sup>2</sup> He is liable to the bailee for loss or damage caused by the bailment unless he can prove that such loss or damage occurred through no fault of his own.
+<sup>2</sup> He is liable to the bailee for damage caused by the bailment unless he can prove that such damage occurred through no fault of his own.
 
 #### III. Obligations of the bailee
 
@@ -6932,8 +6968,6 @@ Where the agent refuses to make the payment called for by the payee or declares 
 <sup>1</sup> The bailor may reclaim the bailed chattel together with any growth or accrual thereto at any time, even where a fixed term was agreed for the bailment.
 
 <sup>2</sup> However, the bailor must reimburse the bailee for expenses incurred with a view to bailment over the agreed term.
-
-###### b. Rights of the bailee
 
 ###### Art. 476 <a id="art-476"></a>
 
@@ -7035,7 +7069,7 @@ Where two or more persons, with a view to protecting their rights, deposit an ob
 
 ###### Art. 487 <a id="art-487"></a>
 
-<sup>1</sup> Innkeepers and hoteliers who provide accommodation for persons not known to them are liable for any damage, destruction or misappropriation of personal effects brought onto the premises by their guests unless they can prove that such loss or damage is attributable to the guest himself or to his visitors, companions or staff or to force majeure or to the nature of the objects in question.
+<sup>1</sup> Innkeepers and hoteliers who provide accommodation for persons not known to them are liable for any damage, destruction or misappropriation of personal effects brought onto the premises by their guests unless they can prove that such damage is attributable to the guest himself or to his visitors, companions or staff or to force majeure or to the nature of the objects in question.
 
 <sup>2</sup> However, the liability for personal effects brought onto the premises by guests is subject to an upper limit of 1,000 francs for each guest where no fault can be ascribed to the innkeeper or hotelier or his staff.
 
@@ -7053,7 +7087,7 @@ Where two or more persons, with a view to protecting their rights, deposit an ob
 
 ###### Art. 489 <a id="art-489"></a>
 
-<sup>1</sup> The guest’s claims are forfeited if he fails to report any loss or damage to the innkeeper or hotelier immediately.
+<sup>1</sup> The guest’s claims are forfeited if he fails to report any damage to the innkeeper or hotelier immediately.
 
 <sup>2</sup> The innkeeper or hotelier may not exempt himself from liability by posting disclaimer notices on the premises or making such liability dependent on conditions not specified in law.
 
@@ -7061,7 +7095,7 @@ Where two or more persons, with a view to protecting their rights, deposit an ob
 
 ##### Art. 490 <a id="art-490"></a>
 
-<sup>1</sup> Owners of stables are liable for any damage, destruction or misappropriation of animals, vehicles and their appurtenances entrusted to or otherwise received by them or by their staff unless they can prove that such loss or damage is attributable to the bailor or his visitors, companions or staff or to force majeure or to the nature of the animals or objects deposited.
+<sup>1</sup> Owners of stables are liable for any damage, destruction or misappropriation of animals, vehicles and their appurtenances entrusted to or otherwise received by them or by their staff unless they can prove that such damage is attributable to the bailor or his visitors, companions or staff or to force majeure or to the nature of the animals or objects deposited.
 
 <sup>2</sup> However, liability for animals, vehicles and appurtenances accommodated in stables is subject to a maximum of 1,000 francs for each bailor where no fault can be ascribed to the stable owner or his staff.
 
@@ -7073,9 +7107,9 @@ Where two or more persons, with a view to protecting their rights, deposit an ob
 
 <sup>2</sup> The provisions governing the landlord’s or lessor’s right of lien apply mutatis mutandis.
 
-## Title Twenty:[^title_twenty_233_the_contract_of_surety-1] The Contract of Surety
+## Title Twenty:[^title_twenty_248_the_contract_of_surety-1] The Contract of Surety
 
-[^title_twenty_233_the_contract_of_surety-1]: Amended by No 1 of the FA of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). See also the Transitional provisions for this Title at the end of this Code. 
+[^title_twenty_248_the_contract_of_surety-1]: Amended by No 1 of the FA of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). See also the Transitional provisions for this Title at the end of this Code. 
 
 ### A. Requirements
 
@@ -7146,7 +7180,7 @@ Where two or more persons, with a view to protecting their rights, deposit an ob
 
 <sup>1</sup> Where a person stands surety for an obligation by appending the words “joint and several” or an equivalent phrase, the creditor may resort to him before suing the principal debtor and before realising property given in pledge provided the principal debtor has defaulted on his debt payments and has been issued with payment reminders to no avail or is manifestly insolvent.
 
-<sup>2</sup> The creditor may resort to the surety before realising pledged chattels and claims only to the extent that these are deemed by the court unlikely to cover the debt or where such sequence was agreed or where the debtor has been declared bankrupt or obtained a debt restructuring moratorium.
+<sup>2</sup> The creditor may resort to the surety before realising pledged chattels and debts only to the extent that these are deemed by the court unlikely to cover the debt or where such sequence was agreed or where the debtor has been declared bankrupt or obtained a debt restructuring moratorium.
 
 ##### 3. Co-surety
 
@@ -7278,7 +7312,7 @@ The surety may require that the principal debtor furnish security and demand his
 
 <sup>4</sup> Where a pledge securing a claim under surety is realised or the owner of the pledge pays voluntarily, he may only have recourse against the surety for such payment where an agreement to this effect was reached between the pledgor and the surety or the pledge was given subsequently by a third party.
 
-<sup>5</sup> The limitation period for the surety’s right of recourse commences on satisfaction of the creditor by the surety.
+<sup>5</sup> The prescriptive period for the surety’s right of recourse commences on satisfaction of the creditor by the surety.
 
 <sup>6</sup> The surety has no right of recourse against the principal debtor for payment of any obligation that is not actionable or not binding on the principal debtor as a result of error or incapacity to make a contract. However, if he has assumed liability for a time-barred obligation at the behest of the principal debtor, the latter is liable to him pursuant to the provisions governing agency.
 
@@ -7382,9 +7416,9 @@ Games of chance in casinos give rise to claims where they take place in a casino
 
 [^art_515a-1]: Inserted by Annex No 5 to the Gambling Act of 18 Dec 1998, in force since 1 April 2000 (AS 2000 677; BBl 1997 III 145). 
 
-## Title Twenty-Two: The Life Annuity Contract and the Lifetime Maintenance Agreement 
+## Title Twenty-Two: Life Annuity and the Lifetime Maintenance Agreements 
 
-### A. Life annuity
+### A. Life annuity agreement
 
 #### I. Nature
 
@@ -7400,7 +7434,7 @@ Games of chance in casinos give rise to claims where they take place in a casino
 
 ##### Art. 517 <a id="art-517"></a>
 
-The life annuity contract is valid only if done in writing.
+The life annuity agreement is valid only if done in writing.
 
 #### III. Rights of the annuitant
 
@@ -7430,7 +7464,7 @@ The life annuity contract is valid only if done in writing.
 
 ##### Art. 520 <a id="art-520"></a>
 
-The provisions of this Code governing life annuity contracts do not apply to life annuity contracts subject to the Federal Act of 2 April 1908[^art_520-1] on Insurance Policies, with the exception of the provision governing withdrawal of annuity entitlements.
+The provisions of this Code governing life annuity agreements do not apply to life annuity agreements subject to the Federal Act of 2 April 1908[^art_520-1] on Insurance Policies, with the exception of the provision governing withdrawal of annuity entitlements.
 
 [^art_520-1]: SR 221.229.1 
 
@@ -7560,7 +7594,9 @@ Each partner is obliged to share with his fellow partners any profit which by na
 
 <sup>3</sup> It is permitted to agree that a partner whose contribution to the common purpose consists of labour will participate in the profits but not in the losses.
 
-###### Art. 534 <a id="art-534"></a>
+#### III. Partnership resolutions
+
+##### Art. 534 <a id="art-534"></a>
 
 <sup>1</sup> Partnership resolutions are made with the consent of all partners.
 
@@ -7600,7 +7636,7 @@ No partner may carry out transactions for his own benefit which thwart or obstru
 
 <sup>1</sup> Each partner must conduct partnership affairs with the diligence and care that he would normally devote to his own affairs.
 
-<sup>2</sup> He is liable to the other partners for any loss or damage caused through his fault and may not set off against such loss or damage the benefits obtained for the partnership in his other activities.
+<sup>2</sup> He is liable to the other partners for any damage caused through his fault and may not set off against such damage the benefits obtained for the partnership in his other activities.
 
 <sup>3</sup> Managing partners who are remunerated for their management services are liable in accordance with the provisions governing agency.
 
@@ -8035,7 +8071,7 @@ The heirs of a partner must appoint a joint representative for the purpose of th
 
 <sup>3</sup> Where a partner objects to a decision by the liquidators to sell partnership assets at an overall sale price or to their refusal of such a sale or to the manner in which they intend to dispose of immovable property, at his request the court will decide the matter.
 
-<sup>4</sup> The partnership is liable for any loss or damage resulting from torts committed by a liquidator in the exercise of his function.
+<sup>4</sup> The partnership is liable for any damage resulting from torts committed by a liquidator in the exercise of his function.
 
 ### E. Provisional distribution
 
@@ -8077,31 +8113,31 @@ On completion of the liquidation, the liquidators apply to have the partnership�
 
 <sup>2</sup> The partners and their heirs retain the right to inspect the ledgers and other documents.
 
-## Section Six: Time Limits
+## Section Six: Prescription
 
-### A. Object and limitation period
+### A. Object and prescriptive period
 
 #### Art. 591 <a id="art-591"></a>
 
-<sup>1</sup> Claims of partnership creditors against a partner for partnership debts become time-barred five years after the notice of his withdrawal or of the dissolution of the partnership is published in the Swiss Official Gazette of Commerce, unless the debt is by its nature subject to a shorter limitation period.
+<sup>1</sup> Claims of partnership creditors against a partner for partnership debts prescribe five years after the notice of his withdrawal or of the dissolution of the partnership is published in the Swiss Official Gazette of Commerce, unless the debt is by its nature subject to a shorter prescriptive period.
 
-<sup>2</sup> Where the debt does not fall due until after such notice, the limitation period commences on the due date.
+<sup>2</sup> Where the debt does not fall due until after such notice, the prescriptive period commences on the due date.
 
-<sup>3</sup> The time limits do not apply to claims between partners.
+<sup>3</sup> Prescription does not apply to claims between partners.
 
 ### B. Special cases
 
 #### Art. 592 <a id="art-592"></a>
 
-<sup>1</sup> The five-year limitation period may not be invoked against a creditor seeking satisfaction solely from undivided partnership assets.
+<sup>1</sup> The five-year prescriptive period may not be invoked against a creditor seeking satisfaction solely from undivided partnership assets.
 
-<sup>2</sup> Where a partner takes over the partnership’s business with all its assets and liabilities, he may not invoke the five-year limitation period against its creditors. By contrast, for partners who have left the partnership, the five-year limitation period is replaced by the two-year limitation period in accordance with the principles governing assumption of debt; the same applies in the event that a third party takes over the partnership’s business with all its assets and liabilities.
+<sup>2</sup> Where a partner takes over the partnership’s business with all its assets and liabilities, he may not invoke the five-year prescriptive period against its creditors. By contrast, for partners who have left the partnership, the five-year prescriptive period is replaced by the twoyear prescriptive period in accordance with the principles governing assumption of debt; the same applies in the event that a third party takes over the partnership’s business with all its assets and liabilities.
 
 ### C. Interruption
 
 #### Art. 593 <a id="art-593"></a>
 
-An interruption of the limitation period as against an ongoing partnership or another partner does not interrupt the limitation period as against a departing partner.
+An interruption of the prescriptive period as against an ongoing partnership or another partner does not interrupt the prescriptive period as against a departing partner.
 
 ## Title Twenty-Five: The Limited Partnership Section One: Definition and Formation 
 
@@ -8218,7 +8254,7 @@ A limited partner conducting business on behalf of the partnership without stati
 
 Where the partnership has engaged in business prior to being entered in the commercial register, a limited partner is liable to bona fide third parties for obligations resulting from such business as if he were a general partner unless he can prove that the third parties were aware of the limits to his liability.
 
-#### III. …
+#### III. ...
 
 ##### Art. 607[^art_607-1] <a id="art-607"></a>
 
@@ -8314,19 +8350,19 @@ Where the partnership’s assets are insufficient to satisfy the partnership’s
 
 In the event of the bankruptcy of a limited partner, neither the partnership’s creditors nor the partnership itself have preferential rights over his personal creditors.
 
-## Section Four: Dissolution, Liquidation, Time Limits
+## Section Four: Dissolution, Liquidation, Prescription
 
 ### Art. 619 <a id="art-619"></a>
 
-<sup>1</sup> The provisions governing general partnerships also apply to the dissolution and liquidation of limited partnerships and to the limitation periods applicable to claims against the partners.
+<sup>1</sup> The provisions governing general partnerships also apply to the dissolution and liquidation of limited partnerships and to the prescriptive periods applicable to claims against the partners.
 
 <sup>2</sup> Where a limited partner is declared bankrupt or his share in the proceeds of liquidation is attached, the provisions governing partners in general partnerships apply mutatis mutandis. However, the partnership is not dissolved by the death of a limited partner or his being made subject to a general deputyship.[^art_619-1]
 
 [^art_619-1]: Second sentence amended by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001). 
 
-## Title Twenty-Six[^title_twenty_six256_the_company_limited_-1]: The Company Limited by Shares
+## Title Twenty-Six[^title_twenty_six271_the_company_limited_-1]: The Company Limited by Shares
 
-[^title_twenty_six256_the_company_limited_-1]: See also the Final Provisions relating to this Title at the end of this Code.
+[^title_twenty_six271_the_company_limited_-1]: See also the Final Provisions relating to this Title at the end of this Code.
 
 ## Section One: General Provisions
 
@@ -8362,9 +8398,9 @@ The share capital must amount to at least 100,000 francs.
 
 <sup>2</sup> Shares of both types may exist at the same time in a ratio fixed by the articles of association.
 
-<sup>2bis</sup> A company with bearer shares must arrange for an entry to be made in the Commercial Register as to whether it has equity securities listed on a stock exchange or its bearer shares are organised as inter-mediated securities.<sup>262</sup>
+<sup>2bis</sup> A company with bearer shares must arrange for an entry to be made in the Commercial Register as to whether it has equity securities listed on a stock exchange or its bearer shares are organised as inter-mediated securities.<sup>277</sup>
 
-<sup>2ter</sup> If all the equity securities are delisted, the company must within six months either convert the existing bearer shares into registered shares or organise them as intermediated securities.<sup>263</sup>
+<sup>2ter</sup> If all the equity securities are delisted, the company must within six months either convert the existing bearer shares into registered shares or organise them as intermediated securities.<sup>278</sup>
 
 <sup>3</sup> The articles of association may provide that registered shares should or may subsequently be converted into bearer shares or vice versa.
 
@@ -8392,13 +8428,13 @@ The share capital must amount to at least 100,000 francs.
 
 <sup>1</sup> The shares may be issued only at their nominal value or at a price that is higher. This does not apply to the issue of new shares to replace cancelled shares.
 
-2–3 …[^art_624-1]
+2–3 ...[^art_624-1]
 
 [^art_624-1]: Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 Jan 1992 (AS 1992 733; BBl 1983 II 745). 
 
 ### D. Shareholders
 
-#### 262 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279). 263 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+#### 277 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279). 278 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
 
 ##### Art. 625[^art_625-1] <a id="art-625"></a>
 
@@ -8438,11 +8474,12 @@ In order to be binding, provisions on the following matters must be included in 
 - 4. limitation of the company’s duration;
 - 5. contractual penalties for failure to pay up share capital on time;
 - 6. capital increases from authorised capital and contingent capital increases;
-- 7.[^art_627-2] …
+- 7.[^art_627-2] ...
 - 8. restrictions on the transferability of registered shares;
 - 9. the preferential rights of individual share classes, participation certificates, dividend rights certificates and the granting of special privileges;
 - 10. restrictions on the voting rights of shareholders and their rights to appoint representatives;
-- 11. cases not envisaged in law in which the general meeting may make resolutions only by qualified majority; 12. authority to delegate management responsibilities to individual members of the board of directors or to third parties;
+- 11. cases not envisaged in law in which the general meeting may make resolutions only by qualified majority;
+- 12. authority to delegate management responsibilities to individual members of the board of directors or to third parties;
 - 13. the organisation and duties of the external auditors, where these go beyond those prescribed by law;
 - 14.[^art_627-3] the possibility of converting shares issued in a specific form into another form, together with an allocation of resultant costs, where this derogates from the regulations in the Uncertificated Securities Act of 3 October 2008[^art_627-4].
 
@@ -8566,9 +8603,8 @@ Contributions in kind satisfy the contribution requirement only where:
 
 ###### Art. 635[^art_635-1] <a id="art-635"></a>
 
-The founder members draw up a written statutory report in which they give account of:
+The founder members draw up a written statutory report in which they give account of: 1. the nature and condition of contributions in kind or acquisitions in kind and the appropriateness of their valuation;
 
-- 1. the nature and condition of contributions in kind or acquisitions in kind and the appropriateness of their valuation;
 - 2. the existence of debts and whether such debts may be set off;
 - 3. the reasons for and appropriateness of special privileges accorded to founder members or other persons.
 
@@ -8626,7 +8662,7 @@ Branch offices are entered in the commercial register for the place where they a
 
 <sup>3</sup> However, where the law or the articles of association were contravened in the establishment of the company such that the interests of creditors or shareholders were substantially jeopardised or harmed, at the request of those creditors or shareholders the court may order that the company be dissolved.[^art_643-1]
 
-<sup>4</sup> The foregoing right of action becomes time-barred if action is not brought within three months of publication in the Swiss Official Gazette of Commerce.
+<sup>4</sup> The foregoing right of action prescribes if action is not brought within three months of publication in the Swiss Official Gazette of Commerce.
 
 [^art_643-1]: Second sentence repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
@@ -8680,7 +8716,8 @@ Branch offices are entered in the commercial register for the place where they a
 - 4. the type of capital contributions to be made and, in the case of contributions in kind, their nature and value, the name of the contributor and the shares due to him in exchange;
 - 5. in the case of acquisitions in kind, the nature of such assets, the name of the contributor and the consideration provided by the company;
 - 6. the nature and value of special privileges and the names of the beneficiaries;
-- 7. any restriction on the transferability of new registered shares; 8. any restrictions on or cancellation of subscription rights and the allocation of subscription rights that have not been exercised or have been withdrawn;
+- 7. any restriction on the transferability of new registered shares;
+- 8. any restrictions on or cancellation of subscription rights and the allocation of subscription rights that have not been exercised or have been withdrawn;
 - 9. the conditions to be met when exercising contractual subscription rights.
 
 <sup>3</sup> Where the capital increase is not entered in the commercial register within three months, the resolution of the general meeting lapses.
@@ -8731,26 +8768,11 @@ Branch offices are entered in the commercial register for the place where they a
 
 [^art_652-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-###### b. Issue prospectus
+###### b. ...
 
 ###### Art. 652a[^art_652a-1] <a id="art-652a"></a>
 
-<sup>1</sup> Where new shares are publicly offered for subscription, the company publishes an issue prospectus containing information on:
-
-- 1. the content of the existing entry in the commercial register, with the exception of details relating to the persons authorised to represent the company;
-- 2. the existing amount and composition of the share capital, including the number, nominal value and type of shares and the preferential rights attaching to specific share classes;
-- 3. the provisions of the articles of association relating to any au-thorised or contingent capital increase;
-- 4. the number of dividend rights certificates and the nature of the associated rights;
-- 5. the most recent annual accounts and consolidated accounts with audit report and, if more than six months have elapsed since the accounting cut-off date, the interim accounts;
-- 6. the dividends distributed in the last five years or since the company was established;
-- 7. the resolution concerning the issue of new shares.
-
-<sup>2</sup> A public offer is any invitation to subscribe that is not addressed solely to a limited number of persons.
-
-<sup>3</sup> In the case of companies that do not have an auditor, the board of directors must arrange for an audit report to be prepared by a licensed auditor and provide information on the result of the audit in the issue prospectus.[^art_652a-2]
-
-[^art_652a-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
-[^art_652a-2]: Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^art_652a-1]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901). 
 
 ###### c. Subscription right
 
@@ -8855,6 +8877,8 @@ The board of directors draws up a written report in which it gives account of:
 [^art_653-2]: SR 952.0
 [^art_653-3]: Inserted by Annex No I of the FA of 30 Sept. 2011 (Securing Stability in the Financial Sector), in force since 1 March 2012 (AS 2012 811; BBl 2011 4717). 
 
+##### 2. Restrictions
+
 ###### Art. 653a[^art_653a-1] <a id="art-653a"></a>
 
 <sup>1</sup> The nominal amount by which the share capital may be increased in this contingent manner must not exceed one-half of the existing share capital.
@@ -8932,6 +8956,8 @@ The board of directors draws up a written report in which it gives account of:
 
 [^art_653f-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 [^art_653f-2]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+
+###### c. Amendment of the articles of association
 
 ###### Art. 653g[^art_653g-1] <a id="art-653g"></a>
 
@@ -9177,7 +9203,7 @@ Unless the articles of association provide otherwise, the share of the profits a
 
 ##### 1. Remuneration
 
-###### Art. 663b<sup>bis348</sup> <a id="art-663bbis"></a>
+###### Art. 663b<sup>bis362</sup> <a id="art-663bbis"></a>
 
 <sup>1</sup> Companies whose shares are listed on a stock exchange must provide the following additional information in the notes to the balance sheet:
 
@@ -9384,7 +9410,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 <sup>3</sup> The claim for restitution accrues to the company and the shareholder; the latter sues for performance to the company.
 
-<sup>4</sup> The obligation to return such benefits becomes time-barred five years after they were received.
+<sup>4</sup> The obligation to return such benefits prescribes five years after they were received.
 
 [^art_678-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
@@ -9656,10 +9682,12 @@ Where the company proposes a member of its governing bodies or some other associ
 
 <sup>2</sup> Where the depositors’ instructions cannot be obtained in good time, the custodian exercises their voting rights in accordance with their general instructions; in the absence of general instructions, he votes in favour of the motions proposed by the board of directors.
 
-<sup>3</sup> Institutions subject to the Federal Act of 8 November 1934[^art_689d-2] on Banks and Savings Banks and professional asset managers are deemed to be custodians acting as representatives.
+<sup>3</sup> Institutions subject to the Federal Act of 8 November 1934[^art_689d-2] on Banks and Savings Banks and financial institutions in accordance with the Financial Institutions Act of 15 June 2018[^art_689d-3] are deemed to be custodians acting as representatives.[^art_689d-4]
 
 [^art_689d-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 [^art_689d-2]: SR 952.0 
+[^art_689d-3]: SR 954.1
+[^art_689d-4]: Amended by Annex No II 1 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). 
 
 ###### d. Disclosure
 
@@ -9932,7 +9960,9 @@ Voting right take effect as soon as the amount determined by law or the articles
 
 ## Section Three: Organisation of the Company Limited by Shares A. The General Meeting 
 
-### Art. 698 <a id="art-698"></a>
+### I. Powers
+
+#### Art. 698 <a id="art-698"></a>
 
 <sup>1</sup> The supreme governing body of a company limited by shares is the general meeting.
 
@@ -9996,9 +10026,8 @@ Voting right take effect as soon as the amount determined by law or the articles
 
 <sup>1</sup> The board of directors takes the necessary measures to determine voting rights.
 
-<sup>2</sup> It ensures that minutes are kept. These record:
+<sup>2</sup> It ensures that minutes are kept. These record: 1. the number, type, nominal value and class of shares represent- ed by the shareholders, governing officers, independent voting right representatives and custodians acting as representatives;
 
-- 1. the number, type, nominal value and class of shares represent- ed by the shareholders, governing officers, independent voting right representatives and custodians acting as representatives;
 - 2. the resolutions and results of the elections;
 - 3. the requests for information and the answers given in reply;
 - 4. the statements made by shareholders for the record.
@@ -10069,11 +10098,7 @@ The resolution of the general meeting on the conversion of bearer shares into re
 
 ### VII. Challenging resolutions of the general meeting
 
-#### 1. Right of action and grounds[^1_right_of_action_and_grounds-1]
-
-[^1_right_of_action_and_grounds-1]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
-
-##### Art. 706 <a id="art-706"></a>
+#### Art. 706 <a id="art-706"></a>
 
 <sup>1</sup> The board of directors and every shareholder may challenge resolutions of the general meeting which violate the law or the articles of association by bringing action against the company before the court.
 
@@ -10081,9 +10106,10 @@ The resolution of the general meeting on the conversion of bearer shares into re
 
 - 1. remove or restrict the rights of shareholders in breach of the law or the articles of association;
 - 2. remove or restrict the rights of shareholders in an improper manner;
-- 3. give rise to the unequal treatment or disadvantaging of the shareholders in a manner not justified by the company’s objects; 4. transform the company into a non-profit organisation without the consent of all the shareholders.[^art_706-1]
+- 3. give rise to the unequal treatment or disadvantaging of the shareholders in a manner not justified by the company’s objects;
+- 4. transform the company into a non-profit organisation without the consent of all the shareholders.[^art_706-1]
 
-3–4 …[^art_706-2]
+3–4 ...[^art_706-2]
 
 <sup>5</sup> A court judgment that annuls a resolution made by the general meeting is effective for and against all the shareholders.
 
@@ -10117,9 +10143,9 @@ In particular, resolutions of the general meeting are void if they:
 
 [^art_706b-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-## B. The Board of Directors[^b_the_board_of_directors443-1]
+## B. The Board of Directors[^b_the_board_of_directors459-1]
 
-[^b_the_board_of_directors443-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
+[^b_the_board_of_directors459-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
 ### I. In general
 
@@ -10138,7 +10164,7 @@ In particular, resolutions of the general meeting are void if they:
 [^art_707-1]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 [^art_707-2]: Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
-#### 2. …
+#### 2. ...
 
 ##### Art. 708[^art_708-1] <a id="art-708"></a>
 
@@ -10345,7 +10371,7 @@ The board of directors may appoint registered attorneys and other commercial age
 
 #### Art. 722[^art_722-1] <a id="art-722"></a>
 
-The company is liable for any loss or damage caused by unauthorised acts carried out in the exercise of his company function by a person with authority to represent the company or manage its business.
+The company is liable for any damage caused by unauthorised acts carried out in the exercise of his company function by a person with authority to represent the company or manage its business.
 
 [^art_722-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
@@ -10393,9 +10419,9 @@ The company is liable for any loss or damage caused by unauthorised acts carried
 
 <sup>3</sup> Claims for compensation by persons dismissed or suspended are reserved.
 
-## C. [^c_479_the_external_auditors-1] The External Auditors
+## C. [^c_495_the_external_auditors-1] The External Auditors
 
-[^c_479_the_external_auditors-1]: Amended by No I 1 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^c_495_the_external_auditors-1]: Amended by No I 1 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ### I. Audit requirement
 
@@ -10519,8 +10545,7 @@ Companies that are required to have a limited audit must appoint as auditor a li
 
 <sup>2</sup> In addition, it informs the general meeting of any infringements of the law or the articles of association, if:
 
-- 1. these are material; or
-- 2. the board of directors fails to take any appropriate measures on the basis of written notice given by the auditor.
+- 1. these are material; or 2. the board of directors fails to take any appropriate measures on the basis of written notice given by the auditor.
 
 <sup>3</sup> If the company is clearly overindebted and the board of directors fails to notify the court of this, then the auditor will notify the court.
 
@@ -10600,7 +10625,7 @@ If the company is obviously overindebted and the board of directors fails to not
 
 <sup>2</sup> The auditor safeguards the business secrets of the company in its assessments, unless it is required by law to disclose such information. In its reports, in submitting notices and in providing information to the general meeting, it safeguards the business secrets of the company.
 
-#### 4. Documentation and safekeeping of documents
+#### 4. Documentation and safekeeping of
 
 ##### Art. 730c <a id="art-730c"></a>
 
@@ -10628,9 +10653,9 @@ If the company is obviously overindebted and the board of directors fails to not
 
 <sup>3</sup> The general meeting may appoint experts to audit the management or individual aspects thereof.
 
-## D.[^d_483_defects_in_the_organisation_of_the-1] Defects in the Organisation of the Company
+## D.[^d_499_defects_in_the_organisation_of_the-1] Defects in the Organisation of the Company
 
-[^d_483_defects_in_the_organisation_of_the-1]: Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^d_499_defects_in_the_organisation_of_the-1]: Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ### Art. 731b <a id="art-731b"></a>
 
@@ -10808,7 +10833,7 @@ The dissolved company enters into liquidation, with the exception of cases invol
 
 <sup>5</sup> Where the liquidation lasts for an extended period, they must draw up interim balance sheets every year.
 
-<sup>6</sup> The company is liable for any loss or damage resulting from unauthorised acts by a liquidator in the exercise of his duties.
+<sup>6</sup> The company is liable for any damage resulting from unauthorised acts by a liquidator in the exercise of his duties.
 
 ##### 3. Protection of creditors
 
@@ -10849,7 +10874,7 @@ On completion of the liquidation process, the liquidators apply to the commercia
 
 ### C. Dissolution without liquidation
 
-#### I. …
+#### I. ...
 
 ##### Art. 748─750[^art_748-1] <a id="art-748"></a>
 
@@ -10869,21 +10894,19 @@ On completion of the liquidation process, the liquidators apply to the commercia
 
 ### A. Liability
 
-#### I. For the issue prospectus
+#### I. ...
 
 ##### Art. 752[^art_752-1] <a id="art-752"></a>
 
-Where information that is inaccurate, misleading or in breach of statutory requirements is given in issue prospectuses or similar statements disseminated when the company is established or on the issue of shares, bonds or other securities, any person involved whether wilfully or through negligence is liable to the acquirers of such securities for the resultant losses.
-
-[^art_752-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
+[^art_752-1]: Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901). 
 
 #### II. Founder members’ liability
 
 ##### Art. 753[^art_753-1] <a id="art-753"></a>
 
-Founder members, members of the board of directors and all persons involved in establishing the company are liable both to the company and to the individual shareholders and creditors for the losses arising where they 1. wilfully or negligently conceal, disguise or give inaccurate or misleading information on contributions in kind, acquisitions in kind or the granting of special privileges to shareholders or other persons in the articles of association, the statutory report or a capital increase report or otherwise act unlawfully in approving such a measure;
+Founder members, members of the board of directors and all persons involved in establishing the company are liable both to the company and to the individual shareholders and creditors for the losses arising where they
 
-- 2. wilfully or negligently induce the entry of the company in the commercial register on the basis of a certificate or deed containing inaccurate information;
+- 1. wilfully or negligently conceal, disguise or give inaccurate or misleading information on contributions in kind, acquisitions in kind or the granting of special privileges to shareholders or other persons in the articles of association, the statutory report or a capital increase report or otherwise act unlawfully in approving such a measure; 2. wilfully or negligently induce the entry of the company in the commercial register on the basis of a certificate or deed containing inaccurate information;
 - 3. knowingly contribute to the acceptance of subscriptions from insolvent persons.
 
 [^art_753-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
@@ -10945,7 +10968,7 @@ All persons engaged in auditing the annual and consolidated accounts, the compan
 
 [^art_758-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-### C. Joint and several liability
+### C. Joint and several liability and recourse
 
 #### Art. 759[^art_759-1] <a id="art-759"></a>
 
@@ -10957,15 +10980,17 @@ All persons engaged in auditing the annual and consolidated accounts, the compan
 
 [^art_759-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-### D. Time limits
+#### Prescription
 
-#### Art. 760 <a id="art-760"></a>
+##### Art. 760[^art_760-1] <a id="art-760"></a>
 
-<sup>1</sup> The claim for damages against any person held liable pursuant to the provisions above becomes time-barred five years after the date on which the injured party learned of the losses and of the person liable for it but in any event ten years after the date of the act which caused the losses.
+<sup>1</sup> The claim for damages against any person held liable pursuant to the above provisions prescribes five years after the date on which the person suffering damage learned of the damage and of the person liable for it but in any event ten years after the date on which the harmful conduct took place or ceased.
 
-<sup>2</sup> Where the action stems from a criminal act for which criminal law provides for a longer time limit, the latter also applies to the civil claim.
+<sup>2</sup> If the person liable has committed a criminal offence through his or her harmful conduct, then the right to damages or satisfaction prescribes at the earliest when the right to prosecute the offence becomes time-barred. If the right to prosecute is no longer liable to become time-barred because a first instance criminal judgment has been issued, the right to claim damages or satisfaction prescribes at the earliest three years after notice of the judgment is given.
 
-#### Art. 761[^art_761-1] <a id="art-761"></a>
+[^art_760-1]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
+
+##### Art. 761[^art_761-1] <a id="art-761"></a>
 
 [^art_761-1]: Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan 2001 (AS 2000 2355; BBl 1999 2829). 
 
@@ -11072,9 +11097,9 @@ Resolutions of the general meeting concerning modification of the partnership’
 
 <sup>2</sup> Where one of two or more partners with unlimited liability exercises his right to resign, unless the articles of association provide otherwise the partnership is continued by the others.
 
-## Title Twenty-Eight:[^title_twenty_eight_521_the_limited_liabi-1] The Limited Liability Company
+## Title Twenty-Eight:[^title_twenty_eight_538_the_limited_liabi-1] The Limited Liability Company
 
-[^title_twenty_eight_521_the_limited_liabi-1]: Amended by No I 2 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^title_twenty_eight_538_the_limited_liabi-1]: Amended by No I 2 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 ## Section One: General Provisions
 
@@ -11626,8 +11651,8 @@ The relevant provisions of the law on companies limited by shares apply to the r
 - 5. to approve the annual accounts and the resolution on the allocation of the balance sheet profit, and in particular to set the dividend and the shares of profits paid to managing directors;
 - 6. to determine the fees paid to managing directors;
 - 7. to discharge the managing directors;
-- 8. to consent to the assignment of capital contributions or to recognise company members as having the right to vote; 9. to consent to the creation of a charge over capital contributions where the articles of association so provide;
-- 10. to pass resolutions on the exercise under the articles of association of rights of first option, pre-emption or purchase;
+- 8. to consent to the assignment of capital contributions or to recognise company members as having the right to vote;
+- 9. to consent to the creation of a charge over capital contributions where the articles of association so provide; 10. to pass resolutions on the exercise under the articles of association of rights of first option, pre-emption or purchase;
 - 11. to authorise the managing director to acquire the company's own capital contributions for the company or to approve such an acquisition;
 - 12. to issue detailed regulations on obligations to make additional material contributions where the articles of association make reference to such regulations;
 - 13. to consent to the activities of the managing directors or company members that are contrary to the duty of loyalty or the prohibition of competition, where the articles of association waive the requirement of the consent of all company members;
@@ -11877,11 +11902,7 @@ The relevant provisions on companies limited by shares apply to defects in the o
 
 ## Section Four: Dissolution and Resignation
 
-### A. Dissolution
-
-#### I. Grounds
-
-##### Art. 821 <a id="art-821"></a>
+### Art. 821 <a id="art-821"></a>
 
 <sup>1</sup> A limited liability company must be dissolved:
 
@@ -11894,9 +11915,9 @@ The relevant provisions on companies limited by shares apply to defects in the o
 
 <sup>3</sup> Any company member may request the court to dissolve the company for good cause. Instead of dissolution, the court may opt for an alternative solution that is appropriate and reasonable for the persons concerned, such as the payment of a financial settlement to the company member requesting dissolution commensurate with the true value of his capital contribution.
 
-#### II. Consequences
+### II. Consequences
 
-##### Art. 821a <a id="art-821a"></a>
+#### Art. 821a <a id="art-821a"></a>
 
 <sup>1</sup> The relevant provisions on companies limited by shares apply to the consequences of dissolution.
 
@@ -12279,7 +12300,7 @@ The rights of members to participate in the affairs of the cooperative, in parti
 
 #### III. Rights to share the net profit
 
-##### 1. …
+##### 1. ...
 
 ###### Art. 858[^art_858-1] <a id="art-858"></a>
 
@@ -12325,7 +12346,7 @@ The rights of members to participate in the affairs of the cooperative, in parti
 
 <sup>1</sup> The articles of association may also provide for allocations to establish and finance other funds, in particular funds dedicated to the welfare of employees of the company and related workers and for members of the cooperative.
 
-2–4 …[^art_862-1]
+2–4 ...[^art_862-1]
 
 [^art_862-1]: Repealed by No I let. b of the FA of 21 March 1958, with effect from 1 July 1958 (AS 1958 379; BBl 1956 II 825). 
 
@@ -12351,7 +12372,7 @@ The rights of members to participate in the affairs of the cooperative, in parti
 
 <sup>3</sup> Even where the articles of association make no such provision, the cooperative remains entitled to defer the repayment for up to three years where it would cause the society considerable losses or jeopardise its continued existence. Any entitlement of the cooperative to a severance penalty paid by the departing member is unaffected by this provision.
 
-<sup>4</sup> The claims of the departing member or his heirs become time-barred three years after the time at which the settlement becomes payable by the cooperative.
+<sup>4</sup> The claims of the departing member or his heirs prescribe three years after the time at which the settlement becomes payable by the cooperative.
 
 ##### 2. By law
 
@@ -12383,7 +12404,7 @@ The members are obliged to safeguard the interests of the cooperative loyally an
 
 #### III. Liability
 
-##### 1. Of the cooperative
+##### 1. Of the
 
 ###### Art. 868 <a id="art-868"></a>
 
@@ -12484,13 +12505,15 @@ Any provisions made in the articles of association which limit liability to a sp
 
 <sup>3</sup> Licensed insurance cooperatives are exempt from the duty to notify their members for entry in the commercial registrar.
 
-###### k. Limitation periods for liability
+###### k. Prescriptive periods for liability
 
 ###### Art. 878 <a id="art-878"></a>
 
 <sup>1</sup> Creditors’ claims in respect of the personal liability of individual members may be brought by any creditor at any time up to one year after completion of insolvency proceedings, unless the law provides for their extinction at an earlier juncture.
 
-<sup>2</sup> The members’ right of recourse against each other likewise becomes time-barred one year after the date of the payment to which the claim relates.
+<sup>2</sup> The members’ right of recourse against each other likewise prescribes three years after the date of the payment to which the claim relates.[^art_878-1]
+
+[^art_878-1]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ## Section Five: Organisation of the Cooperative
 
@@ -12605,9 +12628,7 @@ Every member has one vote at the general assembly of members or in the ballot.
 
 <sup>3</sup> In such cases, departure may not be made conditional on payment of a severance penalty.
 
-#### VIII. Dismissal of the directors and the auditor[^viii_dismissal_of_the_directors_and_the_-1]
-
-[^viii_dismissal_of_the_directors_and_the_-1]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+#### VIII. Dismissal of the directors and the audi-
 
 ##### Art. 890 <a id="art-890"></a>
 
@@ -12663,7 +12684,7 @@ Every member has one vote at the general assembly of members or in the ballot.
 
 <sup>2</sup> Where a legal entity or commercial company holds a participation in the cooperative, it is not eligible as such to serve as a member of the board of directors; however, its representative may be elected in its stead.
 
-###### 2….
+##### 2....
 
 ###### Art. 895[^art_895-1] <a id="art-895"></a>
 
@@ -12854,13 +12875,13 @@ Where the company is dissolved for reasons other than insolvency, the board of d
 
 <sup>5</sup> Unless the articles of association provide otherwise, the general assembly of members decides on this matter.
 
-### D. …
+### D. ...
 
 #### Art. 914[^art_914-1] <a id="art-914"></a>
 
 [^art_914-1]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337). 
 
-### E. Takeover by a public sector corporation
+### E. Takeover by a public sector
 
 #### Art. 915 <a id="art-915"></a>
 
@@ -12888,7 +12909,7 @@ All persons engaged in the administration, business management or auditing or li
 
 <sup>2</sup> Claims for compensation for losses suffered by the members and the creditors only indirectly through harm done to the cooperative must be brought in accordance with the provisions governing companies limited by shares.
 
-### C. Joint and several liability
+### C. Joint and several liability and recourse
 
 #### Art. 918 <a id="art-918"></a>
 
@@ -12896,13 +12917,15 @@ All persons engaged in the administration, business management or auditing or li
 
 <sup>2</sup> The right of recourse among several defendants is determined by the court with due regard to the degree of fault.
 
-### D. Time limits
+### D. Prescription
 
-#### Art. 919 <a id="art-919"></a>
+#### Art. 919[^art_919-1] <a id="art-919"></a>
 
-<sup>1</sup> The claim for damages against any person held liable under the above provisions becomes time-barred five years after the date on which the injured party learned of the loss and of the person liable for it but in any event ten years after the date of the action which caused the loss.
+<sup>1</sup> The claim for damages against any person held liable under the above provisions prescribes five years after the date on which the person suffering damage learned of the damage and of the person liable for it but in any event ten years after the date on which the harmful conduct took place or ceased.
 
-<sup>2</sup> Where the action stems from a criminal act for which criminal law envisages a longer time limit, the latter also applies to the civil claim.
+<sup>2</sup> If the person liable has committed a criminal offence through his or her harmful conduct, then the right to damages or satisfaction prescribes at the earliest when the right to prosecute the offence becomes time-barred. If the right to prosecute is no longer liable to become time-barred because a first instance criminal judgment has been issued, the right to claim damages or satisfaction prescribes at the earliest three years after notice of the judgment is given.
+
+[^art_919-1]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235). 
 
 ### E. Liability in credit and insurance cooperatives
 
@@ -12963,9 +12986,9 @@ Accession to a cooperative union may not bring with it any obligations for the m
 [^art_926-1]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 [^art_926-2]: First sentence Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
-## Division Four:[^division_four_566_the_commercial_registe-1] The Commercial Register, Business
+## Division Four:[^division_four_585_the_commercial_registe-1] The Commercial Register, Business
 
-[^division_four_566_the_commercial_registe-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of Title XXIV–XXXIII, at the end of this Code. 
+[^division_four_585_the_commercial_registe-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of Title XXIV–XXXIII, at the end of this Code. 
 
 ## Names and Commercial Accounting Title Thirty: The Commercial Register 
 
@@ -13196,11 +13219,7 @@ The registrar must hold the interested parties to their obligations to notify fa
 
 #### IX. Failure to comply with provisions
 
-##### 1. Liability for losses[^1_liability_for_losses-1]
-
-[^1_liability_for_losses-1]: Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
-
-###### Art. 942 <a id="art-942"></a>
+##### Art. 942 <a id="art-942"></a>
 
 Any person obliged to notify a fact for entry in the commercial register who wilfully or negligently fails to do so is liable for the resultant losses.
 
@@ -13211,6 +13230,34 @@ Any person obliged to notify a fact for entry in the commercial register who wil
 <sup>1</sup> Where by law a person shares a duty to notify a fact for entry in the commercial register, the registry authority of its own accord penalises any failure to do so by imposing administrative fines in amounts ranging from 10 to 500 francs.
 
 <sup>2</sup> The same fines are imposed on the directors of a company limited by shares who fail to comply with a call to submit the profit and loss account and balance sheet to the commercial registry.
+
+## Articles from the revised Title Thirty that are already in force 
+
+### C. Central databases
+
+#### Art. 928b[^art_928b-1] <a id="art-928b"></a>
+
+<sup>1</sup> The Federal Supervisory Authority operates the central databases on the legal entities and persons recorded in the cantonal registers. The central databases allow the registered legal entities and persons to be found, and their data to be linked and differentiated.
+
+<sup>2</sup> The Federal Supervisory Authority is responsible for compiling the data for the central database on legal entities. It shall make the public data on legal entities available online free of charge for individual queries.
+
+<sup>3</sup> The commercial registers are responsible for compiling the data for the central database on persons.
+
+<sup>4</sup> The Confederation is responsible for the security of the information systems and the legality of the data processing.
+
+[^art_928b-1]: Inserted by No I of the FA of 17 March 2017 (Commercial Register Law), in force since 1 April 2020 (AS 2020 957; BBl 2015 3617). 
+
+### D. OASI number and personal number
+
+#### Art. 928c[^art_928c-1] <a id="art-928c"></a>
+
+<sup>1</sup> The commercial register authorities shall use the OASI number systematically to identify natural persons.
+
+<sup>2</sup> They shall only disclose the OASI number to other authorities and institutions that require the number to carry out their statutory duties in connection with the commercial register and that are entitled to make systematic use of the number.
+
+<sup>3</sup> Natural persons recorded in the central database for persons shall also be allocated a non-descriptive personal number.
+
+[^art_928c-1]: Inserted by No I of the FA of 17 March 2017 (Commercial Register Law), in force since 1 April 2020 (AS 2020 957; BBl 2015 3617). 
 
 ## Title Thirty-One: Business Names
 
@@ -13335,9 +13382,9 @@ The registration of a business name does not relieve the persons entitled to use
 
 <sup>2</sup> A party whose interests are injured by the unauthorised use of a business name may apply for an injunction banning further abuse of the business name and sue for damages if the unauthorised user is at fault.
 
-## Title Thirty-Two:[^title_thirty_two_599-1]
+## Title Thirty-Two:[^title_thirty_two_620-1]
 
-[^title_thirty_two_599-1]: Amended by No I 2 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since 1 Jan 2013 (AS 2012 6679; BBl 2008 1589). See also the Transitional Provision to this Amendment, at the end of this Code. 
+[^title_thirty_two_620-1]: Amended by No I 2 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since 1 Jan 2013 (AS 2012 6679; BBl 2008 1589). See also the Transitional Provision to this Amendment, at the end of this Code. 
 
 ## Commercial Accounting and Financial Reporting Section One: General Provisions 
 
@@ -13446,8 +13493,9 @@ The registration of a business name does not relieve the persons entitled to use
 
 #### Art. 958e <a id="art-958e"></a>
 
-<sup>1</sup> Following their approval by the competent management body, the annual accounts and consolidated accounts together with the audit reports must either be published in the Swiss Official Gazette of Commerce or sent as an official copy to any person who requests the same within one year of their approval at his or her expense where the undertaking: 1. has outstanding debentures; or
+<sup>1</sup> Following their approval by the competent management body, the annual accounts and consolidated accounts together with the audit reports must either be published in the Swiss Official Gazette of Commerce or sent as an official copy to any person who requests the same within one year of their approval at his or her expense where the undertaking:
 
+- 1. has outstanding debentures; or
 - 2. has equity securities listed on a stock market.
 
 <sup>2</sup> Other undertakings must allow creditors who prove a legitimate interest to inspect the annual report and the audit reports. In the event of a dispute, the court decides.
@@ -13514,7 +13562,8 @@ The registration of a business name does not relieve the persons entitled to use
 - c. provisions and similar items required by law;
 - 3. shareholders’ equity: a. basic, shareholder or foundation capital, if applicable separately according to participation classes,
 - b. statutory capital reserves,
-- c. statutory retained earnings, d. voluntary retained earnings or accumulated losses as negative items,
+- c. statutory retained earnings,
+- d. voluntary retained earnings or accumulated losses as negative items,
 - e. own capital shares as negative items.
 
 <sup>3</sup> Other items must be shown individually on the balance sheet or in the notes to the accounts, provided this is essential so that third parties can assess the asset or financing position or is customary as a result of the activity of the company.
@@ -13546,8 +13595,7 @@ The registration of a business name does not relieve the persons entitled to use
 - 1. net proceeds from sales of goods and services;
 - 2. acquisition or manufacturing costs of goods and services sold;
 - 3. administrative costs and distribution costs;
-- 4. financial costs and financial income;
-- 5. non-operational costs and non-operational income;
+- 4. financial costs and financial income; 5. non-operational costs and non-operational income;
 - 6. extraordinary, non-recurring or prior-period costs and income;
 - 7. direct taxes;
 - 8. annual profit or annual loss.
@@ -13573,7 +13621,8 @@ The registration of a business name does not relieve the persons entitled to use
 - 2. a declaration as to whether the number of full-time positions on annual average is no more than 10, 50 or 250;
 - 3. the business name, legal form and registered office of undertakings in which direct or substantial indirect shareholdings are held, stating the share of the capital and votes held;
 - 4. the number of its own shares that the undertaking itself holds and that are held by undertakings in which it has shareholdings;
-- 5. acquisitions and sales of its own shares and the terms on which they were acquired or sold; 6. the residual amount of the liabilities from sale-like leasing transactions and other leasing obligations, unless these expire or may be terminated within twelve months of the balance sheet date expiry or be terminated may;
+- 5. acquisitions and sales of its own shares and the terms on which they were acquired or sold;
+- 6. the residual amount of the liabilities from sale-like leasing transactions and other leasing obligations, unless these expire or may be terminated within twelve months of the balance sheet date expiry or be terminated may;
 - 7. liabilities vis-à-vis pension schemes;
 - 8. the total amount of collateral for third party liabilities;
 - 9. the total amount of assets used to secure own liabilities and assets under reservation of ownership;
@@ -13599,11 +13648,7 @@ The registration of a business name does not relieve the persons entitled to use
 
 <sup>3</sup> If there are specific indications that assets have been overvalued or that provisions are too low, the values must be reviewed and adjusted if necessary.
 
-#### II. Assets
-
-##### 1. In general
-
-###### Art. 960a <a id="art-960a"></a>
+##### Art. 960a <a id="art-960a"></a>
 
 <sup>1</sup> When first recorded, assets must be valued no higher than their acquisition or manufacturing costs.
 
@@ -13674,8 +13719,7 @@ Undertakings that are required by law to have an ordinary audit must:
 
 The notes to the annual accounts must also contain the following information:
 
-- 1. long-term interest-bearing liabilities, arranged according to due date within one to five years or after five years;
-- 2. on the fees paid to the auditor, with separate items for audit services and other services.
+- 1. long-term interest-bearing liabilities, arranged according to due date within one to five years or after five years; 2. on the fees paid to the auditor, with separate items for audit services and other services.
 
 ### C. Cash flow statement
 
@@ -13776,7 +13820,8 @@ The cash flow statement presents separately changes in cash and cash equivalents
 - a. a balance sheet total of 20 million francs,
 - b. sales revenue of 40 million francs,
 - c. 250 full-time positions on annual average;
-- 2. is controlled by an undertaking whose consolidated accounts have been prepared and audited in accordance with Swiss or equivalent foreign regulations; or 3. it has delegated the duty to prepare consolidated accounts to a controlled undertaking in accordance with Article 963 paragraph 4.
+- 2. is controlled by an undertaking whose consolidated accounts have been prepared and audited in accordance with Swiss or equivalent foreign regulations; or
+- 3. it has delegated the duty to prepare consolidated accounts to a controlled undertaking in accordance with Article 963 paragraph 4.
 
 <sup>2</sup> Consolidated accounts must nonetheless be prepared where:
 
@@ -13811,9 +13856,9 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 [^art_964-1]: Repealed by No I of the FA of 22 Dec 1999, with effect from 1 June 2002 (AS 2002 949; BBl 1999 5149). 
 
-## Division Five:[^division_five_602_negotiable_securities-1] Negotiable Securities
+## Division Five:[^division_five_623_negotiable_securities-1] Negotiable Securities
 
-[^division_five_602_negotiable_securities-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to Title XXIV-XXXIII, at the end of this Code. 
+[^division_five_623_negotiable_securities-1]: Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to Title XXIV-XXXIII, at the end of this Code. 
 
 ## Title Thirty-Three: Registered Securities, Bearer Securities and Instruments to Order Section One: General Provisions 
 
@@ -13989,7 +14034,7 @@ Where the obligor under the registered security has reserved the right to render
 
 <sup>1</sup> Against a claim deriving from a bearer coupon, the obligor may not plead the defence that the debt principal has been redeemed.
 
-<sup>2</sup> However, when redeeming the debt principal, the obligor is entitled to retain an amount corresponding to the interest payable on coupons falling due in the future which are not handed in with the debt instruments until the limitation periods applicable to such coupons have expired, unless the coupons not handed in have been cancelled or the amount thereof has been secured.
+<sup>2</sup> However, when redeeming the debt principal, the obligor is entitled to retain an amount corresponding to the interest payable on coupons falling due in the future which are not handed in with the debt instruments until the prescriptive periods applicable to such coupons have expired, unless the coupons not handed in have been cancelled or the amount thereof has been secured.
 
 ### C. Cancellation
 
@@ -14202,7 +14247,7 @@ Where a bill of exchange that was incomplete when it was negotiated is completed
 
 ### 4. Effects
 
-#### a. Transfer function
+#### a. Transfer
 
 ##### Art. 1004 <a id="art-1004"></a>
 
@@ -14696,7 +14741,7 @@ Where recourse is had following a partial acceptance, the party paying the unacc
 
 ##### Art. 1052 <a id="art-1052"></a>
 
-<sup>1</sup> To the extent that the drawer of a bill of exchange and the acceptor are unjustly enriched to the detriment of the holder, they remain obliged to the holder even where their bill liability has become timebarred or extinguished on account of failure to take the actions required by law to sustain the entitlement under the bill of exchange.
+<sup>1</sup> To the extent that the drawer of a bill of exchange and the acceptor are unjustly enriched to the detriment of the holder, they remain obliged to the holder even where their bill liability has prescribed or extinguished on account of failure to take the actions required by law to sustain the entitlement under the bill of exchange.
 
 <sup>2</sup> The claim for unjust enrichment also exists against the drawee, the domiciliate and the person or company for whose account the drawer issued the bill.
 
@@ -14857,17 +14902,17 @@ Where the holder refuses payment for honour, he forfeits his right of recourse a
 
 Where the text of a bill of exchange is amended, those persons who append their signature to the bill after such amendment are liable in accordance with the amended text. Those who signed earlier are liable in accordance with the original text.
 
-## XII. Time Limits
+## XII. Prescription
 
-### 1. Limitation periods
+### 1. Prescriptive periods
 
 #### Art. 1069 <a id="art-1069"></a>
 
-<sup>1</sup> The claims against the acceptor under the bill of exchange become time-barred three years after the maturity date.
+<sup>1</sup> The claims against the acceptor under the bill of exchange prescribe three years after the maturity date.
 
-<sup>2</sup> The claims of the holder against the endorser and against the drawer become time-barred one year after the date on which timely protest was made or, where the bill bears the comment “No protest”, one year after the maturity date.
+<sup>2</sup> The claims of the holder against the endorser and against the drawer prescribe one year after the date on which timely protest was made or, where the bill bears the comment “No protest”, one year after the maturity date.
 
-<sup>3</sup> The claims of one endorser against other endorsers and against the drawer become time-barred six months after the date on which the bill of exchange was honoured by the endorser or the claim based on the bill was asserted against him.
+<sup>3</sup> The claims of one endorser against other endorsers and against the drawer prescribe six months after the date on which the bill of ex-change was honoured by the endorser or the claim based on the bill was asserted against him.
 
 ### 2. Interruption
 
@@ -14875,15 +14920,15 @@ Where the text of a bill of exchange is amended, those persons who append their 
 
 ##### Art. 1070 <a id="art-1070"></a>
 
-The limitation period is interrupted by commencement of action on the bill, submission of an application for debt enforcement proceedings, service of a third party notice or petition in insolvency.
+The prescriptive period is interrupted by commencement of action on the bill, submission of an application for debt enforcement proceedings, service of a third party notice or petition in insolvency.
 
 #### b. Effects
 
 ##### Art. 1071 <a id="art-1071"></a>
 
-<sup>1</sup> The interruption of the limitation period is effective only against the party in regard to whom the fact causing the interruption occurred.
+<sup>1</sup> The interruption of the prescriptive period is effective only against the party in regard to whom the fact causing the interruption occurred.
 
-<sup>2</sup> On interruption of the limitation period, a new limitation period of the same duration commences.
+<sup>2</sup> On interruption of the prescriptive period, a new prescriptive period of the same duration commences.
 
 ## XIII. Cancellation
 
@@ -14927,7 +14972,7 @@ Where the court is satisfied that the applicant was in possession of the bill of
 
 <sup>1</sup> The time limit for presentation must be at least three months and no more than one year.
 
-<sup>2</sup> However, the court is not bound by the minimum duration of three months if, in the case of overdue bills, the statutory limitation period would expire before three months have elapsed.
+<sup>2</sup> However, the court is not bound by the minimum duration of three months if, in the case of overdue bills, the statutory prescriptive period would expire before three months have elapsed.
 
 <sup>3</sup> The time limit for overdue bills commences on the date of the first public notice, and the time limit for bills that are not overdue commences on the maturity date.
 
@@ -15117,7 +15162,7 @@ A promissory note contains:
 
 #### Art. 1098 <a id="art-1098"></a>
 
-<sup>1</sup> The provisions governing the following aspects of bills of exchange also apply to promissory notes, unless they run counter to the essential nature of the latter: endorsement (Art. 1001–1010); maturity (Art. 1023–1027); payment (Art. 1028–1032); recourse for non-payment (Art. 1033–1047, 1049–1051); payment for honour (Art. 1054, 1058–1062); copies (Art. 1066 and 1067); amendments (Art. 1068); time limits (Art. 1069–1071); annulment (Art. 1072–1080); public holidays, computation of time limits, exclusion of days of respite, place for actions in connection with bills of exchange, and signatures (Art. 1081–1085).
+<sup>1</sup> The provisions governing the following aspects of bills of exchange also apply to promissory notes, unless they run counter to the essential nature of the latter: endorsement (Art. 1001–1010); maturity (Art. 1023–1027); payment (Art. 1028–1032); recourse for non-payment (Art. 1033–1047, 1049–1051); payment for honour (Art. 1054, 1058–1062); copies (Art. 1066 and 1067); amendments (Art. 1068); prescription (Art. 1069–1071); annulment (Art. 1072–1080); public holidays, computation of time limits, exclusion of days of respite, place for actions in connection with bills of exchange, and signatures (Art. 1081–1085).
 
 <sup>2</sup> Further, promissory notes are subject to the provisions governing bills of exchange in relation to bills domiciled with a third party or at a place other than the drawee’s domicile (Art. 994 and 1017), the inter-est rate comment (Art. 995), discrepancies in the specification of the amount (Art. 996), the consequences of invalid signatures (Art. 997) or of signatures by persons lacking power of representation or exceeding such power (Art. 998), and blank bills (Art. 1000).
 
@@ -15407,8 +15452,7 @@ Further, the bearer of an account-payee-only cheque has a right of recourse wher
 The bearer may have recourse against the endorser, the drawer and the other parties liable for the cheque if it is not honoured on timely presentation and such refusal of payment has been established:
 
 - 1. by public deed (protest), or
-- 2. by means of a written and dated declaration made by the drawee on the cheque, including the date of presentation, or
-- 3. by means of a written and dated declaration made by a clearing house to the effect that the cheque was delivered in good time and not paid.
+- 2. by means of a written and dated declaration made by the drawee on the cheque, including the date of presentation, or 3. by means of a written and dated declaration made by a clearing house to the effect that the cheque was delivered in good time and not paid.
 
 ### 2. Protest, time limits
 
@@ -15455,13 +15499,13 @@ The losses arising from payment of a forged or falsified cheque are borne by the
 
 Cheques may be issued in several identical duplicates if they are not made out to the bearer and are payable in a country other than the country of issue or in an overseas territory belonging to the country of issue, or vice versa, or are both issued and payable in an overseas territory, or are issued in one overseas territory and payable in a different overseas territory belonging to the same country. Such duplicates must be given serial numbers within the text on the instrument; otherwise, each duplicate counts as a separate cheque.
 
-## IX. Time Limits
+## IX. Prescription
 
 ### Art. 1134 <a id="art-1134"></a>
 
-<sup>1</sup> The bearer’s rights of recourse against the endorser, the drawer and the other parties liable become time-barred six months after the time limit for presentation expires.
+<sup>1</sup> The bearer’s rights of recourse against the endorser, the drawer and the other parties liable prescribe six months after the time limit for presentation expires.
 
-<sup>2</sup> The rights of recourse of one liable party against another become time-barred six months after the date on which the cheque was honoured by such party or the claim based on the cheque was asserted against him.
+<sup>2</sup> The rights of recourse of one liable party against another prescribe six months after the date on which the cheque was honoured by such party or the claim based on the cheque was asserted against him.
 
 ## X. General Provisions
 
@@ -15566,8 +15610,9 @@ A claim for unjust enrichment against the drawee or the domiciliate is determine
 - 15. Article 1053 on devolution of cover;
 - 16. Article 1064 on the relationship between duplicates;
 - 17. Article 1068 on amendments;
-- 18. Articles 1070 and 1071 on interruption of limitation periods;
-- 19. Articles 1072–1078 and 1079 paragraph 1 on cancellation; 20. Articles 1083–1085 on exclusion of days of respite, the place for actions in connection with bills of exchange and signatures by hand;
+- 18. Articles 1070 and 1071 on interruption of prescriptive periods;
+- 19. Articles 1072–1078 and 1079 paragraph 1 on cancellation;
+- 20. Articles 1083–1085 on exclusion of days of respite, the place for actions in connection with bills of exchange and signatures by hand;
 - 21. Articles 1086, 1088 and 1089 on applicable jurisdiction with regard to capacity to incur liability as a party to bills, actions to exercise and safeguard rights under bills of exchange and exercise of the right of recourse.
 
 <sup>2</sup> None of the provisions relating to acceptance of bills of exchange laid down in these Articles is applicable.
@@ -15689,19 +15734,15 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>2</sup> Bills and certificates issued by warehouse keepers without the legally required approval from the competent authority are recognised as negotiable securities provided they satisfy the statutory formal requirements. The issuer is liable to an administrative fine of up to 1,000 francs to be imposed by the competent cantonal authority.
 
-## Title Thirty-Four: Bonds Section One: Obligation to publish a Prospectus when issuing Bonds 
+## Title Thirty-Four: Bonds Section One: ... 
 
-### Art. 1156 <a id="art-1156"></a>
+### Art. 1156[^art_1156-1] <a id="art-1156"></a>
 
-<sup>1</sup> Bonds may be offered for public subscription or sale on the stock exchange only on the basis of a prospectus.
+[^art_1156-1]: Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901). 
 
-<sup>2</sup> The provisions governing prospectuses for issues of new shares apply mutatis mutandis; in addition, the prospectus must provide more detailed information on the bonds and in particular on the interest and redemption conditions, the special collateral posted for the bonds and, where applicable, representation of the bond creditors.
+## Section Two:[^section_two_641_community_of_bond_credit-1] Community of Bond Creditors
 
-<sup>3</sup> In the event that bonds are issued without a prospectus that complies with these provisions or that the prospectus contains inaccurate information or information that fails to satisfy the statutory requirements, all persons involved in such non-compliance, whether intentionally or negligently, are jointly and severally liable for the damage arising.
-
-## Section Two:[^section_two_619_community_of_bond_credit-1] Community of Bond Creditors
-
-[^section_two_619_community_of_bond_credit-1]: Amended by No I of the FA of 1. April 1949, in force since 1 Jan 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code. 
+[^section_two_641_community_of_bond_credit-1]: Amended by No I of the FA of 1. April 1949, in force since 1 Jan 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code. 
 
 ### A. Requirements
 
@@ -15747,7 +15788,7 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>3</sup> The representative must be invited to such meetings and is entitled to receive the background documentation to be discussed at such meetings in good time.
 
-##### 3. In the case of bonds secured by pledge
+##### 3. In the case of bonds secured by a charge
 
 ###### Art. 1161 <a id="art-1161"></a>
 
@@ -15814,7 +15855,7 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>2</sup> Such stay is not a suspension of payments within the meaning of the Debt Collection and Bankruptcy Act of 11 April 1889[^art_1166-1]; the creditors may not apply for the commencement of insolvency proceedings without prior debt enforcement.
 
-<sup>3</sup> For the duration of the stay, such limitation and forfeiture periods as can be interrupted by debt enforcement are suspended for the due claims of the bond creditors.
+<sup>3</sup> For the duration of the stay, such prescriptive and forfeiture periods as can be interrupted by debt enforcement are suspended for the due claims of the bond creditors.
 
 <sup>4</sup> Where the borrower abuses the right to obtain a stay of enforcement, at the request of a bond creditor it may be lifted by the higher cantonal composition authority.
 
@@ -15863,7 +15904,8 @@ The Federal Council enacts provisions governing convocation of the creditors’ 
 - 3. decrease of the interest rate by up to one-half of the rate envisaged in the bond issue conditions or conversion of a fixed interest rate into a rate dependent on the business results, both measures to last for up to ten years, with the option of an ex-tension for up to five years;
 - 4. extension of the redemption time limit by up to ten years by means of a reduction in the annual payment or an increase in the number of the redemption shares or temporary suspension of such payments, with the option of an extension for up to five years;
 - 5. suspension of a bond issue now due or maturing within five years or of portions thereof for up to ten years, with the option of an extension for up to five years;
-- 6. authorisation of an early redemption of the bond capital; 7. granting of a priority lien for new capital raised for the issuing company and changes to the collateral provided for a bond issue or full or partial waiver of such collateral;
+- 6. authorisation of an early redemption of the bond capital;
+- 7. granting of a priority lien for new capital raised for the issuing company and changes to the collateral provided for a bond issue or full or partial waiver of such collateral;
 - 8. consent to an amendment of the provisions governing restrictions on issues of bonds in relation to the share capital;
 - 9. consent to a full or partial conversion of bonds into shares.
 
@@ -15935,7 +15977,8 @@ Official approval may be refused only where:
 
 - 1. the provisions governing the convocation of the creditors’ meeting and its adoption of resolutions were infringed;
 - 2. it transpires that a resolution intended to avert financial hardship from the borrower was not necessary;
-- 3. the collective interests of the bond creditors are not sufficiently protected; 4. the resolution was brought about by dishonest means.
+- 3. the collective interests of the bond creditors are not sufficiently protected;
+- 4. the resolution was brought about by dishonest means.
 
 ###### c. Appeal
 
@@ -16071,9 +16114,9 @@ The Federal Council determines the date on which this Act enters into force.
 
 ## Transitional Provisions to the Amendment of
 
-### 16 December 2005[^16_december_2005632-1]
+### 16 December 2005[^16_december_2005654-1]
 
-[^16_december_2005632-1]: Inserted by No III of the FA of 16. Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
+[^16_december_2005654-1]: Inserted by No III of the FA of 16. Dec 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
 #### A. General rule
 
@@ -16171,9 +16214,9 @@ The provision in this amendment applies from the first financial year beginning 
 
 ## Transitional Provision to the Amendment of
 
-### 23 December 2011[^23_december_2011636-1]
+### 23 December 2011[^23_december_2011658-1]
 
-[^23_december_2011636-1]: AS 2012 6679; BBl 2008 1589
+[^23_december_2011658-1]: AS 2012 6679; BBl 2008 1589
 
 #### A. General rule
 
@@ -16199,9 +16242,9 @@ The provision in this amendment applies from the first financial year beginning 
 
 ## Transitional Provisions to the Amendment of
 
-### 12 December 2014[^12_december_2014638-1]
+### 12 December 2014[^12_december_2014660-1]
 
-[^12_december_2014638-1]: AS 2015 1389; BBl 2014 605
+[^12_december_2014660-1]: AS 2015 1389; BBl 2014 605
 
 #### A. General rule
 
@@ -16231,9 +16274,9 @@ The provision in this amendment applies from the first financial year beginning 
 
 ## Transitional Provisions to the Amendment of
 
-### 25 September 2015[^25_september_2015640-1]
+### 25 September 2015[^25_september_2015662-1]
 
-[^25_september_2015640-1]: AS 2016 1507; BBl 2014 9305
+[^25_september_2015662-1]: AS 2016 1507; BBl 2014 9305
 
 #### A. General rule
 
@@ -16423,8 +16466,7 @@ The following provisions are repealed on the commencement of this Act:
 - 7. Articles 96 and 97 of the Agriculture Act of 3 October 1951[^art_6-6],
 - 8. Article 32 of the Federal Act of 25 September 1952[^art_6-7] on the System of Compensation for Loss of Earnings for Persons on Military Service or Civil Protection Duty,
 - 9. Article 19 of the Federal Act of 28. September 1956[^art_6-8] on the Declaration of the General Application of Collective Employment Agreements,
-- 10. Article 49 of the Civil Defence Act[^art_6-9],
-- 11. Art. 20 paragraph 2 and 59 of the Federal Act of 20 September 1963[^art_6-10] on Vocational Education and Training,
+- 10. Article 49 of the Civil Defence Act[^art_6-9], 11. Art. 20 paragraph 2 and 59 of the Federal Act of 20 September 1963[^art_6-10] on Vocational Education and Training,
 - 12. Art. 64[^art_6-11] and 72 paragraph 2 letter a of the Employment Act of 13 March 1964[^art_6-12].
 
 [^art_6-1]: [BS 8 281; AS 1959 858, 1964 965 No I-III, 1968 64, 1977 2249 No I 611, 1978 1836 Annex No 4, 1982 196 1676 Annex No 1 2184 Art. 114, 1990 1091, 1991 362 No II 412, 
@@ -16485,7 +16527,7 @@ The Federal Council shall determine the commencement date of this Act.
 
 The Federal Council determines the commencement date of this Act.
 
-## Transitional provisions on Title XX[^transitional_provisions_on_title_xx669-1]
+## Transitional provisions on Title XX[^transitional_provisions_on_title_xx691-1]
 
 <sup>1</sup> The provisions of the new law apply to all contracts of surety entered into after this Act comes into force.
 
@@ -16498,13 +16540,13 @@ The Federal Council determines the commencement date of this Act.
 - 5. Article 505 paragraph 2 applies only to bankruptcy proceedings commenced at least three months after this Act comes into force, and to debt restructuring moratoriums approved at least three months after this Act comes into force.
 - 6. The time limit mentioned in Article 509 paragraph 3 begins to run for contracts of surety under the old law when this Act comes into force.
 
-<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^transitional_provisions_on_title_xx669-2] are reserved.[^transitional_provisions_on_title_xx669-3]
+<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^transitional_provisions_on_title_xx691-2] are reserved.[^transitional_provisions_on_title_xx691-3]
 
 <sup>4</sup> The Federal Council determines the commencement date of this Act.
 
-[^transitional_provisions_on_title_xx669-1]: Inserted by No II of the FA of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). 
-[^transitional_provisions_on_title_xx669-2]: SR 631.0
-[^transitional_provisions_on_title_xx669-3]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567). 
+[^transitional_provisions_on_title_xx691-1]: Inserted by No II of the FA of 10 Dec 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841). 
+[^transitional_provisions_on_title_xx691-2]: SR 631.0
+[^transitional_provisions_on_title_xx691-3]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567). 
 
 ## Final and Transitional Provisions on Titles XXIV-XXXIII[^final_and_transitional_provisions_on-1] 
 
@@ -16555,7 +16597,7 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 <sup>2</sup> If a Federal Council decree of this nature applies to the preparation of a balance sheet, this must be stated on the balance sheet.
 
-#### II. …
+#### II. ...
 
 ##### Art. 6[^art_6-13] <a id="art-6-6"></a>
 
@@ -16572,6 +16614,8 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 <sup>3</sup> During this period, resolutions on the full or partial exclusion of personal liability or an express finding of liability may be passed in the general meeting by an absolute majority of the votes cast. Article 889 paragraph 2 on departure does not apply.
 
 [^art_7-3]: AS 27 317 
+
+### E. Business names
 
 #### Art. 8 <a id="art-8-5"></a>
 
@@ -16618,8 +16662,6 @@ The Ordinance of 20 February 1918[^art_13-2] relating to the community of bond c
 
 [^art_13-2]: [AS 34 231, 35 297, 36 623 893] 
 [^art_13-3]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342] 
-
-### H. …
 
 #### Art. 14[^art_14-3] <a id="art-14-2"></a>
 
@@ -16675,9 +16717,7 @@ On the entry into force of this Act, the federal private law provisions that are
 
 [^final_provisions_on_the_twenty_sixth_tit-1]: Inserted by No III of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). 
 
-### A. Final Title of the Civil Code
-
-#### Art. 1 <a id="art-1-12"></a>
+### Art. 1 <a id="art-1-12"></a>
 
 The Final Title of the Civil Code[^art_1-11] applies to this Act.
 
@@ -16727,7 +16767,9 @@ Companies that retain shares with preferential voting rights with a nominal valu
 
 Where a company has adopted provisions in its articles of association governing qualified majorities for certain resolutions by simply reproducing provisions of the previous law, it may within one year of this Act coming into force resolve to amend such provisions in accordance by an absolute majority of the voting rights represented.
 
-###### Art. 7 <a id="art-7-6"></a>
+### C. Amendment of federal legislation
+
+#### Art. 7 <a id="art-7-6"></a>
 
 …[^art_7-4]
 
@@ -16739,16 +16781,14 @@ Where a company has adopted provisions in its articles of association governing 
 
 This Act is subject to an optional referendum.
 
-### E. Commencement
-
 #### Art. 9 <a id="art-9-4"></a>
 
 The Federal Council determines the commencement date.
 
 ## Final Provisions on the Second Section of Title XXXIV[^final_provisions_on_the_second_section_o-1]
 
-- 1. …[^final_provisions_on_the_second_section_o-2]
-- 2. …[^final_provisions_on_the_second_section_o-3]
+- 1. ...[^final_provisions_on_the_second_section_o-2]
+- 2. ...[^final_provisions_on_the_second_section_o-3]
 - 3. The resolutions of the community of creditors passed under the previous law remain valid under the new law.
 
 For resolutions passed after this Act comes into force, the pro-visions of the new law apply.
@@ -16786,9 +16826,7 @@ I. Definition of terms Art. 19
 
 II. Nullity Art. 20
 
-III. Unfair advantage Art. 21
-
-IV. Agreement to conclude a contract Art. 22
+III. Unfair advantage Art. 21 IV. Agreement to conclude a contract Art. 22
 
 ## F. Defect in consent
 
@@ -16820,19 +16858,18 @@ I. With authorisation
 | d. Time from which end of authority takes effect | Art. 37 |
 | II. Without authority 1. Ratification 2. Failure to ratify | Art. 38 Art. 39 |
 | III. Reservation of special provisions | Art. 40 |
-| H. Revocation in door-to-door sales and similar contracts I. Scope of application II. General principle III. Exceptions IV. Duty to inform V. Revocation 1. Form and time limit 2. Consequences Repealed | Art. 40a Art. 40b Art. 40c Art. 40d Art. 40e Art. 40f Art. 40g |
+| H. Revocation in door-to-door sales and similar contracts I. Scope of application II. General principle III. Exceptions IV. Duty to inform V. Revocation 1. Form and time limit 2. Consequences | Art. 40a Art. 40b Art. 40c Art. 40d Art. 40e Art. 40f |
+
+### Art. 40g <a id="art-40g-2"></a>
 
 ## Section Two: Obligations in Tort A. General principles 
 
-I. Conditions of liability Art. 41
-
-II. Determining the loss or damage Art. 42
-
-III. Determining compensation Art. 43
-
-| IV. Grounds for reducing compensation | Art. 44 |
+| I. Conditions of liability | Art. 41 |
 |---|---|
-| V. Special cases 1. Homicide and personal injury a. Damages for homicide b. Damages for personal injury c. Satisfaction 2. … 3. Injury to personality rights | Art. 45 Art. 46 Art. 47 Art. 48 Art. 49 |
+| II. Determining the damage | Art. 42 |
+| III. Determining compensation | Art. 43 |
+| IV. Grounds for reducing compensation | Art. 44 |
+| V. Special cases 1. Homicide and personal injury a. Damages for homicide b. Damages for personal injury c. Satisfaction 2. ... 3. Injury to personality rights | Art. 45 Art. 46 Art. 47 Art. 48 Art. 49 |
 | VI. Multiple liable parties 1. In tort 2. On different legal grounds | Art. 50 Art. 51 |
 | VII. Self-defence, necessity, legitimate use of force | Art. 52 |
 | VIII. Relationship with criminal law | Art. 53 |
@@ -16844,14 +16881,15 @@ III. Determining compensation Art. 43
 | II. Seizure of animals | Art. 57 |
 | E. Liability of property owners I. Damages II. Safety measures | Art. 58 Art. 59 |
 
-## F. Liability in respect of electronic signatures Art. 59a G. Time limits Art. 60 H. Liability of civil servants and public officials Art. 61 Section Three: Obligations deriving from Unjust Enrichment A. Requirement 
+## F. Liability in respect of cryptographic keys Art. 59a G. Prescription Art. 60 H. Liability of civil servants and public officials Art. 61 Section Three: Obligations deriving from Unjust Enrichment A. Requirement 
 
 | I. In general | Art. 62 |
 |---|---|
 | II. Payment in satisfaction of a non-existent obligation | Art. 63 |
-| B. Scope of restitution I. Obligations of the unjustly enriched party II. Rights in respect of expenditures | Art. 64 Art. 65 |
+| B. Scope of restitution I. Obligations of the unjustly enriched party | Art. 64 |
+| II. Rights in respect of expenditures | Art. 65 |
 
-## C. Exclusion of restitution Art. 66 D. Time limits Art. 67 
+## C. Exclusion of restitution Art. 66 D. Prescription Art. 67 
 
 ## Title Two: Effect of Obligations
 
@@ -16871,13 +16909,12 @@ III. Determining compensation Art. 43
 | V. Early performance | Art. 81 |
 | VI. In bilateral contracts 1. Order of performance 2. Allowance for unilateral insolvency | Art. 82 Art. 83 |
 | D. Payment I. National currency II. Allocation 1. Of part payments 2. In the case of multiple debts a. At the discretion of debtor or creditor b. By law III. Receipt and return of borrower’s note 1. Right of the debtor 2. Effect 3. Return of borrower’s note not possible | Art. 84 Art. 85 Art. 86 Art. 87 Art. 88 Art. 89 Art. 90 |
-| E. Default of obligee I. Requirement II. Effect | Art. 91 |
 
-- 1. On obligations relating to objects
-- a. Right to deposit object Art. 92
-- b. Right to sell Art. 93
-- c. Right to take back the object Art. 94
-- 2. On other obligations Art. 95
+## E. Default of obligee
+
+| I. Requirement | Art. 91 |
+|---|---|
+| II. Effect 1. On obligations relating to objects a. Right to deposit object b. Right to sell c. Right to take back the object 2. On other obligations | Art. 92 Art. 93 Art. 94 Art. 95 |
 
 ## F. Performance prevented for other reasons Art. 96 Section Two: The Consequences of Non-Performance of Obligations A. Failure to perform 
 
@@ -16889,12 +16926,9 @@ I. Obligor’s duty to compensate
 | II. Scope of liability and compensation 1. In general 2. Exclusion of liability 3. Liability for associates | Art. 99 Art. 100 Art. 101 |
 | B. Default of obligor I. Requirement II. Effect 1. Liability for accidental damage 2. Default interest a. In general b. Debtor in default on payments of interest, annuities and gifts 3. Excess damage 4. Withdrawal and damages a. Subject to time limit b. Without time limit c. Effect of withdrawal | Art. 102 Art. 103 Art. 104 Art. 105 Art. 106 Art. 107 Art. 108 Art. 109 |
 
-## Section Three: Obligations involving Third Parties
+## Section Three: Obligations involving Third Parties A. Subrogation Art. 110 B. Guarantee of performance by third party Art. 111 C. Contracts conferring rights on third parties 
 
-| A. Subrogation | Art. 110 |
-|---|---|
-| B. Guarantee of performance by third party | Art. 111 |
-| C. Contracts conferring rights on third parties I. In general II. In the case of liability insurance | Art. 112 Art. 113 |
+I. In general Art. 112 II. In the case of liability insurance Art. 113
 
 ## Title Three: Extinction of Obligations
 
@@ -16919,25 +16953,26 @@ III. Exceptions Art. 125
 
 IV. Waiver Art. 126
 
-## G. Time limits
+## G. Prescription
 
-I. Time limits
+I. Periods
 
 | 1. Ten years | Art. 127 |
 |---|---|
 | 2. Five years | Art. 128 |
-| 3. Mandatory limitation periods | Art. 129 |
-| 4. Start of limitation period |  |
+| 2a. Twenty years | Art. 128a |
+| 3. Mandatory prescriptive periods | Art. 129 |
+| 4. Start of prescriptive period |  |
 | a. In general | Art. 130 |
 | b. For periodic obligations | Art. 131 |
-| 5. Computation of limitation periods | Art. 132 |
+| 5. Computation of prescriptive periods | Art. 132 |
 | II. Effect on accessory claims | Art. 133 |
-| III. Prevention and suspension of the limitation period | Art. 134 |
-| IV. Interruption of limitation period 1. Grounds for interruption 2. Effect of interruption on co-obligors 3. Start of new limitation period a. In the event of acknowledgment or judgment b. By action of the creditor | Art. 135 Art. 136 Art. 137 Art. 138 |
-| V. … | Art. 139 |
-| VI. Limitation of liens on chattels | Art. 140 |
-| VII. Waiver of time limits | Art. 141 |
-| VIII. Assertion | Art. 142 |
+| III. Prevention and suspension of the prescriptive period | Art. 134 |
+| IV. Interruption of prescriptive period 1. Grounds for interruption 2. Effect of interruption on co-obligors 3. Start of new prescriptive period a. In the event of acknowledgment or judgment b. By action of the creditor | Art. 135 Art. 136 Art. 137 Art. 138 |
+| V. Prescription of the right of recourse | Art. 139 |
+| VI. Prescription of a charge on chattels | Art. 140 |
+| VII. Waiver of the prescription defence | Art. 141 |
+| VIII. Application | Art. 142 |
 
 ## Title Four: Special Relationships relating to Obligations 
 
@@ -16945,7 +16980,7 @@ I. Time limits
 
 | I. Requirement | Art. 143 |
 |---|---|
-| II. Relationship between creditor and debtor 1. Effect a. Liability of the debtors b. Objections by the debtors c. Action taken by individual debtors 2. Extinction of the joint and seeral obligation | Art. 144 Art. 145 Art. 146 Art. 147 |
+| II. Relationship between creditor and debtor 1. Effect a. Liability of the debtors b. Objections by the debtors c. Action taken by individual debtors 2. Extinction of the joint and several obligation | Art. 144 Art. 145 Art. 146 Art. 147 |
 | III. Relationship between joint and several debtors 1. Participation 2. Subrogation | Art. 148 Art. 149 |
 
 ## B. Joint and several creditors Art. 150 Section Two: Conditional Obligations A. Condition precedent 
@@ -16964,13 +16999,12 @@ II. Prevention in bad faith Art. 156
 
 III. Inadmissible conditions Art. 157
 
-## Section Three: Earnest Money, Forfeit Money, Salary Deductions and Contractual Penalties A. Earnest and forfeit money Art. 158 B. … Art. 159 C. Contractual penalty 
+## Section Three: Earnest Money, Forfeit Money, Salary Deductions and Contractual Penalties A. Earnest and forfeit money Art. 158 B. ... Art. 159 C. Contractual penalty 
 
 I. Rights of the creditor
 
 - 1. Relation between penalty and contractual performance Art. 160
-- 2. Relation between penalty and damage Art. 161
-- 3. Forfeiture of part payments Art. 162
+- 2. Relation between penalty and damage Art. 161 3. Forfeiture of part payments Art. 162
 
 II. Amount, nullity and reduction of the penalty Art. 163
 
@@ -16988,13 +17022,11 @@ I. Requirements
 | 2. Assignment by law or court order | Art. 166 |
 | II. Effect of assignment 1. Position of the debtor a. Payment made in good faith b. Refusal of payment and deposit c. Objections raised by the debtor 2. Transfer of preferential and accessory rights, documents and evidence 3. Warranty a. In general b. In the case of assignment by way of satisfaction c. Scope of liability | Art. 167 Art. 168 Art. 169 Art. 170 Art. 171 Art. 172 Art. 173 |
 | III. Special provisions | Art. 174 |
-| B. Assumption of debt I. Debtor and debt acquirer II. Contract between debt acquirer and creditor 1. Offer and acceptance 2. Lapse of offer III. Effect of change of debtor 1. Accessory rights 2. Objections IV. Failure of debt assumption contract V. Assignment of assets or a business with assets and liabilities VI. … VII. In relation to division of estate and land purchase | Art. 175 Art. 176 Art. 177 Art. 178 Art. 179 Art. 180 Art. 181 Art. 182 Art. 183 |
+| B. Assumption of debt I. Debtor and debt acquirer II. Contract between debt acquirer and creditor 1. Offer and acceptance 2. Lapse of offer III. Effect of change of debtor 1. Accessory rights 2. Objections IV. Failure of debt assumption contract V. Assignment of assets or a business with assets and liabilities VI. ... VII. In relation to division of estate and land purchase | Art. 175 Art. 176 Art. 177 Art. 178 Art. 179 Art. 180 Art. 181 Art. 182 Art. 183 |
 
 ## Division Two: Types of Contractual Relationship Title Six: Sale and Exchange 
 
-## Section One: General Provisions A. Rights and obligations of the parties in general Art. 184 
-
-## B. Benefits and risks Art. 185 C. Reservation of cantonal law Art. 186 Section Two: The Chattel Sale A. Object Art. 187 B. Seller’s obligations 
+## Section One: General Provisions A. Rights and obligations of the parties in general Art. 184 B. Benefits and risks Art. 185 C. Reservation of cantonal law Art. 186 Section Two: The Chattel Sale A. Object Art. 187 B. Seller’s obligations 
 
 I. Transfer
 
@@ -17005,8 +17037,14 @@ I. Transfer
 | a. Withdrawal from commercial transactions | Art. 190 |
 | b. Liability for and computation of damages | Art. 191 |
 | II. Warranty of title 1. Warranty obligation 2. Procedure a. Third-party notice b. Surrender of object without court decision 3. Rights of the buyer a. Full dispossession b. Partial dispossession c. Objects of cultural heritage | Art. 192 Art. 193 Art. 194 Art. 195 Art. 196 Art. 196a |
-| III. Warranty of quality and fitness 1. Object of the warranty a. In general b. In livestock trading 2. Exclusion of warranty 3. Defects known to the buyer 4. Notice of defects a. In general b. In livestock trading 5. Intentional deceit 6. Remote sale and purchase 7. Types of action a. Rescission or reduction b. Substitute performance c. Rescission when the object is destroyed 8. Rescission of the contract of sale a. In general b. For sales of batches or sets of objects | Art. 197 Art. 198 Art. 199 Art. 200 Art. 201 Art. 202 Art. 203 Art. 204 Art. 205 Art. 206 Art. 207 Art. 208 Art. 209 |
-| 9. Time limits | Art. 210 |
+| III. Warranty of quality and fitness 1. Object of the warranty a. In general b. In livestock trading 2. Exclusion of warranty 3. Defects known to the buyer 4. Notice of defects a. In general b. In livestock trading 5. Intentional deceit 6. Remote sale and purchase 7. Types of action | Art. 197 Art. 198 Art. 199 Art. 200 Art. 201 Art. 202 Art. 203 Art. 204 |
+| a. Rescission or reduction | Art. 205 |
+| b. Substitute performance | Art. 206 |
+| c. Rescission when the object is destroyed | Art. 207 |
+| 8. Rescission of the contract of sale |  |
+| a. In general | Art. 208 |
+| b. For sales of batches or sets of objects | Art. 209 |
+| 9. Prescription | Art. 210 |
 | C. Obligations of the buyer I. Payment of the sale price and acceptance of the object II. Fixing the price III. Time when price falls due, interest IV. Buyer in default 1. Seller’s right of withdrawal 2. Liability for and computation of damages | Art. 211 Art. 212 Art. 213 Art. 214 Art. 215 |
 
 ## Section Three: Sale of Immovable Property
@@ -17024,12 +17062,17 @@ I. Transfer
 
 ## Section Four: Special Types of Sale A. Sale by sample Art. 222 B. Sale on approval or inspection 
 
-| I. Effect | Art. 223 |
-|---|---|
-| II. Inspection on the seller’s premises | Art. 224 |
-| III. Inspection on the buyer’s premises Repealed | Art. 225 Art. 226 |
+I. Effect Art. 223
 
-## C. … Art. 226a-228 D. Auctions 
+II. Inspection on the seller’s premises Art. 224
+
+III. Inspection on the buyer’s premises Art. 225
+
+### Art. 226 <a id="art-226-2"></a>
+
+## C. ... Art. 226a-228
+
+## D. Auctions
 
 | I. Conclusion of the purchase | Art. 229 |
 |---|---|
@@ -17058,7 +17101,7 @@ I. Claim for return of gift Art. 249
 
 II. Revocation and invalidation of a promise to give Art. 250
 
-III. Time limits and heirs’ right of action Art. 251
+III. Prescription and heirs’ right of action Art. 251
 
 IV. Death of the donor Art. 252
 
@@ -17070,9 +17113,7 @@ IV. Death of the donor Art. 252
 |---|---|
 | II. Scope of application 1. Residential and commercial premises 2. Provisions on protection against unfair rents | Art. 253a Art. 253b |
 
-## B. Tie-in transactions Art. 254 C. Duration Art. 255 
-
-## D. Obligations of the landlord
+## B. Tie-in transactions Art. 254 C. Duration Art. 255 D. Obligations of the landlord 
 
 I. In general Art. 256
 
@@ -17103,10 +17144,16 @@ V. Duty of tolerance Art. 257h
 
 | I. Obligation of tenant to carry out minor cleaning and repairs | Art. 259 |
 |---|---|
-| II. Rights of the tenant 1. In general 2. Remedy of defects a. General principle b. Exception 3. Reduction of rent 4. Damages 5. Assumption of litigation 6. Deposit of rent a. General principle b. Release of deposited rent c. Procedure | Art. 259a Art. 259b Art. 259c Art. 259d Art. 259e Art. 259f Art. 259g Art. 259h Art. 259i |
+| II. Rights of the tenant 1. In general 2. Remedy of defects a. General principle b. Exception 3. Reduction of rent 4. Damages 5. Assumption of litigation | Art. 259a Art. 259b Art. 259c Art. 259d Art. 259e Art. 259f |
+
+- 6. Deposit of rent
+
+| a. General principle | Art. 259g |
+|---|---|
+| b. Release of deposited rent | Art. 259h |
+| c. Procedure | Art. 259i |
 | H. Renovations and modifications I. By the landlord II. By the tenant | Art. 260 Art. 260a |
-| J. Change of ownership I. Alienation of the object II. Conferral of limited rights in rem | Art. 261 Art. 261a |
-| III. Entry under priority notice in the land register | Art. 261b |
+| J. Change of ownership I. Alienation of the object II. Conferral of limited rights in rem III. Entry under priority notice in the land register | Art. 261 Art. 261a Art. 261b |
 
 ## K. Sub-letting Art. 262 L. Transfer of lease to a third party Art. 263 M. Early return of the object Art. 264 N. Set-off Art. 265 O. End of lease 
 
@@ -17115,7 +17162,12 @@ V. Duty of tolerance Art. 257h
 | II. Notice of termination and termination dates 1. In general 2. Immovable and movable structures 3. Residential premises 4. Commercial premises 5. Furnished rooms and parking spaces 6. Chattels | Art. 266a Art. 266b Art. 266c Art. 266d Art. 266e Art. 266f |
 | III. Extraordinary notice 1. Good cause 2. Bankruptcy of the tenant or lessee 3. Death of the tenant or lessee 4. Chattels | Art. 266g Art. 266h Art. 266i Art. 266k |
 | IV. Required form of notice for residential and commercial premises 1. In general 2. Family residence a. Notice given by the tenant b. Notice given by the landlord 3. Void notice | Art. 266l Art. 266m Art. 266n Art. 266o |
-| P. Return of the object I. In general II. Inspection of object and notification of tenant or lessee | Art. 267 Art. 267a |
+
+## P. Return of the object
+
+| I. In general | Art. 267 |
+|---|---|
+| II. Inspection of object and notification of tenant or lessee | Art. 267a |
 | Q. Landlord’s special lien I. Scope II. Objects belonging to third parties III. Exercise of lien | Art. 268 Art. 268a Art. 268b |
 
 ## Section Two: Protection against Unfair Rents or other Unfair Claims by the Landlord in respect of Leases of Residential and Commercial Premises A. Unfair rent 
@@ -17142,7 +17194,7 @@ I. Request for rent reduction
 | II. Notice served by the landlord | Art. 271a |
 | B. Extension of the lease I. Tenant’s entitlement II. Exclusion of extension III. Length of extension IV. Continued validity of lease V. Notice given during extension | Art. 272 Art. 272a Art. 272b Art. 272c Art. 272d |
 
-## C. Time limits and procedure Art. 273 D. Family residence Art. 273a E. Sub-letting Art. 273b F. Mandatory provisions Art. 273c Section Four: … 
+## C. Time limits and procedure Art. 273 D. Family residence Art. 273a E. Sub-letting Art. 273b F. Mandatory provisions Art. 273c Section Four: ... 
 
 ### Art. 274–274g <a id="art-274-2"></a>
 
@@ -17150,10 +17202,9 @@ I. Request for rent reduction
 
 ## A. Definition and scope of application
 
-I. Definition Art. 275 II. Scope of application
-
-- 1. Residential and commercial premises Art. 276
-- 2. Agricultural lease Art. 276a
+| I. Definition | Art. 275 |
+|---|---|
+| II. Scope of application 1. Residential and commercial premises 2. Agricultural lease | Art. 276 Art. 276a |
 
 ## B. Inventory Art. 277 C. Obligations of the lessor 
 
@@ -17180,21 +17231,16 @@ I. By the lessor Art. 289
 
 II. By the lessee Art. 289a
 
-## G. Change of ownership Art. 290 H. Sub-letting Art. 291 J. Transfer of usufructuary lease to a third party Art. 292 K. Early return of the object Art. 293 L. Set-off Art. 294 M. End of usufructuary lease 
+## G. Change of ownership Art. 290 H. Sub-letting Art. 291 J. Transfer of usufructuary lease to a third party Art. 292 
+
+## K. Early return of the object Art. 293 L. Set-off Art. 294 M. End of usufructuary lease 
 
 | I. Expiry of agreed duration | Art. 295 |
 |---|---|
 | II. Notice of termination and termination dates | Art. 296 |
 | III. Extraordinary notice 1. Good cause 2. Bankruptcy of the lessee 3. Death of the lessee | Art. 297 Art. 297a Art. 297b |
 | IV. Required form of notice for residential and commercial premises | Art. 298 |
-
-## N. Return of the object
-
-I. In general Art. 299
-
-II. Inspection of object and notification of lessee Art. 299a
-
-III. Replacement of inventory items Art. 299b
+| N. Return of the object I. In general II. Inspection of object and notification of lessee III. Replacement of inventory items | Art. 299 Art. 299a Art. 299b |
 
 ## O. Lessor’s lien Art. 299c P. Protection against termination of usufructuary leases of residential and commercial premises Art. 300 Q. Procedure Art. 301 R. Livestock lease 
 
@@ -17214,14 +17260,16 @@ III. Termination Art. 304
 | III. Liability of joint borrowers | Art. 308 |
 | C. Termination I. Loan for designated use II. Loan for non-designated use III. Death of the borrower | Art. 309 Art. 310 Art. 311 |
 
-## Section Two: The Fixed-Term Loan A. Definition Art. 312 B. Effect 
+## Section Two: The Fixed-Term Loan A. Definition Art. 312 
+
+## B. Effect
 
 I. Interest
 
 - 1. Liability for interest Art. 313
 - 2. Rules governing interest Art. 314
 
-II. Limitation period for claims for delivery and acceptance Art. 315
+II. Prescriptive period for claims for delivery and acceptance Art. 315
 
 III. Insolvency of the borrower Art. 316
 
@@ -17248,12 +17296,11 @@ I. Salary
 | b. Statement | Art. 322c |
 | 4. Bonuses | Art. 322d |
 | II. Payment of salary 1. Payment terms and periods 2. Withholding of salary 3. Salary protection | Art. 323 Art. 323a Art. 323b |
-| III. Salary in the event work is not possible 1. Failure by employer to accept performance 2. Employee prevented from working a. General principle b. Exceptions | Art. 324 Art. 324a Art. 324b |
+| III. Salary in the event work is not possible 1. Failure by employer to accept performance 2. Employee prevented from working a. General principle | Art. 324 Art. 324a |
+| b. Exceptions | Art. 324b |
 | IV. Assignment and pledge of salary claims | Art. 325 |
 | V. Piece work 1. Work allocation 2. Piece work rates | Art. 326 Art. 326a |
-| VI. Work tools, materials and expenses 1. Work tools and materials 2. Expenses a. In general | Art. 327 Art. 327a |
-| b. Motor vehicle | Art. 327b |
-| c. Payment dates | Art. 327c |
+| VI. Work tools, materials and expenses 1. Work tools and materials 2. Expenses a. In general b. Motor vehicle c. Payment dates | Art. 327 Art. 327a Art. 327b Art. 327c |
 | VII. Protection of the employee’s personality rights 1. In general 2. Shared household 3. When handling personal data | Art. 328 Art. 328a Art. 328b |
 | VIII. Days off work, holidays, leave for youth work, maternity leave 1. Days off work 2. Holidays a. Annual entitlement b. Reduction c. Consecutive weeks, timing d. Salary 3. Leave for extracurricular youth work 4. Maternity leave | Art. 329 Art. 329a Art. 329b Art. 329c Art. 329d Art. 329e Art. 329f |
 | IX. Other duties 1. Security 2. Reference 3. Duty of information | Art. 330 Art. 330a Art. 330b |
@@ -17269,24 +17316,16 @@ I. Salary
 |---|---|
 | 2. Consultation of employees’ organisation | Art. 333a |
 | 3. Transfer of the company on insolvency | Art. 333b |
-| G. End of the employment relationship I. Fixed-term employment relationship II. Open-ended employment relationship | Art. 334 |
-| 1. Notice in general | Art. 335 |
-| 2. Notice periods |  |
-| a. In general | Art. 335a |
-| b. During the probation period | Art. 335b |
-| c. After the probation period | Art. 335c |
-| II<sup>bis</sup>. Mass redundancies 1. Definition 2. Scope of application 3. Consultation of employees’ organisation 4. Procedure 5. Social plan a. Definition and principles b. Duty to negotiate c. Preparation by an arbitral tribunal d. During bankruptcy or composition proceedings | Art. 335d Art. 335e Art. 335f Art. 335g Art. 335h Art. 335i Art. 335j Art. 335k |
-| III. Protection from termination 1. Wrongful termination a. General principle b. Penalties c. Procedure 2. Termination at an inopportune juncture a. By the employer b. By the employee | Art. 336 Art. 336a Art. 336b Art. 336c Art. 336d |
-| IV. Termination with immediate effect 1. Requirements a. For good cause b. Salary at risk 2. Consequences a. Termination for good cause b. Termination without just cause c. Failure to take up post and departure without just cause | Art. 337 Art. 337a Art. 337b Art. 337c Art. 337d |
+| G. End of the employment relationship I. Fixed-term employment relationship II. Open-ended employment relationship 1. Notice in general 2. Notice periods a. In general b. During the probation period c. After the probation period II<sup>bis</sup>. Mass redundancies 1. Definition 2. Scope of application 3. Consultation of employees’ organisation 4. Procedure 5. Social plan a. Definition and principles b. Duty to negotiate c. Preparation by an arbitral tribunal d. During bankruptcy or composition proceedings III. Protection from termination 1. Wrongful termination a. General principle b. Penalties c. Procedure 2. Termination at an inopportune juncture a. By the employer b. By the employee IV. Termination with immediate effect 1. Requirements a. For good cause b. Salary at risk 2. Consequences a. Termination for good cause | Art. 334 Art. 335 Art. 335a Art. 335b Art. 335c Art. 335d Art. 335e Art. 335f Art. 335g Art. 335h Art. 335i Art. 335j Art. 335k Art. 336 Art. 336a Art. 336b Art. 336c Art. 336d Art. 337 Art. 337a Art. 337b |
+| b. Termination without just cause | Art. 337c |
+| c. Failure to take up post and departure without just cause | Art. 337d |
 | V. Death of the employee or employer 1. Death of the employee 2. Death of the employer | Art. 338 Art. 338a |
-| VI. Consequences of termination of the employment relationship 1. Maturity of claims 2. Return 3. Severance allowance | Art. 339 Art. 339a |
-| a. Requirements | Art. 339b |
-| b. Amount and due date | Art. 339c |
-| c. Benefits in lieu of allowance | Art. 339d |
+| VI. Consequences of termination of the employment relationship 1. Maturity of claims 2. Return 3. Severance allowance a. Requirements b. Amount and due date c. Benefits in lieu of allowance | Art. 339 Art. 339a Art. 339b Art. 339c Art. 339d |
 | VII. Prohibition of competition 1. Requirements 2. Restrictions 3. Consequences of infringement 4. Extinction | Art. 340 Art. 340a Art. 340b Art. 340c |
-| H. No right of waiver; time limits | Art. 341 |
-| I. Reservation of public law and effects under civil law | Art. 342 |
-| Repealed | Art. 343 |
+
+## H. No right of waiver and prescription Art. 341 I. Reservation of public law and effects under civil law Art. 342 
+
+### Art. 343 <a id="art-343-2"></a>
 
 ## Section Two: Special Individual Employment Contracts A. The Apprenticeship Contract 
 
@@ -17302,12 +17341,16 @@ I. Definition and conclusion
 
 I. Definition and conclusion
 
-| 1. Definition | Art. 347 |
+- 1. Definition Art. 347
+- 2. Conclusion and content Art. 347a
+
+II. Obligations and authority of the commercial traveller
+
+| 1. Special obligations | Art. 348 |
 |---|---|
-| 2. Conclusion and content | Art. 347a |
-| II. Obligations and authority of the commercial traveller 1. Special obligations 2. Del credere 3. Authority | Art. 348 Art. 348a Art. 348b |
-| III. Special obligations of the employer 1. Area of activity 2. Salary a. In general b. Commission c. Prevention from travelling 3. Expenses | Art. 349 Art. 349a Art. 349b Art. 349c Art. 349d |
-| 4. Special lien | Art. 349e |
+| 2. Del credere | Art. 348a |
+| 3. Authority | Art. 348b |
+| III. Special obligations of the employer 1. Area of activity 2. Salary a. In general b. Commission c. Prevention from travelling 3. Expenses 4. Special lien | Art. 349 Art. 349a Art. 349b Art. 349c Art. 349d Art. 349e |
 | IV. Termination 1. In special circumstances 2. Special consequences | Art. 350 Art. 350a |
 
 ## C. The Homeworker’s Contract
@@ -17334,17 +17377,15 @@ I. Definition, content, form and duration
 | 2. Freedom of association and freedom to practise a profession | Art. 356a |
 | 3. Accession | Art. 356b |
 | 4. Form and duration | Art. 356c |
-| II. Effects 1. On participating employers and employees 2. On the contracting parties 3. Joint enforcement III. Relationship to mandatory law | Art. 357 Art. 357a Art. 357b Art. 358 |
-| B. The Standard Employment Contract I. Definition and content II. Competent authorities and procedure III. Effects | Art. 359 Art. 359a Art. 360 |
 
-IV. Minimum wage
+II. Effects
 
-- 1. Requirements Art. 360a
-- 2. Tripartite commissions Art. 360b
-- 3. Official secrecy Art. 360c
-- 4. Effects Art. 360d
-- 5. Associations’ right of action Art. 360e
-- 6. Notification Art. 360f
+| 1. On participating employers and employees | Art. 357 |
+|---|---|
+| 2. On the contracting parties | Art. 357a |
+| 3. Joint enforcement | Art. 357b |
+| III. Relationship to mandatory law | Art. 358 |
+| B. The Standard Employment Contract I. Definition and content II. Competent authorities and procedure III. Effects IV. Minimum wage 1. Requirements 2. Tripartite commissions 3. Official secrecy 4. Effects 5. Associations’ right of action 6. Notification | Art. 359 Art. 359a Art. 360 Art. 360a Art. 360b Art. 360c Art. 360d Art. 360e Art. 360f |
 
 ## Section Four: Mandatory Provisions A. Provisions from which no derogation is permissible to the detriment of the employer or the employee Art. 361 B. Provisions from which no derogation is permissible to the detriment of the employee Article 362 
 
@@ -17363,10 +17404,15 @@ I. Contractor’s obligations
 | b. Rights of the customer in the event of defects | Art. 368 |
 | c. Customer’s liability | Art. 369 |
 | d. Approval of the work | Art. 370 |
-| e. Time limits | Art. 371 |
-| II. Customer’s obligations 1. Due date for payment 2. Amount of payment a. Firm commitment b. By the value of the work | Art. 372 Art. 373 Art. 374 |
-| C. Termination I. Withdrawal because estimate exceeded II. Destruction of the work III. Withdrawal by the customer against indemnity IV. Impossibility of performance for reasons attributable to the customer | Art. 375 Art. 376 Art. 377 Art. 378 |
-| V. Death or incapacity of the contractor | Art. 379 |
+| e. Prescription | Art. 371 |
+| II. Customer’s obligations 1. Due date for payment | Art. 372 |
+
+- 2. Amount of payment
+
+| a. Firm commitment | Art. 373 |
+|---|---|
+| b. By the value of the work | Art. 374 |
+| C. Termination I. Withdrawal because estimate exceeded II. Destruction of the work III. Withdrawal by the customer against indemnity IV. Impossibility of performance for reasons attributable to the customer V. Death or incapacity of the contractor | Art. 375 Art. 376 Art. 377 Art. 378 Art. 379 |
 
 ## Title Twelve: The Publishing Contract
 
@@ -17389,32 +17435,62 @@ I. Contractor’s obligations
 
 ## Section One: The Simple Agency Contract A. Definition Art. 394 B. Conclusion of the contract Art. 395 C. Effects 
 
-| I. Scope of agency | Art. 396 |
-|---|---|
-| II. Obligations of the agent 1. Compliance with instructions 1<sup>bis</sup>. Duty to notify 2. Faithful performance a. In general b. In the event of delegation 3. Account of agency 4. Transfer of acquired rights | Art. 397 Art. 397a Art. 398 Art. 399 Art. 400 Art. 401 |
-| III. Obligations of the principal | Art. 402 |
-| IV. Liability of joint principals and agents | Art. 403 |
-| D. Termination I. Grounds 1. Revocation, termination 2. Death, incapacity, bankruptcy II. Effects of extinction of the contract | Art. 404 Art. 405 Art. 406 |
+I. Scope of agency Art. 396 II. Obligations of the agent
 
-## Section One<sup>bis</sup>: The Marriage or Partnership Brokerage Contract 
+- 1. Compliance with instructions Art. 397
 
-| A. Definition and applicable law | Art. 406a |
-|---|---|
-| B. Introduction of or to foreign nationals I. Costs of return journey II. Duty to obtain a licence | Art. 406b Art. 406c |
-| C. Form and content of the contract | Art. 406d |
-| D. Entry into force, revocation, notice of termination | Art. 406e |
-| E. … | Art. 406f |
-| F. Information and data protection | Art. 406g |
-| G. Reduction | Art. 406h |
+1<sup>bis</sup>. Duty to notify Art. 397a
 
-## Section Two: The Letter of Credit and the Loan Authorisation 
+- 2. Faithful performance
+- a. In general Art. 398
+- b. In the event of delegation Art. 399
+- 3. Account of agency Art. 400
+- 4. Transfer of acquired rights Art. 401
 
-| A. Letter of credit | Art. 407 |
-|---|---|
-| B. Loan authorisation I. Definition and form II. Incapacity of payee to enter into a contract III. Payment extension granted on own authority IV. Borrower and principal | Art. 408 Art. 409 Art. 410 Art. 411 |
-| Section Three: The Brokerage Contract A. Definition and form B. Broker’s fee I. When due II. Fixing the fee III. Forfeiture IV. … V. Excessive fees C. Reservation of cantonal law | Art. 412 Art. 413 Art. 414 Art. 415 Art. 416 Art. 417 Art. 418 |
+III. Obligations of the principal Art. 402
 
-## Section Four: The Commercial Agency Contract A. General 
+IV. Liability of joint principals and agents Art. 403
+
+## D. Termination
+
+I. Grounds
+
+- 1. Revocation, termination Art. 404
+- 2. Death, incapacity, bankruptcy Art. 405
+
+II. Effects of extinction of the contract Art. 406
+
+## Section One<sup>bis</sup>: The Marriage or Partnership Brokerage Contract A. Definition and applicable law Art. 406a B. Introduction of or to foreign nationals 
+
+I. Costs of return journey Art. 406b
+
+II. Duty to obtain a licence Art. 406c
+
+## C. Form and content of the contract Art. 406d D. Entry into force, revocation, notice of termination Art. 406e E. ... Art. 406f F. Information and data protection Art. 406g G. Reduction Art. 406h Section Two: The Letter of Credit and the Loan Authorisation A. Letter of credit Art. 407 B. Loan authorisation 
+
+I. Definition and form Art. 408
+
+II. Incapacity of payee to enter into a contract Art. 409
+
+III. Payment extension granted on own authority Art. 410
+
+IV. Borrower and principal Art. 411
+
+## Section Three: The Brokerage Contract A. Definition and form Art. 412 
+
+## B. Broker’s fee
+
+I. When due Art. 413
+
+II. Fixing the fee Art. 414
+
+III. Forfeiture Art. 415
+
+IV. ... Art. 416
+
+V. Excessive fees Art. 417
+
+## C. Reservation of cantonal law Art. 418 Section Four: The Commercial Agency Contract A. General 
 
 | I. Definition | Art. 418a |
 |---|---|
@@ -17439,9 +17515,7 @@ I. Contractor’s obligations
 |---|---|
 | II. Liability of the agent in general | Art. 420 |
 | III. Liability of agents lacking capacity to enter into contracts | Art. 421 |
-| B. Position of the principal I. Agency in the principal’s best interests | Art. 422 |
-| II. Business conducted in the agent’s interests | Art. 423 |
-| III. Approval of agency activities | Art. 424 |
+| B. Position of the principal I. Agency in the principal’s best interests II. Business conducted in the agent’s interests III. Approval of agency activities | Art. 422 Art. 423 Art. 424 |
 
 ## Title Fifteen: The Commission Contract
 
@@ -17460,18 +17534,12 @@ I. Contractor’s obligations
 
 I. Obligations of the carrier
 
-| 1. Required information | Art. 441 |
-|---|---|
-| 2. Packaging | Art. 442 |
+- 1. Required information Art. 441
+- 2. Packaging Art. 442
+
 | 3. Power of disposal over freight | Art. 443 |
-| II. Position of the carrier 1. Treatment of freight a. Delivery not possible b. Sale c. Liability 2. Liability of the carrier a. Loss or destruction of the goods | Art. 444 Art. 445 Art. 446 Art. 447 |
-| b. Delay, damage, partial destruction | Art. 448 |
-| c. Liability for sub-contractors | Art. 449 |
-| 3. Duty of notification | Art. 450 |
-| 4. Lien | Art. 451 |
-| 5. Forfeiture of liability claims | Art. 452 |
-| 6. Procedure | Art. 453 |
-| 7. Time limits on actions for damages | Art. 454 |
+|---|---|
+| II. Position of the carrier 1. Treatment of freight a. Delivery not possible b. Sale c. Liability 2. Liability of the carrier a. Loss or destruction of the goods b. Delay, damage, partial destruction c. Liability for sub-contractors 3. Duty of notification 4. Lien 5. Forfeiture of liability claims 6. Procedure 7. Prescription of actions for damages | Art. 444 Art. 445 Art. 446 Art. 447 Art. 448 Art. 449 Art. 450 Art. 451 Art. 452 Art. 453 Art. 454 |
 
 ## C. State-owned and licensed carriers Art. 455 D. Use of state transport facilities Art. 456 E. Liability of the forwarding agent Art. 457 
 
@@ -17479,15 +17547,15 @@ I. Obligations of the carrier
 
 ## A. Registered power of attorney
 
-I. Definition and conferral Art. 458
-
-II. Scope of authority Art. 459
-
-III. Restrictions Art. 460
-
-IV. Withdrawal Art. 461
-
-## B. Other forms of commercial agency Art. 462 C. … Art. 463 D. Prohibition of competition Art. 464 E. Extinction of power of attorney and other forms of commercial agency Art. 465 
+| I. Definition and conferral | Art. 458 |
+|---|---|
+| II. Scope of authority | Art. 459 |
+| III. Restrictions | Art. 460 |
+| IV. Withdrawal | Art. 461 |
+| B. Other forms of commercial agency | Art. 462 |
+| C. ... | Art. 463 |
+| D. Prohibition of competition | Art. 464 |
+| E. Extinction of power of attorney and other forms of commercial agency | Art. 465 |
 
 ## Title Eighteen: The Payment Instruction
 
@@ -17505,21 +17573,11 @@ III. Duty to notify non-payment Art. 469
 
 ## A. Bailment in general
 
-I. Definition Art. 472
-
-II. Obligations of the bailor Art. 473
-
-III. Obligations of the bailee
-
-- 1. Prohibition of use Art. 474
-- 2. Return
-- a. Rights of the bailor Art. 475
-- b. Rights of the bailee Art. 476
-- c. Place of return Art. 477
-- 3. Liability of joint bailees Art. 478
-- 4. Third-party rights of title Art. 479
-
-IV. Official receiver Art. 480
+| I. Definition | Art. 472 |
+|---|---|
+| II. Obligations of the bailor | Art. 473 |
+| III. Obligations of the bailee 1. Prohibition of use 2. Return a. Rights of the bailor b. Rights of the bailee c. Place of return 3. Liability of joint bailees 4. Third-party rights of title | Art. 474 Art. 475 Art. 476 Art. 477 Art. 478 Art. 479 |
+| IV. Official receiver | Art. 480 |
 
 ## B. Bailment of fungibles Art. 481 C. Warehousing business 
 
@@ -17564,36 +17622,24 @@ I. Particularities of different types of surety
 | 2. Joint and several surety | Art. 496 |
 | 3. Co-surety | Art. 497 |
 | 4. Collateral surety and counter-surety | Art. 498 |
-| II. Common provisions 1. Relationship between the surety and the creditor a. Scope of liability b. Reduction of liability by court order | Art. 499 Art. 500 |
-| c. Resort to the surety | Art. 501 |
-| d. Defences | Art. 502 |
-| e. Creditor’s duty of diligence and duty to release documents and pledges | Art. 503 |
-| f. Right to demand acceptance of payment | Art. 504 |
-| g. Creditor’s duty to notify and to register his claim in bankruptcy and composition proceedings | Art. 505 |
-| 2. Relationship between surety and principal debtor |  |
-| a. Right to security and release | Art. 506 |
-| b. Surety’s right of recourse |  |
-| aa. In general | Art. 507 |
-| bb. Surety’s duty to notify | Art. 508 |
+| II. Common provisions 1. Relationship between the surety and the creditor a. Scope of liability b. Reduction of liability by court order c. Resort to the surety d. Defences e. Creditor’s duty of diligence and duty to release documents and pledges f. Right to demand acceptance of payment g. Creditor’s duty to notify and to register his claim in bankruptcy and composition proceedings 2. Relationship between surety and principal debtor a. Right to security and release b. Surety’s right of recourse aa. In general bb. Surety’s duty to notify | Art. 499 Art. 500 Art. 501 Art. 502 Art. 503 Art. 504 Art. 505 Art. 506 Art. 507 Art. 508 |
 | C. Termination of the contract of surety I. By operation of law II. Fixed-term contract of surety; revocation III. Open-ended contract of surety IV. Contracts of surety for official and civil service obligations | Art. 509 Art. 510 Art. 511 Art. 512 |
 
 ## Title Twenty-One: Gambling and Betting
 
 ## A. No actionable claim Art. 513 B. Debentures and voluntary payment Art. 514 C. Lotteries and prize draws Art. 515 D. Gambling in casinos, loans from casinos Art. 515a 
 
-## Title Twenty-Two: The Life Annuity Contract and the Lifetime Maintenance Agreement 
+## Title Twenty-Two: Life Annuity and the Lifetime Maintenance Agreements 
 
-## A. Life annuity
+## A. Life annuity agreement
 
 | I. Nature | Art. 516 |
 |---|---|
 | II. Formal requirement | Art. 517 |
-| III. Rights of the annuitant 1. Exercise of entitlement 2. Assignment | Art. 518 Art. 519 |
+| III. Rights of the annuitant 1. Exercise of entitlement | Art. 518 |
+| 2. Assignment | Art. 519 |
 | IV. Life annuities under the law governing insurance policies | Art. 520 |
-| B. Lifetime maintenance agreement I. Definition II. Conclusion 1. Form 2. Security III. Content | Art. 521 Art. 522 Art. 523 Art. 524 |
-| IV. Challenge and reduction | Art. 525 |
-| V. Termination 1. Notice 2. Unilateral termination 3. Termination on the death of the settlor | Art. 526 Art. 527 Art. 528 |
-| VI. Non-transferable claim, asserting claim in the event of bankruptcy and seizure | Art. 529 |
+| B. Lifetime maintenance agreement I. Definition II. Conclusion 1. Form 2. Security III. Content IV. Challenge and reduction V. Termination 1. Notice 2. Unilateral termination 3. Termination on the death of the settlor VI. Non-transferable claim, asserting claim in the event of bankruptcy and seizure | Art. 521 Art. 522 Art. 523 Art. 524 Art. 525 Art. 526 Art. 527 Art. 528 Art. 529 |
 
 ## Title Twenty-Three: The Simple Partnership
 
@@ -17618,7 +17664,7 @@ I. Grounds for dissolution
 |---|---|
 | 2. Partnership of indefinite duration | Art. 546 |
 | II. Effect of dissolution on business management | Art. 547 |
-| III. liquidation 1. Treatment of contributions 2. Division of surplus and deficit 3. liquidation method | Art. 548 Art. 549 Art. 550 |
+| III. Liquidation 1. Treatment of contributions 2. Division of surplus and deficit 3. Liquidation method | Art. 548 Art. 549 Art. 550 |
 | IV. Liability towards third parties | Art. 551 |
 
 ## Division Three: Commercial Enterprises and the Cooperative Title Twenty-Four: The General Partnership 
@@ -17629,13 +17675,19 @@ I. Grounds for dissolution
 |---|---|
 | B. Non-commercial partnerships | Art. 553 |
 | C. Entry in the commercial register I. Place of registration II. Representation III. Formal requirements | Art. 554 Art. 555 Art. 556 |
-| Section Two: Relationship between Partners A. Freedom of contract, reference to simple partnership B. Financial reporting C. Entitlement to profit, interest and fees D. Losses E. Prohibition of competition | Art. 557 Art. 558 Art. 559 Art. 560 Art. 561 |
 
-## Section Three: Relationship between the Partnership and Third Parties 
+## Section Two: Relationship between Partners A. Freedom of contract, reference to simple partnership Art. 557 B. Financial reporting Art. 558 C. Entitlement to profit, interest and fees Art. 559 D. Losses Art. 560 E. Prohibition of competition Art. 561 Section Three: Relationship between the Partnership and Third Parties A. In general Art. 562 B. Representation 
 
-| A. In general | Art. 562 |
+I. General principle Art. 563
+
+II. Scope Art. 564
+
+III. Withdrawal Art. 565
+
+IV. Registered power of attorney and commercial agency Art. 566
+
+| V. Transactions and liability in tort | Art. 567 |
 |---|---|
-| B. Representation I. General principle II. Scope III. Withdrawal IV. Registered power of attorney and commercial agency V. Transactions and liability in tort | Art. 563 Art. 564 Art. 565 Art. 566 Art. 567 |
 | C. Position of creditors I. Partners’ liability II. Liability of new partners III. Insolvency of the partnership IV. Insolvency of the partnership and bankruptcy of the partners | Art. 568 Art. 569 Art. 570 Art. 571 |
 | D. Position of personal creditors of partners | Art. 572 |
 | E. Set off | Art. 573 |
@@ -17648,7 +17700,7 @@ I. Grounds for dissolution
 | C. Withdrawal of partners I. Agreement II. Exclusion by court order III. Exclusion by the other partners IV. In the case of two partners V. Determining the share VI. Registration | Art. 576 Art. 577 Art. 578 Art. 579 Art. 580 Art. 581 |
 | Section Five: Liquidation A. General principle B. Liquidators C. Representation of heirs D. Rights and obligations of the liquidators E. Provisional distribution F. Division I. Balance sheet II. Repayment of capital and distribution of surplus G. Deletion from the commercial register H. Archiving of ledgers and other documents | Art. 582 Art. 583 Art. 584 Art. 585 Art. 586 Art. 587 Art. 588 Art. 589 Art. 590 |
 
-## Section Six: Time Limits A. Object and limitation period Art. 591 B. Special cases Art. 592 C. Interruption Art. 593 
+## Section Six: Prescription A. Object and prescriptive period Art. 591 B. Special cases Art. 592 C. Interruption Art. 593 
 
 ## Title Twenty-Five: The Limited Partnership
 
@@ -17658,19 +17710,20 @@ I. Grounds for dissolution
 |---|---|
 | B. Non-commercial partnerships | Art. 595 |
 | C. Entry in the commercial register I. Place and contributions in kind II. Formal requirements | Art. 596 Art. 597 |
+| Section Two: Relationship between Partners A. Freedom of contract, reference to general partnership B. Management of business C. Position of limited partners D. Share in profit and loss | Art. 598 Art. 599 Art. 600 Art. 601 |
 
-## Section Two: Relationship between Partners A. Freedom of contract, reference to general partnership Art. 598 B. Management of business Art. 599 C. Position of limited partners Art. 600 D. Share in profit and loss Art. 601 Section Three: Relationship between the Partnership and Third Parties 
+## Section Three: Relationship between the Partnership and Third Parties 
 
 | A. In general | Art. 602 |
 |---|---|
 | B. Representation | Art. 603 |
 | C. Liability of general partners | Art. 604 |
-| D. Liability of limited partners I. Acting for the partnership II. Lack of registration III. … IV. Scope of liability V. Reduction of limited partner’s specific contribution VI. Creditors’ right of action VII. Entitlement to interest and profit VIII. Joining limited partnerships | Art. 605 Art. 606 Art. 607 Art. 608 Art. 609 Art. 610 Art. 611 Art. 612 |
+| D. Liability of limited partners I. Acting for the partnership II. Lack of registration III. ... IV. Scope of liability V. Reduction of limited partner’s specific contribution VI. Creditors’ right of action VII. Entitlement to interest and profit VIII. Joining limited partnerships | Art. 605 Art. 606 Art. 607 Art. 608 Art. 609 Art. 610 Art. 611 Art. 612 |
 | E. Position of personal creditors | Art. 613 |
 | F. Set off | Art. 614 |
 | G. Insolvency I. In general II. Insolvency of the partnership III. Procedure against general partners IV. Bankruptcy of limited partners | Art. 615 Art. 616 Art. 617 Art. 618 |
 
-## Section Four: Dissolution, Liquidation, Time Limits
+## Section Four: Dissolution, Liquidation, Prescription
 
 ### Art. 619 <a id="art-619-2"></a>
 
@@ -17699,7 +17752,8 @@ I. Deed of incorporation
 | 2. Share subscription | Art. 630 |
 | II. Supporting documents | Art. 631 |
 | III. Capital contributions 1. Minimum contribution 2. Performance of contributions a. Money contributions b. Contributions in kind c. Subsequent contribution 3. Verification of capital contributions a. Statutory report b. Audit confirmation | Art. 632 Art. 633 Art. 634 Art. 634a Art. 635 Art. 635a |
-| Repealed | Art. 636–639 |
+
+Art. 636–639
 
 ## G. Entry in the commercial register
 
@@ -17707,9 +17761,14 @@ I. Deed of incorporation
 |---|---|
 | II. Branch offices | Art. 641 |
 | III. Contributions and acquisitions in kind, special privileges | Art. 642 |
-| H. Acquisition of legal personality I. Timing; entry conditions not satisfied II. Shares issued before entry III. Obligations contracted prior to entry Repealed | Art. 643 Art. 644 Art. 645 Art. 646 |
-| J. Amending the articles of association | Art. 647 |
-| Repealed | Art. 648–649 |
+| H. Acquisition of legal personality I. Timing; entry conditions not satisfied II. Shares issued before entry | Art. 643 Art. 644 |
+| III. Obligations contracted prior to entry | Art. 645 |
+
+### Art. 646 <a id="art-646-2"></a>
+
+## J. Amending the articles of association Art. 647
+
+Art. 648–649
 
 ## K. Increase in the share capital
 
@@ -17722,7 +17781,7 @@ I. Ordinary and authorised capital increase
 | b. Amendment of the articles of association | Art. 651a |
 | 3. Common provisions |  |
 | a. Share subscription | Art. 652 |
-| b. Issue prospectus | Art. 652a |
+| b. ... | Art. 652a |
 | c. Subscription right | Art. 652b |
 | d. Making capital contributions | Art. 652c |
 | e. Increase from equity capital | Art. 652d |
@@ -17731,14 +17790,30 @@ I. Ordinary and authorised capital increase
 | h. Amendment of articles of association and statements required | Art. 652g |
 | i. Entry in the commercial register; nullity of previously issued shares | Art. 652h |
 | II. Contingent capital increase 1. General principle 2. Restrictions 3. Basis in articles of association 4. Protection of shareholders 5. Protection of beneficiaries of conversion or option rights 6. Execution of capital increase a. Exercise of rights; capital contribution b. Audit confirmation c. Amendment of the articles of association d. Entry in the commercial register 7. Deletion | Art. 653 Art. 653a Art. 653b Art. 653c Art. 653d Art. 653e Art. 653f Art. 653g Art. 653h Art. 653i |
-| III. Preference shares 1. Requirements Repealed 2. Status of preference shares | Art. 654 Art. 655 Art. 656 |
-| L. Participation certificates I. Definition; applicable provisions II. Participation and share capital III. Legal position of participation certificate holders 1. In general 2. Notice and resolutions of general meetings | Art. 656a Art. 656b Art. 656c Art. 656d |
-| 3. Representation on the board of directors | Art. 656e |
-| 4. Pecuniary rights |  |
-| a. In general | Art. 656f |
-| b. Subscription rights | Art. 656g |
-| M. Dividend rights certificates Repealed | Art. 657 Art. 658 |
-| N. Own shares I. Restrictions on acquisition II. Consequences of acquisition III. Acquisition by subsidiaries | Art. 659 Art. 659a Art. 659b |
+| III. Preference shares 1. Requirements | Art. 654 |
+
+### Art. 655 <a id="art-655-2"></a>
+
+- 2. Status of preference shares Art. 656
+
+## L. Participation certificates
+
+| I. Definition; applicable provisions | Art. 656a |
+|---|---|
+| II. Participation and share capital | Art. 656b |
+| III. Legal position of participation certificate holders 1. In general 2. Notice and resolutions of general meetings 3. Representation on the board of directors 4. Pecuniary rights a. In general b. Subscription rights | Art. 656c Art. 656d Art. 656e Art. 656f Art. 656g |
+
+## M. Dividend rights certificates Art. 657
+
+### Art. 658 <a id="art-658-2"></a>
+
+## N. Own shares
+
+I. Restrictions on acquisition Art. 659
+
+II. Consequences of acquisition Art. 659a
+
+III. Acquisition by subsidiaries Art. 659b
 
 ## Section Two: Rights and Obligations of Shareholders A. Entitlement to a share of the profits and proceeds of liquidation 
 
@@ -17746,7 +17821,11 @@ I. In general Art. 660
 
 II. Calculation method Art. 661
 
-Repealed Art. 662–663b
+### Art. 662 <a id="art-662-2"></a>
+
+### Art. 662a <a id="art-662a-2"></a>
+
+### Art. 663 Art. 663a and 663b <a id="art-663-2"></a>
 
 ## B. Annual report
 
@@ -17755,9 +17834,15 @@ I. Additional information on companies with listed shares
 - 1. Remuneration Art. 663b<sup>bis</sup>
 - 2. Shareholdings Art. 663c
 
-Repealed Art. 663d–669
+Art. 663d–663h
 
-II. Valuation, revaluation Art. 670
+Art. 664 and 665
+
+### Art. 665a Art. 666 and 667 <a id="art-665a-2"></a>
+
+### Art. 668 <a id="art-668-2"></a>
+
+### Art. 669 II. Valuation, revaluation Art. 670 <a id="art-669-2"></a>
 
 ## C. Reserves
 
@@ -17772,44 +17857,47 @@ I. Legal reserves
 
 ## D. Dividends, interest before commencement of operations and shares of profits paid to board members 
 
-I. Dividends Art. 675
-
-II. Interest before commencement of operations Art. 676
-
-III. Shares of profits paid to board members Art. 677
-
-## E. Return of benefits
-
-| I. In general | Art. 678 |
+| I. Dividends | Art. 675 |
 |---|---|
-| II. Shares of profits paid to board members on insolvency | Art. 679 |
+| II. Interest before commencement of operations | Art. 676 |
+| III. Shares of profits paid to board members | Art. 677 |
+| E. Return of benefits I. In general II. Shares of profits paid to board members on insolvency | Art. 678 Art. 679 |
 | F. Shareholder’s duty to contribute I. Object II. Consequences of default 1. By law and the articles of association 2. Call for performance | Art. 680 Art. 681 Art. 682 |
 | G. Issue and transfer of shares I. Bearer shares II. Registered shares | Art. 683 Art. 684 |
-| H. Restricted transferability I. Statutory restriction II. Restrictions under the articles of association 1. General principles 2. Unlisted registered shares a. Requirements for refusal b. Effect 3. Listed registered shares a. Requirements for refusal b. Duty of notification c. Transfer of rights d. Time limit for refusal 4. Share register a. Entry b. Deletion 5. Registered shares not fully paid in III. Interim certificates | Art. 685 Art. 685a Art. 685b Art. 685c Art. 685d Art. 685e Art. 685f Art. 685g Art. 686 Art. 686a Art. 687 Art. 688 |
+| H. Restricted transferability I. Statutory restriction II. Restrictions under the articles of association 1. General principles 2. Unlisted registered shares a. Requirements for refusal b. Effect 3. Listed registered shares a. Requirements for refusal b. Duty of notification c. Transfer of rights d. Time limit for refusal 4. Share register | Art. 685 Art. 685a Art. 685b Art. 685c Art. 685d Art. 685e Art. 685f Art. 685g |
+| a. Entry | Art. 686 |
+| b. Deletion | Art. 686a |
+| 5. Registered shares not fully paid in | Art. 687 |
+| III. Interim certificates | Art. 688 |
 
 ## J. Personal membership rights
 
 I. Participation in general meetings of shareholders
 
-- 1. General principle Art. 689
-- 2. Entitlement as against the company Art. 689a
-- 3. Representation of the shareholder
-- a. In general Art. 689b
-- b. Governing officer as representative Art. 689c
-- c. Custodian as representative Art. 689d
-- d. Disclosure Art. 689e
-- 4. Multiple beneficiaries Art. 690
-
-II. Unauthorised participation Art. 691 III. Voting rights at general meetings of shareholders
-
-| 1. General principle | Art. 692 |
+| 1. General principle | Art. 689 |
 |---|---|
-| 2. Shares with privileged voting rights | Art. 693 |
-| 3. Entitlement to exercise voting right | Art. 694 |
-| 4. Exclusion of voting right | Art. 695 |
+| 2. Entitlement as against the company | Art. 689a |
+| 3. Representation of the shareholder |  |
+| a. In general | Art. 689b |
+| b. Governing officer as representative | Art. 689c |
+| c. Custodian as representative | Art. 689d |
+| d. Disclosure | Art. 689e |
+| 4. Multiple beneficiaries | Art. 690 |
+| II. Unauthorised participation | Art. 691 |
+| III. Voting rights at general meetings of shareholders 1. General principle 2. Shares with privileged voting rights 3. Entitlement to exercise voting right 4. Exclusion of voting right | Art. 692 Art. 693 Art. 694 Art. 695 |
 | IV. Shareholders’ rights of control 1. Availability of the annual report 2. Information and inspection | Art. 696 Art. 697 |
-| V. Right to instigate a special audit 1. With approval of the general meeting 2. If motion rejected by the general meeting 3. Appointment 4. Audit activities 5. Report 6. Procedure and publication 7. Costs Repealed | Art. 697a Art. 697b Art. 697c Art. 697d Art. 697e Art. 697f Art. 697g Art. 697h |
-| K. Shareholder’s obligation to report I. Notice of acquisition of bearer shares II. Notice of beneficial owner of shares III. Notice to a financial intermediary and obligation of the financial intermediary to provide information IV. Register V. Failure to comply with obligations to give notice | Art. 697i Art. 697j Art. 697k Art. 697l Art. 697m |
+| V. Right to instigate a special audit 1. With approval of the general meeting 2. If motion rejected by the general meeting 3. Appointment 4. Audit activities 5. Report 6. Procedure and publication 7. Costs | Art. 697a Art. 697b Art. 697c Art. 697d Art. 697e Art. 697f Art. 697g |
+
+### Art. 697h <a id="art-697h-2"></a>
+
+## K. Shareholder’s obligation to report
+
+| I. Notice of acquisition of bearer shares | Art. 697i |
+|---|---|
+| II. Notice of beneficial owner of shares | Art. 697j |
+| III. Notice to a financial intermediary and obligation of the financial intermediary to provide information | Art. 697k |
+| IV. Register | Art. 697l |
+| V. Failure to comply with obligations to give notice | Art. 697m |
 
 ## Section Three: Organisation of the Company Limited by Shares A. The General Meeting 
 
@@ -17827,18 +17915,34 @@ II. Unauthorised participation Art. 691 III. Voting rights at general meetings o
 
 I. In general
 
-| 1. Eligibility | Art. 707 |
+- 1. Eligibility Art. 707
+- 2. ... Art. 708
+- 3. Representation of shareholder classes and groups Art. 709
+- 4. Term of office Art. 710
+
+### Art. 711 II. Organisation <a id="art-711-2"></a>
+
+| 1. Chairman and secretary | Art. 712 |
 |---|---|
-| 2. … | Art. 708 |
-| 3. Representation of shareholder classes and groups | Art. 709 |
-| 4. Term of office | Art. 710 |
-| Repealed | Art. 711 |
-| II. Organisation 1. Chairman and secretary 2. Resolutions 3. Void resolutions 4. Right to convene meetings 5. Right to information and inspection | Art. 712 Art. 713 Art. 714 Art. 715 Art. 715a |
+| 2. Resolutions | Art. 713 |
+| 3. Void resolutions | Art. 714 |
+| 4. Right to convene meetings | Art. 715 |
+| 5. Right to information and inspection | Art. 715a |
 | III. Duties 1. In general 2. Non-transferable duties 3. Delegation of business management | Art. 716 Art. 716a Art. 716b |
 | IV. Duty of care and loyalty | Art. 717 |
-| V. Representation 1. In general 2. Scope and restriction 3. Contracts between the company and its representative 3. Signatures 4. Registration 5. Registered attorneys and commercial agents | Art. 718 Art. 718a Art. 718b Art. 719 Art. 720 Art. 721 |
-| VI. Directors’ and officers’ liability | Art. 722 |
-| Repealed | Art. 723–724 |
+
+V. Representation
+
+- 1. In general Art. 718
+- 2. Scope and restriction Art. 718a
+- 3. Contracts between the company and its representative Art. 718b
+- 3. Signatures Art. 719
+- 4. Registration Art. 720
+- 5. Registered attorneys and commercial agents Art. 721
+
+VI. Directors’ and officers’ liability Art. 722
+
+Art. 723–724
 
 VII. Capital loss and overindebtedness
 
@@ -17857,7 +17961,8 @@ I. Audit requirement
 | II. Requirements for the auditor 1. In an ordinary audit 2. In a limited audit | Art. 727b Art. 727c |
 | III. Ordinary audit 1. Independence of the auditor 2. Duties of the auditor a. Subject matter and extent of the audit b. Audit report c. Duty to notify | Art. 728 Art. 728a Art. 728b Art. 728c |
 | IV. Limited audit (Review) 1. Independence of the auditor 2. Duties of the auditor a. Subject matter and extent of the audit b. Audit report c. Duty to notify | Art. 729 Art. 729a Art. 729b Art. 729c |
-| V. Common provisions 1. Appointment of the auditor 2. Term of office of the auditor 3. Information and confidentiality 4. Documentation and safekeeping of documents 5. Approval of the accounts and allocation of profits 6. Special provisions | Art. 730 Art. 730a Art. 730b Art. 730c Art. 731 Art. 731a |
+| V. Common provisions 1. Appointment of the auditor 2. Term of office of the auditor 3. Information and confidentiality 4. Documentation and safekeeping of documents 5. Approval of the accounts and allocation of profits | Art. 730 Art. 730a Art. 730b Art. 730c Art. 731 |
+| 6. Special provisions | Art. 731a |
 
 ## D. Defects in the Organisation of the Company
 
@@ -17865,29 +17970,27 @@ I. Audit requirement
 
 ## Section Four: Reduction of the Share Capital A. Resolution to reduce the capital Art. 732 B. Cancellation of shares in the event of restructuring Art. 732a B. Call on creditors Art. 733 C. Implementation of the reduction Art. 734 D. Reduction in the case of negative net worth Art. 735 Section Five: Dissolution of a Company Limited by Shares A. Dissolution in general 
 
-I. Grounds Art. 736
-
-II. Notification for entry in the commercial register Art. 737
-
-| III. Consequences | Art. 738 |
+| I. Grounds | Art. 736 |
 |---|---|
+| II. Notification for entry in the commercial register | Art. 737 |
+| III. Consequences | Art. 738 |
 | B. Dissolution with liquidation I. Consequences of liquidation; powers II. Appointment and dismissal of the liquidators 1. Appointment 2. Dismissal III. Liquidation process 1. Balance sheet, call on creditors 2. Other duties 3. Protection of creditors 4. Distribution of assets IV. Deletion from the commercial register V. Retention of the share register, accounting records and register | Art. 739 Art. 740 Art. 741 Art. 742 Art. 743 Art. 744 Art. 745 Art. 746 Art. 747 |
 | C. Dissolution without liquidation |  |
-| I. … | Art. 748─750 |
+| I. ... | Art. 748─750 |
 | II. Takeover by a public sector corporation | Art. 751 |
 
 ## Section Six: Liability A. Liability 
 
-| I. For the issue prospectus | Art. 752 |
+| I. ... | Art. 752 |
 |---|---|
 | II. Founder members’ liability | Art. 753 |
 | III. Liability for administration, business management and liquidation | Art. 754 |
 | IV. Auditors’ liability | Art. 755 |
 | B. Damage to the company I. Claims outside insolvency II. Claims in insolvency III. Effect of the resolution of release | Art. 756 Art. 757 Art. 758 |
+| C. Joint and several liability and recourse | Art. 759 |
+| Prescription | Art. 760 |
 
-## C. Joint and several liability and recourse Art. 759 D. Time limits Art. 760 
-
-Repealed Art. 761
+### Art. 761 <a id="art-761-2"></a>
 
 ## Section Seven: Involvement of Public Sector Corporations
 
@@ -17920,9 +18023,7 @@ Repealed Art. 761
 | H. Entry in the commercial register I. Company II. Branch offices | Art. 778 Art. 778a |
 | J. Acquisition of legal personality I. Time; Failure to meet requirements II. Obligations entered into before registration | Art. 779 Art. 779a |
 
-## K. Amendment of the articles of association Art. 780
-
-## L. Increase in the nominal capital Art. 781 M. Reduction of the nominal capital Art. 782 N. Acquisition of own capital contributions Art. 783 Section Two: Rights and Obligations of Company Members A. Capital contributions 
+## K. Amendment of the articles of association Art. 780 L. Increase in the nominal capital Art. 781 M. Reduction of the nominal capital Art. 782 N. Acquisition of own capital contributions Art. 783 Section Two: Rights and Obligations of Company Members A. Capital contributions 
 
 | I. Official document | Art. 784 |
 |---|---|
@@ -17932,7 +18033,9 @@ Repealed Art. 761
 | IV. Entry in the commercial register | Art. 791 |
 | V. Common property | Art. 792 |
 
-## B. Payment of capital contributions Art. 793 C. Liability the company members Art. 794 D. Additional financial and material contributions 
+## B. Payment of capital contributions Art. 793 C. Liability the company members Art. 794 
+
+## D. Additional financial and material contributions
 
 I. Additional financial contributions
 
@@ -17946,9 +18049,7 @@ I. Additional financial contributions
 | III. Retrospective introduction | Art. 797 |
 | E. Dividends, interest, shares of profits I. Dividends II. Interest III. Shares of profits | Art. 798 Art. 798a Art. 798b |
 
-## F. Preferential capital contributions Art. 799 G. Refund of payments Art. 800 
-
-## H. Reserves Art. 801 J. Notification of the annual report Art. 801a K. Right to information and to inspect documents Art. 802 L. Duty of loyalty and prohibition of competition Art. 803 Section Three: Organisation of the Company A. Members' general meeting 
+## F. Preferential capital contributions Art. 799 G. Refund of payments Art. 800 H. Reserves Art. 801 J. Notification of the annual report Art. 801a K. Right to information and to inspect documents Art. 802 L. Duty of loyalty and prohibition of competition Art. 803 Section Three: Organisation of the Company A. Members' general meeting 
 
 | I. Responsibilities | Art. 804 |
 |---|---|
@@ -17957,22 +18058,21 @@ I. Additional financial contributions
 | IV. Right of veto | Art. 807 |
 | V. Resolutions 1. In general 2. Casting vote 3. Important resolutions | Art. 808 Art. 808a Art. 808b |
 | VI. Contesting resolutions of the members' general meeting | Art. 808c |
-| B. Management and representation I. designation the managing director and organisation II. Duties of the managing directors III. Approval by the members' general meeting IV. Duty of care and of loyalty; prohibition of competition V. Equal treatment VI. Representation VII. Removal of managing directors; Revocation of the right to represent the company VIII. Nullity of decisions IX. Liability | Art. 809 Art. 810 Art. 811 Art. 812 Art. 813 Art. 814 Art. 815 Art. 816 Art. 817 |
+| B. Management and representation I. designation the managing director and organisation II. Duties of the managing directors | Art. 809 Art. 810 |
+| III. Approval by the members' general meeting | Art. 811 |
+| IV. Duty of care and of loyalty; prohibition of competition | Art. 812 |
+| V. Equal treatment | Art. 813 |
+| VI. Representation | Art. 814 |
+| VII. Removal of managing directors; Revocation of the right to represent the company | Art. 815 |
+| VIII. Nullity of decisions | Art. 816 |
+| IX. Liability | Art. 817 |
 
 ## C. Auditor Art. 818 D. Defects in the organisation the company Art. 819 E. Loss of capital and overindebtedness Art. 820 Section Four: Dissolution and Resignation A. Dissolution 
 
-I. Grounds Art. 821
-
-II. Consequences Art. 821a
-
-## B. Resignation of company members
-
-| I. Resignation | Art. 822 |
+| I. Grounds | Art. 821 |
 |---|---|
-| II. Follow-up resignations | Art. 822a |
-| III. Exclusion | Art. 823 |
-| IV. Interim measures | Art. 824 |
-| V. Financial settlement 1. Entitlement and amount 2. Payment | Art. 825 Art. 825a |
+| II. Consequences | Art. 821a |
+| B. Resignation of company members I. Resignation II. Follow-up resignations III. Exclusion IV. Interim measures V. Financial settlement 1. Entitlement and amount 2. Payment | Art. 822 Art. 822a Art. 823 Art. 824 Art. 825 Art. 825a |
 
 ## C. Liquidation Art. 826 Section Five: Liability 
 
@@ -17980,21 +18080,22 @@ II. Consequences Art. 821a
 
 ## Title Twenty-Nine: The Cooperative
 
-## Section One: Definition and Establishment A. Cooperatives under the Code of Obligations Art. 828 B. Cooperatives under public law Art. 829 C. Establishment 
+## Section One: Definition and Establishment
 
-I. Requirements
-
-| 1. In general | Art. 830 |
+| A. Cooperatives under the Code of Obligations | Art. 828 |
 |---|---|
-| 2. Number of members | Art. 831 |
-| II. Articles of association 1. Content prescribed by law 2. Further provisions | Art. 832 Art. 833 |
+| B. Cooperatives under public law | Art. 829 |
+| C. Establishment I. Requirements 1. In general 2. Number of members II. Articles of association 1. Content prescribed by law | Art. 830 Art. 831 Art. 832 |
+| 2. Further provisions | Art. 833 |
 | III. Constituent assembly | Art. 834 |
 | IV. Entry in the commercial register 1. Cooperative 2. Branch offices 3. Register of members | Art. 835 Art. 836 Art. 837 |
 | V. Acquisition of legal personality | Art. 838 |
 
 ## Section Two: Acquisition of Membership A. General principle Art. 839 B. Declaration of accession Art. 840 C. In connection with an insurance policy Art. 841 Section Three: Loss of Membership A. Departure 
 
-I. Freedom to leave Art. 842 II. Restriction of departure Art. 843
+I. Freedom to leave Art. 842
+
+II. Restriction of departure Art. 843
 
 III. Notice and timing of departure Art. 844
 
@@ -18011,18 +18112,14 @@ II. By transfer of land or commercial exploitation Art. 850
 | I. Voting right | Art. 855 |
 |---|---|
 | II. Control by the members 1. Disclosure of the balance sheet 2. Release of information | Art. 856 Art. 857 |
-| III. Rights to share the net profit 1. … 2. Profit distribution principles 3. Duty to form and accumulate a reserve fund 4. Net profit at credit cooperatives 5. Welfare funds 6. Further allocations to reserves | Art. 858 Art. 859 Art. 860 Art. 861 Art. 862 Art. 863 |
+| III. Rights to share the net profit 1. ... | Art. 858 |
+| 2. Profit distribution principles | Art. 859 |
+| 3. Duty to form and accumulate a reserve fund | Art. 860 |
+| 4. Net profit at credit cooperatives | Art. 861 |
+| 5. Welfare funds | Art. 862 |
+| 6. Further allocations to reserves | Art. 863 |
 | IV. Entitlement to settlement 1. Under the articles of association 2. By law | Art. 864 Art. 865 |
-| E. Duties I. Duty of loyalty II. Duty to make contributions III. Liability 1. Of the cooperative 2. Of the members a. Unlimited liability | Art. 866 Art. 867 Art. 868 Art. 869 |
-| b. Limited liability | Art. 870 |
-| c. Liability to make additional contributions | Art. 871 |
-| d. Inadmissible restrictions | Art. 872 |
-| e. Procedure in insolvency | Art. 873 |
-| f. Amendment of liability provisions | Art. 874 |
-| g. Liability of new members | Art. 875 |
-| h. Liability after departure or dissolution | Art. 876 |
-| i. Notification of accessions and departures for entry in the commercial register | Art. 877 |
-| k. Limitation periods for liability | Art. 878 |
+| E. Duties I. Duty of loyalty II. Duty to make contributions III. Liability 1. Of the cooperative 2. Of the members a. Unlimited liability b. Limited liability c. Liability to make additional contributions d. Inadmissible restrictions e. Procedure in insolvency f. Amendment of liability provisions g. Liability of new members h. Liability after departure or dissolution i. Notification of accessions and departures for entry in the commercial register k. Prescriptive periods for liability | Art. 866 Art. 867 Art. 868 Art. 869 Art. 870 Art. 871 Art. 872 Art. 873 Art. 874 Art. 875 Art. 876 Art. 877 Art. 878 |
 
 ## Section Five: Organisation of the Cooperative A. General assembly of members 
 
@@ -18033,7 +18130,9 @@ II. By transfer of land or commercial exploitation Art. 850
 | IV. Voting rights | Art. 885 |
 | V. Representation | Art. 886 |
 | VI. Exclusion of voting rights | Art. 887 |
-| VII. Resolutions 1. In general 2. Increase of members’ obligations | Art. 888 Art. 889 |
+| VII. Resolutions |  |
+| 1. In general | Art. 888 |
+| 2. Increase of members’ obligations | Art. 889 |
 | VIII. Dismissal of the directors and the auditor | Art. 890 |
 | IX. Challenging resolutions of the general assembly | Art. 891 |
 | X. Assembly of delegates | Art. 892 |
@@ -18045,25 +18144,30 @@ I. Eligibility
 
 | 1. Membership | Art. 894 |
 |---|---|
-| 2…. | Art. 895 |
+| 2.... | Art. 895 |
 | II. Term of office | Art. 896 |
 | III. Administrative committees | Art. 897 |
-| IV. Business management and representation 1. Delegation 2. Scope and restriction | Art. 898 Art. 899 |
-| 3. Contracts between the cooperative and its representatives | Art. 899a |
-| 4. Signatures | Art. 900 |
-| 5. Entry | Art. 901 |
+| IV. Business management and representation 1. Delegation 2. Scope and restriction 3. Contracts between the cooperative and its representatives 4. Signatures 5. Entry | Art. 898 Art. 899 Art. 899a Art. 900 Art. 901 |
 | V. Duties 1. In general 2. Duty to notify capital loss and overindebtedness | Art. 902 Art. 903 |
 | VI. Return of payments to members | Art. 904 |
 | VII. Dismissal and suspension | Art. 905 |
 | C. Auditor I. In general II. Verification of the membership list | Art. 906 Art. 907 |
-| D. Defects in organisation Repealed | Art. 908 Art. 909 and 910 |
-| Section Six: Dissolution of the Cooperative A. Grounds for dissolution B. Notification for entry in the commercial register C. Liquidation, distribution of assets D. … E. Takeover by a public sector corporation | Art. 911 Art. 912 Art. 913 Art. 914 Art. 915 |
 
-## Section Seven: Liability A. Liability to the cooperative Art. 916 B. Liability to the cooperative, members and creditors Art. 917 C. Joint and several liability and recourse Art. 918 D. Time limits Art. 919 E. Liability in credit and insurance cooperatives Art. 920 Section Eight: Cooperative Unions 
+## D. Defects in organisation Art. 908
 
-| A. Requirements | Art. 921 |
-|---|---|
-| B. Organisation I. Assembly of delegates II. Board of directors III. Monitoring, challenge IV. Exclusion of new obligations | Art. 922 Art. 923 Art. 924 Art. 925 |
+Art. 909 and 910
+
+## Section Six: Dissolution of the Cooperative A. Grounds for dissolution Art. 911 B. Notification for entry in the commercial register Art. 912 C. Liquidation, distribution of assets Art. 913 D. ... Art. 914 E. Takeover by a public sector corporation Art. 915 Section Seven: Liability A. Liability to the cooperative Art. 916 
+
+## B. Liability to the cooperative, members and creditors Art. 917 C. Joint and several liability and recourse Art. 918 D. Prescription Art. 919 E. Liability in credit and insurance cooperatives Art. 920 Section Eight: Cooperative Unions A. Requirements Art. 921 B. Organisation 
+
+I. Assembly of delegates Art. 922
+
+II. Board of directors Art. 923
+
+III. Monitoring, challenge Art. 924
+
+IV. Exclusion of new obligations Art. 925
 
 ## Section Nine: Involvement of Public Sector Corporations
 
@@ -18079,25 +18183,38 @@ I. Eligibility
 | III. Federal Council ordinances 1. In general 2. Electronic commercial registers | Art. 929 Art. 929a |
 | IV. Public register | Art. 930 |
 | V. Swiss Official Gazette of Commerce | Art. 931 |
-| B. Entries I. Application II. Entry into force III. Effects IV. Entry in the commercial register 1. Right and duty 2. Branch offices 3. Implementing provisions 4. Business Identification number V. Changes VI. Deletion 1. Duty to delete 2. Ex officio deletion 3. Executive officers and powers of representation VII. Insolvency of commercial enterprises and cooperatives VIII. Duties of the registrar 1. Duty of verification 2. Reminder, ex officio entry 3. Application to the court or supervisory authority IX. Failure to comply with provisions 1. Liability for losses 2. Administrative fines | Art. 931a Art. 932 Art. 933 Art. 934 Art. 935 Art. 936 Art. 936a Art. 937 Art. 938 Art. 938a Art. 938b Art. 939 Art. 940 Art. 941 Art. 941a Art. 942 Art. 943 |
+| B. Entries I. Application II. Entry into force III. Effects IV. Entry in the commercial register 1. Right and duty 2. Branch offices 3. Implementing provisions 4. Business Identification number V. Changes VI. Deletion | Art. 931a Art. 932 Art. 933 Art. 934 Art. 935 Art. 936 Art. 936a Art. 937 |
+| 1. Duty to delete | Art. 938 |
+| 2. Ex officio deletion | Art. 938a |
+| 3. Executive officers and powers of representation | Art. 938b |
+| VII. Insolvency of commercial enterprises and cooperatives | Art. 939 |
+| VIII. Duties of the registrar 1. Duty of verification 2. Reminder, ex officio entry 3. Application to the court or supervisory authority | Art. 940 Art. 941 Art. 941a |
+| IX. Failure to comply with provisions 1. Liability for losses 2. Administrative fines | Art. 942 Art. 943 |
+
+## Articles from the revised Title Thirty that are already in force C. Central databases Art. 928b D. OASI number and personal number Art. 928c 
 
 ## Title Thirty-One: Business Names
 
 ## A. General principles of business name composition
 
-I. General provisions Art. 944
-
-II. Names of sole proprietorships
-
-| 1. Essential content | Art. 945 |
+| I. General provisions | Art. 944 |
 |---|---|
-| 2. Exclusivity of the registered business name | Art. 946 |
-| III. Company names Repealed Art. 947 Repealed 1. Composition of the business name 2. Exclusivity of the registered business name | and 948 Art. 949 Art. 950 Art. 951 |
-| IV. Branch offices | Art. 952 |
-| V. … | Art. 953 |
-| VI. Change of name | Art. 954 |
+| II. Names of sole proprietorships 1. Essential content 2. Exclusivity of the registered business name | Art. 945 Art. 946 |
 
-## B. Obligation to use business and other names Art. 954a C. Monitoring Art. 955 D. Reservation of others provisions of federal law Art. 995a E. Protection of business names Art. 956 
+Art. 947 and 948
+
+### Art. 949 III. Company names <a id="art-949-2"></a>
+
+- 1. Composition of the business name Art. 950
+- 2. Exclusivity of the registered business name Art. 951
+
+IV. Branch offices Art. 952
+
+V. ... Art. 953
+
+VI. Change of name Art. 954
+
+## B. Obligation to use business and other names Art. 954a C. Monitoring Art. 955 D. Reservation of other provisions of federal law Art. 955a E. Protection of business names Art. 956 
 
 ## Title Thirty-Two: Commercial Accounting and Financial Reporting 
 
@@ -18115,29 +18232,32 @@ I. Purpose of the balance sheet, duty to prepare a balance sheet and balance she
 
 II. Minimum structure Art. 959a
 
-## B. Profit and loss account; minimum structure Art. 959b C. Notes to the accounts Art. 959c 
-
-## D. Valuation
+## B. Profit and loss account; minimum structure Art. 959b C. Notes to the accounts Art. 959c D. Valuation 
 
 | I. Principles | Art. 960 |
 |---|---|
 | II. Assets 1. In general 2. Assets with observable market prices 3. Inventories and non-invoiced services 4. Capital assets | Art. 960a Art. 960b Art. 960c Art. 960d |
 | III. Liabilities | Art. 960e |
-| Section Three: Financial Report for Larger Undertakings A. Additional requirements for the annual report B. Additional information in the notes to the annual accounts C. Cash flow statement D. Management report E. Simplification due to consolidated accounts | Art. 961 Art. 961a Art. 961b Art. 961c Art. 961d |
 
-## Section Four: Financial Statements in accordance with Recognised Financial Reporting Standards A. General Art. 962 B. Recognised financial reporting standards Art. 962a Section Five: Consolidated accounts A. Duty to prepare Art. 963 B. Exemption from the duty to prepare accounts Art. 963a C. Recognised financial reporting standards Art. 963b 
+## Section Three: Financial Report for Larger Undertakings
+
+| A. Additional requirements for the annual report | Art. 961 |
+|---|---|
+| B. Additional information in the notes to the annual accounts | Art. 961a |
+| C. Cash flow statement | Art. 961b |
+| D. Management report | Art. 961c |
+
+## E. Simplification due to consolidated accounts Art. 961d Section Four: Financial Statements in accordance with Recognised Financial Reporting Standards A. General Art. 962 B. Recognised financial reporting standards Art. 962a Section Five: Consolidated accounts A. Duty to prepare Art. 963 B. Exemption from the duty to prepare accounts Art. 963a C. Recognised financial reporting standards Art. 963b 
 
 ### Art. 964 <a id="art-964-2"></a>
 
 ## Division Five: Negotiable Securities Title Thirty-Three: Registered Securities, Bearer Securities and Instruments to Order 
 
-## Section One: General Provisions
+## Section One: General Provisions A. Definition of negotiable security Art. 965 B. Obligation under the security Art. 966 C. Transfer of the security 
 
-| A. Definition of negotiable security | Art. 965 |
+| I. General form | Art. 967 |
 |---|---|
-| B. Obligation under the security | Art. 966 |
-| C. Transfer of the security I. General form II. Endorsement 1. Form | Art. 967 Art. 968 |
-| 2. Effect | Art. 969 |
+| II. Endorsement 1. Form 2. Effect | Art. 968 Art. 969 |
 
 ## D. Conversion Art. 970 E. Cancellation 
 
@@ -18152,65 +18272,85 @@ I. As a general rule Art. 975
 
 II. With qualified bearer securities Art. 976
 
-## C. Cancellation Art. 977 Section Three: Bearer Securities A. Definition Art. 978 B. Obligor’s defences 
+## C. Cancellation Art. 977 Section Three: Bearer Securities 
 
-I. In general Art. 979
+| A. Definition | Art. 978 |
+|---|---|
+| B. Obligor’s defences I. In general II. In the case of bearer coupons | Art. 979 Art. 980 |
+| C. Cancellation I. In general 1. Application 2. Attachment order 3. Public call for presentation, time limit 4. Form of public notice 5. Effect a. Where the security is presented b. Where the security is not presented II. Of coupons in particular III. In the case of banknotes and the like | Art. 981 Art. 982 Art. 983 Art. 984 Art. 985 Art. 986 Art. 987 Art. 988 |
+| D. Mortgage certificates | Art. 989 |
 
-II. In the case of bearer coupons Art. 980
-
-## C. Cancellation
-
-I. In general
-
-- 1. Application Art. 981
-- 2. Attachment order Art. 982
-- 3. Public call for presentation, time limit Art. 983
-- 4. Form of public notice Art. 984
-- 5. Effect
-- a. Where the security is presented Art. 985
-- b. Where the security is not presented Art. 986
-
-II. Of coupons in particular Art. 987
-
-III. In the case of banknotes and the like Art. 988
-
-## D. Mortgage certificates Art. 989 Section Four: Bills and Notes A. Capacity to incur Liability as a party to a Bill 
+## Section Four: Bills and Notes A. Capacity to incur Liability as a party to a Bill 
 
 ### Art. 990 <a id="art-990-2"></a>
 
 ## B. The Bill of Exchange I. Drawing and Formal Requirements of Bills of Exchange 
 
-| 1. Requirements | Art. 991 |
-|---|---|
-| 2. Required content lacking | Art. 992 |
-| 3. Types | Art. 993 |
-| 4. Payment of domiciled bills | Art. 994 |
-| 5. Promise of interest | Art. 995 |
-| 6. Discrepancy in specification of bill amount | Art. 996 |
-| 7. Signatures of persons lacking capacity | Art. 997 |
-| 8. Unauthorised signature | Art. 998 |
-| 9. Liability of the drawer | Art. 999 |
-| 10. Blank bill | Art. 1000 |
-| II. Endorsement 1. Transferability 2. Requirements 3. Form 4. Effects a. Transfer function b. Guarantee function c. Proof of bearer’s entitlement 5. Defences 6. Procuration endorsement 7. Pledging endorsement 8. Subsequent endorsement | Art. 1001 Art. 1002 Art. 1003 Art. 1004 Art. 1005 Art. 1006 Art. 1007 Art. 1008 Art. 1009 Art. 1010 |
-| III. Acceptance 1. Right to present bill 2. Presentation compulsory or prohibited 3. Duty to present after-sight bills 4. Repeat presentation 5. Form of acceptance 6. Restrictions on acceptance 7. Domiciliate and bill domicile | Art. 1011 Art. 1012 Art. 1013 Art. 1014 Art. 1015 Art. 1016 Art. 1017 |
+### 1. Requirements Art. 991
 
-### 8. Effect of acceptance
+### 2. Required content lacking Art. 992
 
-| a. In general | Art. 1018 |
+### 3. Types Art. 993
+
+### 4. Payment of domiciled bills Art. 994
+
+### 5. Promise of interest Art. 995
+
+### 6. Discrepancy in specification of bill amount Art. 996
+
+### 7. Signatures of persons lacking capacity Art. 997
+
+### 8. Unauthorised signature Art. 998
+
+### 9. Liability of the drawer Art. 999
+
+### 10. Blank bill Art. 1000
+
+## II. Endorsement
+
+| 1. Transferability | Art. 1001 |
 |---|---|
-| b. In the case of deletion | Art. 1019 |
+| 2. Requirements | Art. 1002 |
+| 3. Form | Art. 1003 |
+| 4. Effects a. Transfer function b. Guarantee function c. Proof of bearer’s entitlement | Art. 1004 Art. 1005 Art. 1006 |
+| 5. Defences | Art. 1007 |
+| 6. Procuration endorsement | Art. 1008 |
+| 7. Pledging endorsement | Art. 1009 |
+| 8. Subsequent endorsement | Art. 1010 |
+| III. Acceptance 1. Right to present bill 2. Presentation compulsory or prohibited 3. Duty to present after-sight bills 4. Repeat presentation 5. Form of acceptance 6. Restrictions on acceptance 7. Domiciliate and bill domicile 8. Effect of acceptance a. In general b. In the case of deletion | Art. 1011 Art. 1012 Art. 1013 Art. 1014 Art. 1015 Art. 1016 Art. 1017 Art. 1018 Art. 1019 |
 | IV. Bill Guarantees 1. Bill guarantor 2. Form 3. Effects | Art. 1020 Art. 1021 Art. 1022 |
 | V. Maturity 1. In general 2. In the case of sight bills 3. In the case of after-sight bills 4. Computation of time limits 5. Computation by the old method | Art. 1023 Art. 1024 Art. 1025 Art. 1026 Art. 1027 |
-| VI. Payment 1. Presentation for payment 2. Right to receipt, part payment 3. Payment before and at maturity 4. Payment in foreign currency 5. Deposit | Art. 1028 Art. 1029 Art. 1030 Art. 1031 Art. 1032 |
 
-## VII. Recourse in the event of Non-Acceptance and Non-Payment 
+## VI. Payment
 
-| 1. Recourse of the holder | Art. 1033 |
-|---|---|
-| 2. Protest a. Time limits and requirements b. Responsibility c. Content d. Form e. For partial acceptance f. Against several persons g. Copy of the protest document h. Defective protest | Art. 1034 Art. 1035 Art. 1036 Art. 1037 Art. 1038 Art. 1039 Art. 1040 Art. 1041 |
-| 3. Notification | Art. 1042 |
-| 4. Waiver of protest | Art. 1043 |
-| 5. Joint and several liability of the parties | Art. 1044 |
+### 1. Presentation for payment Art. 1028
+
+### 2. Right to receipt, part payment Art. 1029
+
+### 3. Payment before and at maturity Art. 1030
+
+### 4. Payment in foreign currency Art. 1031
+
+### 5. Deposit Art. 1032 VII. Recourse in the event of Non-Acceptance and Non-Payment 
+
+### 1. Recourse of the holder Art. 1033
+
+### 2. Protest
+
+- a. Time limits and requirements Art. 1034
+- b. Responsibility Art. 1035
+- c. Content Art. 1036
+- d. Form Art. 1037
+- e. For partial acceptance Art. 1038
+- f. Against several persons Art. 1039
+- g. Copy of the protest document Art. 1040
+- h. Defective protest Art. 1041
+
+### 3. Notification Art. 1042
+
+### 4. Waiver of protest Art. 1043
+
+### 5. Joint and several liability of the parties Art. 1044
 
 ### 6. Nature of recourse
 
@@ -18252,14 +18392,11 @@ III. In the case of banknotes and the like Art. 988
 
 ### Art. 1068 <a id="art-1068-2"></a>
 
-## XII. Time Limits
+## XII. Prescription
 
-### 1. Limitation periods Art. 1069
-
-### 2. Interruption
-
-- a. Grounds Art. 1070
-- b. Effects Art. 1071
+| 1. Prescriptive periods | Art. 1069 |
+|---|---|
+| 2. Interruption a. Grounds b. Effects | Art. 1070 Art. 1071 |
 
 ## XIII. Cancellation
 
@@ -18269,45 +18406,39 @@ III. In the case of banknotes and the like Art. 988
 
 ### 3. Unknown holder
 
-| a. Duties of the applicant | Art. 1074 |
-|---|---|
-| b. Public call for presentation | Art. 1075 |
-| c. Time limits | Art. 1076 |
-| d. Publication | Art. 1077 |
-| 4. Effect a. If the bill is presented b. If the bill is not presented | Art. 1078 Art. 1079 |
+- a. Duties of the applicant Art. 1074
+- b. Public call for presentation Art. 1075
+- c. Time limits Art. 1076
+- d. Publication Art. 1077
+
+### 4. Effect
+
+- a. If the bill is presented Art. 1078
+- b. If the bill is not presented Art. 1079
 
 ### 5. Court orders Art. 1080 XIV. General Provisions 
 
 ### 1. Setting time limits
 
-- a. Holidays Art. 1081
-- b. Computing time limits Art. 1082
-- c. Exclusion of days of respite Art. 1083
-
-### 2. Place for actions in connection with bills of exchange Art. 1084
-
-### 3. Signature by hand; blind person’s signature Art. 1085 XV. Applicable Jurisdiction 
-
-### 1. Capacity to incur liability as a party to a bill Art. 1086
-
-### 2. Form and time limits of declaration on bills of exchange
-
-| a. In general | Art. 1087 |
+| a. Holidays | Art. 1081 |
 |---|---|
-| b. Actions to exercise and safeguard rights under bills of exchange | Art. 1088 |
-| c. Exercise of right of recourse | Art. 1089 |
-| 3. Effect of declarations on bills of exchange a. In general b. Partial acceptance and part payment c. Payment d. Claims for unjust enrichment | Art. 1090 Art. 1091 Art. 1092 Art. 1093 |
-| e. Devolution of cover | Art. 1094 |
-| f. Annulment | Art. 1095 |
+| b. Computing time limits | Art. 1082 |
+| c. Exclusion of days of respite | Art. 1083 |
+| 2. Place for actions in connection with bills of exchange | Art. 1084 |
+| 3. Signature by hand; blind person’s signature | Art. 1085 |
+| XV. Applicable Jurisdiction 1. Capacity to incur liability as a party to a bill 2. Form and time limits of declaration on bills of exchange a. In general b. Actions to exercise and safeguard rights under bills of exchange c. Exercise of right of recourse 3. Effect of declarations on bills of exchange a. In general b. Partial acceptance and part payment c. Payment d. Claims for unjust enrichment e. Devolution of cover f. Annulment | Art. 1086 Art. 1087 Art. 1088 Art. 1089 Art. 1090 Art. 1091 Art. 1092 Art. 1093 Art. 1094 Art. 1095 |
 | C. The Promissory Note 1. Requirements 2. Required content lacking 3. Reference to bill of exchange 4. Liability of the maker; presentation for sight | Art. 1096 Art. 1097 Art. 1098 Art. 1099 |
 
 ## Section Five: The Cheque I. Issue and Formal Requirements of Cheques 
 
-| 1. Requirements | Art. 1100 |
-|---|---|
-| 2. Required content lacking | Art. 1101 |
-| 3. Capacity to act as drawee | Art. 1102 |
+### 1. Requirements Art. 1100
+
+### 2. Required content lacking Art. 1101
+
+### 3. Capacity to act as drawee Art. 1102
+
 | 4. Cover requirement | Art. 1103 |
+|---|---|
 | 5. Exclusion of acceptance | Art. 1104 |
 | 6. Designation of payee | Art. 1105 |
 | 7. Interest comment | Art. 1106 |
@@ -18325,19 +18456,23 @@ III. In the case of banknotes and the like Art. 988
 | 2. Presentation for payment | Art. 1116 |
 | 3. Computation by the old method | Art. 1117 |
 | 4. Delivery to clearing house | Art. 1118 |
-| 5. Revocation a. In general | Art. 1119 |
-| b. Death, incapacity, bankruptcy | Art. 1120 |
+| 5. Revocation a. In general b. Death, incapacity, bankruptcy | Art. 1119 Art. 1120 |
+| 6. Verification of endorsements | Art. 1121 |
+| 7. Payment in foreign currency | Art. 1122 |
 
-### 6. Verification of endorsements Art. 1121
-
-### 7. Payment in foreign currency Art. 1122 V. The Crossed Cheque and the Account-Payee-Only Cheque 
+## V. The Crossed Cheque and the Account-Payee-Only Cheque 
 
 ### 1. Crossed cheques
 
 | a. Definition | Art. 1123 |
 |---|---|
 | b. Effects | Art. 1124 |
-| 2. Account-payee-only cheques a. In general b. Bearer’s rights in the event of insolvency, suspension of payments, compulsory execution c. Bearer’s rights in the event of refusal of account credit or settlement | Art. 1125 Art. 1126 Art. 1127 |
+| 2. Account-payee-only cheques a. In general b. Bearer’s rights in the event of insolvency, suspension of payments, compulsory execution | Art. 1125 Art. 1126 |
+
+- c. Bearer’s rights in the event of refusal of account credit or
+
+| settlement | Art. 1127 |
+|---|---|
 | VI. Recourse for Non-Payment 1. Bearer’s rights of recourse 2. Protest, time limits 3. Object of recourse 4. Exceptions in the case of force majeure | Art. 1128 Art. 1129 Art. 1130 Art. 1131 |
 
 ## VII. Forged Cheques
@@ -18348,7 +18483,7 @@ III. In the case of banknotes and the like Art. 988
 
 ### Art. 1133 <a id="art-1133-2"></a>
 
-## IX. Time Limits
+## IX. Prescription
 
 ### Art. 1134 <a id="art-1134-2"></a>
 
@@ -18357,9 +18492,7 @@ III. In the case of banknotes and the like Art. 988
 | 1. Definition of ‘banker’ | Art. 1135 |
 |---|---|
 | 2. Setting time limits a. Holidays b. Computing time limits | Art. 1136 Art. 1137 |
-| XI. Applicable Jurisdiction 1. Capacity to act as drawee of a cheque 2. Form and time limits for declarations on cheques 3. Effect of cheque declarations a. Law of the place of issue | Art. 1138 Art. 1139 Art. 1040 |
-| b. Law of the place of payment | Art. 1141 |
-| c. Law of domicile | Art. 1142 |
+| XI. Applicable Jurisdiction 1. Capacity to act as drawee of a cheque 2. Form and time limits for declarations on cheques 3. Effect of cheque declarations a. Law of the place of issue b. Law of the place of payment c. Law of domicile | Art. 1138 Art. 1139 Art. 1040 Art. 1141 Art. 1142 |
 
 ## XII. Applicability of the Law on Bills of Exchange
 
@@ -18390,7 +18523,7 @@ II. Promise to pay to order Art. 1151
 
 ## Title Thirty-Four: Bonds
 
-## Section One: Obligation to publish a Prospectus when issuing Bonds 
+## Section One: ...
 
 ### Art. 1156 <a id="art-1156-2"></a>
 
@@ -18398,7 +18531,7 @@ II. Promise to pay to order Art. 1151
 
 | I. Appointment | Art. 1158 |
 |---|---|
-| II. Powers 1. In general 2. Monitoring of the borrower 3. In the case of bonds secured by pledge | Art. 1159 Art. 1160 Art. 1161 |
+| II. Powers 1. In general 2. Monitoring of the borrower 3. In the case of bonds secured by a charge | Art. 1159 Art. 1160 Art. 1161 |
 | III. Lapse of authority | Art. 1162 |
 | IV. Costs | Art. 1163 |
 | C. Creditors’ meeting I. In general II. Convocation 1. In general 2. Moratorium III. Holding the meeting 1. Voting right 2. Representation of individual bond creditors IV. Procedure | Art. 1164 Art. 1165 Art. 1166 Art. 1167 Art. 1168 Art. 1169 |
@@ -18427,20 +18560,18 @@ I. Encroachment on creditors’ rights
 
 ## F. Mandatory law Art. 1186
 
-## Transitional Provisions of the Federal Act of
-
-### 30 March 1911 Final Provisions on the Amendment of 23 March 1962 
+## Transitional Provisions to the Federal Act of 30 March 1911 Final Provisions to the Amendment of 23 March 1962 
 
 ## A. Preferential payments on bankruptcy Art. 1 B. Unfair competition Art. 2 C. Transitional law Art. 3 D. Entry into force Art. 4 
 
-## Transitional Provisions on the Amendment of
+## Transitional Provisions to the Amendment of
 
 ### 16 December 2005
 
-| A. General rule | Art. 1 |
-|---|---|
-| B. Deadline for amendments | Art. 2 |
+## A. General rule Art. 1 B. Deadline for amendments Art. 2 
+
 | C. Payment of contributions | Art. 3 |
+|---|---|
 | D. Participation certificates and dividend rights certificates | Art. 4 |
 | E. Own capital contributions | Art. 5 |
 | F. duty to pay in further capital | Art. 6 |
@@ -18450,9 +18581,7 @@ I. Encroachment on creditors’ rights
 | K. Cancellation of shares and capital contributions in the event of restructuring | Art. 10 |
 | L. Exclusivity of registered business names | Art. 11 |
 
-## Transitional Provision to the Amendment of
-
-### 17 June 2011 Transitional Provision to the Amendment of 
+## Transitional Provision to the Amendment of 17 June 2011 Transitional Provision to the Amendment of 
 
 ### 23 December 2011
 
@@ -18462,19 +18591,33 @@ I. Encroachment on creditors’ rights
 
 ### 12 December 2014
 
-## A. General rule Art. 1
-
-## B. Adapting articles of association and regulations Art. 2 C. Obligations to give notice Art. 3 
+## A. General rule Art. 1 B. Adapting articles of association and regulations Art. 2 C. Obligations to give notice Art. 3 
 
 ## Transitional Provisions to the Amendment of
 
-### 15 September 2014
+### 25 September 2015
 
-## A. General rule Art. 1 B. Amendments of registered business names Art. 2 C. Exclusivity of the registered business name Art. 3 
+## A. General rule Art. 1 B. Amendment of registered business names Art. 2 C. Exclusivity of the registered business name Art. 3 
+
+## Transitional provisions to the Amendment of 21 June 2019 
+
+## A. General provisions Art. 1 B. Reporting exceptions to the commercial register office Art. 2 
+
+## C. Companies without listed equity securities with bearer shares not organised as intermediated securities 
+
+| 1. Scope of application | Art. 3 |
+|---|---|
+| 2. Conversion of bearer shares into registered shares | Art. 4 |
+| 3. Amendment to the articles of association and entry in the commercial register | Art. 5 |
+| 4. Updating of the share register and suspension of rights | Art. 6 |
+| 5. Retrospective notice | Art. 7 |
+| 6. Permanent loss of shareholder status | Art. 8 |
 
 ## Final Provisions on Title Eight and Title Eight<sup>bis</sup>
 
-### Art. 1 Repealed Art. 2–4 <a id="art-1-13"></a>
+### Art. 1 <a id="art-1-13"></a>
+
+### Art. 2–4 <a id="art-2-13"></a> <a id="art-3-12"></a> <a id="art-4-9"></a>
 
 ### Art. 5 <a id="art-5-8"></a>
 
@@ -18484,7 +18627,7 @@ I. Encroachment on creditors’ rights
 
 ## Amendment of the CO Art. 1 Amendment of the CC Art. 2 Amendment of the Insurance Contracts Act Art. 3 Amendment of the Agriculture Act Art. 4 Amendment of the Employment Act Art. 5 Repeal of federal law provisions Art. 6 Amendment of legal relations governed by the old law Art. 7 Commencement of the Act Art. 8 
 
-## Final Provisions on the Fourth Section of Title XIII
+## Final Provisions on the Fourth Section of Title XIII.
 
 ## A. Transitional law Art. 1 B. Preferential payments on bankruptcy Art. 2 C. Entry into force Art. 3 
 
@@ -18493,8 +18636,15 @@ I. Encroachment on creditors’ rights
 | A. Scope of application of the Final Title | Art. 1 |
 |---|---|
 | B. Adaptation of existing companies to the new law I. In general | Art. 2 |
-| II. Welfare schemes Repealed | Art. 3 Art. 4 |
-| C. Balance sheet provisions I. Exception for extraordinary circumstances II. … | Art. 5 Art. 6 |
+| II. Welfare schemes | Art. 3 |
+
+### Art. 4 <a id="art-4-10"></a>
+
+## C. Balance sheet provisions
+
+I. Exception for extraordinary circumstances Art. 5
+
+II. ... Art. 6
 
 ## D. Conditions for liability of members Art. 7 E. Business names Art. 8 F. Securities 
 
@@ -18503,7 +18653,7 @@ I. Encroachment on creditors’ rights
 | II. Shares 1. Nominal value 2. Bearer shares not fully paid up | Art. 10 Art. 11 |
 | III. Bills of exchange and cheques | Art. 12 |
 
-## G. Community of creditors Art. 13 H. … Art. 14 J. Amendment of the Debt Collection and Bankruptcy Act Art. 15 K. Relationship to the Banking Act 
+## G. Community of creditors Art. 13 H. ... Art. 14 J. Amendment of the Debt Collection and Bankruptcy Act Art. 15 K. Relationship to the Banking Act 
 
 I. General reservation Art. 16
 
@@ -18521,7 +18671,7 @@ II. Amendment of individual provisions Art. 17
 
 ## C. Amendment of federal legislation Art. 7 D. Referendum Art. 8 E. Commencement Art. 9 
 
-## Final Provisions on the Second Section of Title XXXIV.
+## Final Provisions on the Second Section of Title XXXIV
 
 <sup>1982</sup> 1676 Annex No 6, 1988 640, 1989 504 Art. 33 No c, 1991 362 No II 51 857 Annex No 25 2611, 1992 1860 Art. 75 No 5 1986 Art. 36 para. 1, 1993 1410 Art. 92 No 4 1571 2080 Annex No 11, 1994 28, 1995 1469 Art. 59 No 3 1837 3517 No I 2, 1996 2588 Annex No 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Annex No c] 
 
