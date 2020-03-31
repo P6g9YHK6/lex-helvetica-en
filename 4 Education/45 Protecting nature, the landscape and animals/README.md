@@ -8,7 +8,7 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [451](451%20Federal%20Act%20on%20the%20Protection%20of%20Nature%20and%20Cultural%20Heritage%20%28NCHA%29.md) | Federal Act of 1 July 1966 on the Protection of Nature and Cultural Heritage (NCHA) | NCHA | 1967-01-01 | 2017-01-01 ([AS 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
+| [451](451%20Federal%20Act%20on%20the%20Protection%20of%20Nature%20and%20Cultural%20Heritage%20%28NCHA%29.md) | Federal Act of 1 July 1966 on the Protection of Nature and Cultural Heritage (NCHA) | NCHA | 1967-01-01 | 2020-04-01 ([AS 2020 1217](https://fedlex.data.admin.ch/eli/oc/2020/229)) |
 | [451.1](451.1%20Ordinance%20on%20the%20Protection%20of%20Nature%20and%20Cultural%20Heritage%20%28NCHO%29.md) | Ordinance of 16 January 1991 on the Protection of Nature and Cultural Heritage (NCHO) | NCHO | 1991-02-01 | 2017-06-01 ([AS 2017 2815](https://fedlex.data.admin.ch/eli/oc/2017/290)) |
 | [451.36](451.36%20Ordinance%20on%20Parks%20of%20National%20Importance%20%28Parks%20Ordinance%2C%20ParkO%29.md) | Ordinance of 7 November 2007 on Parks of National Importance (Parks Ordinance, ParkO) | ParkO | 2007-12-01 | 2018-04-01 ([AS 2018 959](https://fedlex.data.admin.ch/eli/oc/2018/134)) |
 | [451.61](451.61%20Ordinance%20on%20the%20Nagoya%20Protocol%20on%20Access%20to%20Genetic%20Resources%20and%20the%20Fair%E2%80%A6%20%28Nagoya%20Ordinance%2C%20NagO%29.md) | Ordinance of 11 December 2015 on the Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization (Nagoya Ordinance, NagO) | NagO | 2016-02-01 | 2017-01-01 ([AS 2016 277](https://fedlex.data.admin.ch/eli/oc/2016/39)) |
