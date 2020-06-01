@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 220+ | 1994 | 590+ |
+| 220+ | 1994 | 600+ |
 
 ## Licence and disclaimer
 
