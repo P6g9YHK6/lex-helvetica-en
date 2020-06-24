@@ -2,10 +2,11 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 1](https://img.shields.io/badge/Acts-1-A3261F)
+![Acts: 2](https://img.shields.io/badge/Acts-2-A3261F)
 
 ## Acts
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [818.101.24](818.101.24%20Ordinance%203%20on%20Measures%20to%20Combat%20the%20Coronavirus%20%28COVID-19%29%20%28COVID-19%20Ordinance%203%29.md) | Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3) |  | 2020-06-22 | 2020-06-25 ([AS 2020 2549](https://fedlex.data.admin.ch/eli/oc/2020/467)) |
+| [818.101.25](818.101.25%20Ordinance%20on%20the%20Proximity%20Tracing%20System%20for%20the%20Sars-CoV-2%20coronavirus%20%28PTSO%29.md) | Ordinance of 24 June 2020 on the Proximity Tracing System for the Sars-CoV-2 coronavirus (PTSO) |  | 2020-06-25 | 2020-06-25 ([AS 2020 2553](https://fedlex.data.admin.ch/eli/oc/2020/468)) |
