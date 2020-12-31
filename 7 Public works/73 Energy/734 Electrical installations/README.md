@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [734.5](734.5%20Ordinance%20on%20Electromagnetic%20Compatibility%20%28OEMC%29.md) | Ordinance of 25 November 2015 on Electromagnetic Compatibility (OEMC) | OEMC | 2016-04-20 | 2016-06-13 ([AS 2016 179](https://fedlex.data.admin.ch/eli/oc/2016/24)) |
+| [734.5](734.5%20Ordinance%20on%20Electromagnetic%20Compatibility%20%28OEMC%29.md) | Ordinance of 25 November 2015 on Electromagnetic Compatibility (OEMC) | OEMC | 2016-04-20 | 2021-01-01 ([AS 2020 6137](https://fedlex.data.admin.ch/eli/oc/2020/1014)) |
