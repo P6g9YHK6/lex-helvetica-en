@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [957.1](957.1%20Federal%20Act%20on%20Intermediated%20Securities%20%28Federal%20Intermediated%20Securities%20Act%2C%20FISA%29.md) | Federal Act of 3 October 2008 on Intermediated Securities (Federal Intermediated Securities Act, FISA) | FISA | 2009-10-01 | 2020-01-01 ([AS 2018 5247](https://fedlex.data.admin.ch/eli/oc/2018/801)) |
+| [957.1](957.1%20Federal%20Act%20on%20Intermediated%20Securities%20%28Federal%20Intermediated%20Securities%20Act%2C%20FISA%29.md) | Federal Act of 3 October 2008 on Intermediated Securities (Federal Intermediated Securities Act, FISA) | FISA | 2009-10-01 | 2021-02-01 ([AS 2021 33](https://fedlex.data.admin.ch/eli/oc/2021/33)) |
