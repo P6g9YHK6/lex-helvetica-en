@@ -2,7 +2,7 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 27](https://img.shields.io/badge/Acts-27-A3261F)
+![Acts: 28](https://img.shields.io/badge/Acts-28-A3261F)
 
 ## Areas
 
@@ -13,3 +13,4 @@
 | [23](23%20Intellectual%20property%20and%20data%20protection/) | Intellectual property and data protection | <details><summary>14 acts, show contents</summary>📂 <a href="23%20Intellectual%20property%20and%20data%20protection/231%20Copyright/">231</a> Copyright (2)<br>📂 <a href="23%20Intellectual%20property%20and%20data%20protection/232%20Industrial%20property%20rights/">232</a> Industrial property rights (9)<br>📂 <a href="23%20Intellectual%20property%20and%20data%20protection/235%20Data%20protection/">235</a> Data protection (3)</details> |
 | [25](25%20Cartels/) | Cartels | <details><summary>3 acts, show contents</summary>📄 <a href="25%20Cartels/251%20Federal%20Act%20on%20Cartels%20and%20other%20Restraints%20of%20Competition%20%28Cartel%20Act%2C%20CartA%29.md">251</a> Federal Act of 6 October 1995 on Cartels and other Restraints of Competition (Cartel Act, CartA)<br>📄 <a href="25%20Cartels/251.4%20Ordinance%20on%20the%20Control%20of%20Concentrations%20of%20Undertakings%20%28Merger%20Control%20Ordinance%2C%20MCO%29.md">251.4</a> Ordinance of 17 June 1996 on the Control of Concentrations of Undertakings (Merger Control Ordinance, MCO)<br>📄 <a href="25%20Cartels/251.5%20Ordinance%20on%20Sanctions%20imposed%20for%20Unlawful%20Restraints%E2%80%A6%20%28Cartel%20Act%20Sanctions%20Ordinance%2C%20CASO%29.md">251.5</a> Ordinance of 12 March 2004 on Sanctions imposed for Unlawful Restraints of Competition (Cartel Act Sanctions Ordinance, CASO)</details> |
 | [27](27%20Civil%20procedure/) | Civil procedure | <details><summary>1 acts, show contents</summary>📄 <a href="27%20Civil%20procedure/272%20Swiss%20Civil%20Procedure%20Code%20%28Civil%20Procedure%20Code%2C%20CPC%29.md">272</a> Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC)</details> |
+| [29](29%20Private%20International%20Law/) | Private International Law | <details><summary>1 acts, show contents</summary>📄 <a href="29%20Private%20International%20Law/291%20Federal%20Act%20on%20Private%20International%20Law%20%28PILA%29.md">291</a> Federal Act on Private International Law (PILA)</details> |
