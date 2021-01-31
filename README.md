@@ -81,7 +81,7 @@ Acts published but not yet in force wait as pull requests in [lex-helvetica](htt
 
 | Acts | History since | Amending acts |
 |---|---|---|
-| 230+ | 1994 | 730+ |
+| 240+ | 1994 | 730+ |
 
 ## Licence and disclaimer
 
@@ -93,6 +93,7 @@ Part of [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), which holds 
 
 | SR | Area | Acts |
 |---|---|---|
+| [0](0%20International%20law/) | International law | <details><summary>1 acts, show contents</summary>📂 <a href="0%20International%20law/0.8%20Health/">0.8</a> Health – Employment – Social security (1)</details> |
 | [1](1%20State/) | State - People - Authorities | <details><summary>38 acts, show contents</summary>📂 <a href="1%20State/10%20Federal%20Constitution/">10</a> Federal Constitution (1)<br>📂 <a href="1%20State/12%20Security%20of%20the%20Confederation/">12</a> Security of the Confederation (4)<br>📂 <a href="1%20State/14%20Citizenship%2C%20residence%2C%20permanent%20residence/">14</a> Citizenship, residence, permanent residence (4)<br>📂 <a href="1%20State/15%20Fundamental%20rights/">15</a> Fundamental rights (6)<br>📂 <a href="1%20State/16%20Political%20rights/">16</a> Political rights (2)<br>📂 <a href="1%20State/17%20Federal%20authorities/">17</a> Federal authorities (14)<br>📂 <a href="1%20State/19%20Foreign%20affairs/">19</a> Foreign affairs (7)</details> |
 | [2](2%20Private%20law/) | Private law - Administration of civil justice - Enforcement | <details><summary>28 acts, show contents</summary>📂 <a href="2%20Private%20law/21%20Civil%20Code/">21</a> Civil Code (6)<br>📂 <a href="2%20Private%20law/22%20Code%20of%20Obligations/">22</a> Code of Obligations (4)<br>📂 <a href="2%20Private%20law/23%20Intellectual%20property%20and%20data%20protection/">23</a> Intellectual property and data protection (14)<br>📂 <a href="2%20Private%20law/25%20Cartels/">25</a> Cartels (3)<br>📂 <a href="2%20Private%20law/27%20Civil%20procedure/">27</a> Civil procedure (1)</details> |
 | [3](3%20Criminal%20law/) | Criminal law - Administration of criminal justice - Execution of sentences | <details><summary>5 acts, show contents</summary>📂 <a href="3%20Criminal%20law/31%20Ordinary%20criminal%20law/">31</a> Ordinary criminal law (2)<br>📂 <a href="3%20Criminal%20law/35%20Mutual%20legal%20assistance%2C%20extradition/">35</a> Mutual legal assistance, extradition (1)<br>📂 <a href="3%20Criminal%20law/36%20Police%20coordination%20and%20services/">36</a> Police coordination and services (1)<br>📂 <a href="3%20Criminal%20law/37%20Persons%20who%20assisted%20refugees%20at%20the%20time%20of%20the%20Nazi%20regime/">37</a> Persons who assisted refugees at the time of the Nazi regime (1)</details> |
