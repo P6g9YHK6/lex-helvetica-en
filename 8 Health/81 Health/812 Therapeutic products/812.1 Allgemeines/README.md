@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [812.121](812.121%20Federal%20Act%20on%20Narcotics%20and%20Psychotropic%20Substances%20%28Narcotics%20Act%2C%20NarcA%29.md) | Federal Act of 3 October 1951 on Narcotics and Psychotropic Substances (Narcotics Act, NarcA) | NarcA | 1952-06-01 | 2020-02-01 ([AS 2008 447](https://fedlex.data.admin.ch/eli/oc/2008/112)) |
+| [812.121](812.121%20Federal%20Act%20on%20Narcotics%20and%20Psychotropic%20Substances%20%28Narcotics%20Act%2C%20NarcA%29.md) | Federal Act of 3 October 1951 on Narcotics and Psychotropic Substances (Narcotics Act, NarcA) | NarcA | 1952-06-01 | 2021-05-15 ([AS 2021 216](https://fedlex.data.admin.ch/eli/oc/2021/216)) |
