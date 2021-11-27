@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [101](101%20Federal%20Constitution%20of%20the%20Swiss%20Confederation%20%28Cst.%29.md) | Federal Constitution of 18 April 1999 of the Swiss Confederation | Cst. | 2000-01-01 | 2021-03-07 ([AS 2021 310](https://fedlex.data.admin.ch/eli/oc/2021/310)) |
+| [101](101%20Federal%20Constitution%20of%20the%20Swiss%20Confederation%20%28Cst.%29.md) | Federal Constitution of 18 April 1999 of the Swiss Confederation | Cst. | 2000-01-01 | 2021-11-28 ([AS 2022 240](https://fedlex.data.admin.ch/eli/oc/2022/240)) |
