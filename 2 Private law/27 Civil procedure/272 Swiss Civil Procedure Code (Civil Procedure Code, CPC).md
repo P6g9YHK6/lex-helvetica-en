@@ -3,8 +3,8 @@ sr: "272"
 title: "Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20210101/en"
-version_date: "2021-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20220101/en"
+version_date: "2022-01-01"
 type: "Federal act"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Civil Procedure Code, CPC)
 
-of 19 December 2008 (Status as of 1 January 2021)
+of 19 December 2008 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -942,7 +942,7 @@ In litigation proceedings, no court costs are charged in disputes:
 - c. relating to an employment contract or the Recruitment Act of 6 October 1989[^art_114-3] up to an amount in dispute of 30,000 francs;
 - d. relating to the Participation Act of 17 December 1993[^art_114-4];
 - e. relating to insurance supplementary to the social health insurance under the Federal Act of 18 March 1994[^art_114-5] on Health Insurance;
-- f.[^art_114-6] because of violence, threats or harassment under Article 28*b* SCC[^art_114-7] or relating to electronic surveillance under Article 28*c* SCC.
+- f.[^art_114-6] because of violence, threats or harassment under Article 28*b* CC[^art_114-7] or relating to electronic monitoring under Article 28*c* CC.
 
 [^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
@@ -956,7 +956,7 @@ In litigation proceedings, no court costs are charged in disputes:
 
 <sup>1</sup> Court costs may also be charged in cost-free proceedings to a party who proceeds in a vexatious manner or in bad faith.
 
-<sup>2</sup> In the case of litigation relating to Article 114 letter f, court costs may also be charged to the unsuccessful party if a prohibition pursuant to Article 28*b* SCC[^art_115-1] or electronic surveillance pursuant to Article 28*c* SCC is ordered against them.[^art_115-2]
+<sup>2</sup> In the case of litigation relating to Article 114 letter f, court costs may also be charged to the unsuccessful party if an injunction pursuant to Article 28*b* CC[^art_115-1] or electronic monitoring pursuant to Article 28*c* CC is ordered against them.[^art_115-2]
 
 [^art_115-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 [^art_115-2]: Inserted by No I 2 of the FA of 14 Dec. 2018 on Improving the Protection of Persons Affected by Violence, in force since 1 July 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
@@ -1392,7 +1392,7 @@ If a party refuses to cooperate without valid reasons, the court shall take this
 <sup>1</sup> Any third party may refuse to cooperate:
 
 - a. in establishing facts that would expose him or her or a close associate as defined in Article 165 to criminal prosecution or civil liability;
-- b. to the extent that the revelation of a secret would be punishable by virtue of Article 321 SCC[^art_166-1]; auditors excepted; however, with the exception of lawyers and clerics, third parties must cooperate if they are subject to a disclosure duty or if they have been released from duty of secrecy, unless they show credibly that the interest in keeping the secret takes precedence over the interest in finding the truth;
+- b. to the extent that the revelation of a secret would be an offence by virtue of Article 321 SCC[^art_166-1]; auditors excepted; however, with the exception of lawyers and clerics, third parties must cooperate if they are subject to a disclosure duty or if they have been released from duty of secrecy, unless they show credibly that the interest in keeping the secret takes precedence over the interest in finding the truth;
 - c. in establishing facts that have been confided in him or her in his or her official capacity as public official as defined in Article 110 paragraph 3[^art_166-2] SCC or as a member of a public authority, or facts that have come to his or her attention in exercising his or her office; he or she must cooperate if he or she is subject to a disclosure duty or if he or she has been authorised to testify by his or her superior authority;
 - d.[^art_166-3] when asked to testify as an ombudsperson, marriage or family counsellor or mediator on facts that have come to his or her attention in the course of his or her activities;
 - e. when asked in his or her capacity as professional or auxiliary person engaged in the publication of information in the editorial part of a periodical to reveal the identity of the author or the content or source of his or her information.
@@ -1655,7 +1655,7 @@ Litigation shall be preceded by an attempt at conciliation before a conciliation
 Conciliation proceedings are not held:
 
 - a. in summary proceedings;
-- a<sup>bis</sup>.[^art_198-1] in proceedings on violence, threats or harassment relating to Article 28*b* SCC[^art_198-2] or on electronic surveillance relating to Article 28*c* SCC;
+- a<sup>bis</sup>.[^art_198-1] in proceedings on violence, threats or harassment pursuant to Article 28*b* CC[^art_198-2] or on electronic monitoring pursuant to Article 28*c* CC;
 - b. in proceedings on civil status;
 - b<sup>bis</sup>.[^art_198-3] in proceedings on child maintenance and other child-related issues if a parent has requested the child protection authority to intervene before the proceedings (Art. 298*b* and 298*d* CC[^art_198-4]);
 - c. in divorce proceedings;
@@ -2092,7 +2092,7 @@ If for any other reasons the proceedings end without a decision, the proceedings
 <sup>2</sup> They apply regardless of the amount in dispute in the case of:[^art_243-1]
 
 - a. disputes under the Gender Equality Act of 24 March 1995[^art_243-2];
-- b.[^art_243-3] disputes concerning violence, threats or stalking under Article 28*b* SCC[^art_243-4] or concerning electronic surveillance in relation to Article 28*c* SCC;
+- b.[^art_243-3] disputes concerning violence, threats or stalking pursuant to Article 28*b* CC[^art_243-4] or concerning electronic monitoring pursuant to Article 28*c* CC;
 - c. disputes concerning the tenancy and lease of residential and business property or the lease of agricultural property if they concern the deposit of rent, protection against abusive rent, protection against termination, or the extension of the rental relationship;
 - d. disputes concerning the right of access to personal data provided by the Federal Act of 19 June 1992[^art_243-5] on Data Protection;
 - e. disputes concerning the Participation Act of 17 December 1993[^art_243-6];
@@ -3176,11 +3176,15 @@ Decisions providing for conditional performance or performance that is subject t
 - d. order a compulsory measure such as taking away a movable item or vacating immovable property; or
 - e. order performance by a third party.
 
+<sup>1bis</sup> If the decision contains an injunction under Article 28*b* CC[^art_343-2], the enforcement court may at the request of the applicant order electronic monitoring in accordance with Article 28*c* CC.[^art_343-3]
+
 <sup>2</sup> The unsuccessful party and third parties must provide the required information and tolerate the required searches.
 
 <sup>3</sup> The person entrusted with enforcement may request the assistance of the competent authorities.
 
 [^art_343-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_343-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_343-3]: Inserted by No I 2 of the FA of 14 Dec. 2018 on Improving the Protection of Persons Affected by Violence, in force since 1 Jan. 2022 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 344 Declaration of intent <a id="art-344"></a>
 
@@ -3385,9 +3389,7 @@ Any claim over which the parties may freely dispose may be the object of an arbi
 - b. if there is a ground for challenge in accordance with the rules of arbitration adopted by the parties; or
 - c. if there is reasonable doubt as to his or her independence or impartiality.
 
-<sup>2</sup> A party may challenge an arbitrator whom that party has appointed or in whose appointment that party has participated only if the grounds for the challenge came to the attention of the party concerned after the appointment despite exercising due diligence.[^art_367-1] Notice of the reason for the challenge must be given to the arbitral tribunal and the opposing party immediately.
-
-[^art_367-1]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+<sup>2</sup> A party may challenge an arbitrator whom that party has appointed or in whose appointment that party has participated only if the grounds for the challenge came to the attention of the party concerned after the appointment despite exercising due diligence. Notice of the reason for the challenge must be given to the arbitral tribunal and the opposing party immediately.
 
 #### Art. 368 Challenging the arbitral tribunal <a id="art-368"></a>
 
