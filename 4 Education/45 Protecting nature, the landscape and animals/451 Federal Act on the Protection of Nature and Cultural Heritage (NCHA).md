@@ -3,8 +3,8 @@ sr: "451"
 title: "Federal Act of 1 July 1966 on the Protection of Nature and Cultural Heritage (NCHA)"
 short: "NCHA"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20200401/en"
-version_date: "2020-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20220101/en"
+version_date: "2022-01-01"
 type: "Federal act"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,9 +15,9 @@ source_format: "xml"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-(NCHA)**[^preface-1]**
+(NCHA)[^preface-1]
 
-of 1 July 1966 (Status as of 1 April 2020)
+of 1 July 1966 (Status as of 1 January 2022)
 
 [^preface-1]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 ([AS **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [BBl **1991** III 1121](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
@@ -51,7 +51,7 @@ The aim of this Act, subject to the authority of the Confederation under Article
 [^art_1-4]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 12 Oct. 2014 ([AS **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [BBl **2013** 3009](https://fedlex.data.admin.ch/eli/fga/2013/611)).
 [^art_1-5]: The amendment in accordance with the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017, relates on to the French and Italian texts ([AS **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [BBl **2013** 3729](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
-### Section 1 Nature Protection, Cultural Heritage Protection and Monument Preservation in the Fulfilment of Federal Tasks**[^section_1_nature_protection_cultural_her-1]**
+### Section 1 Nature Protection, Cultural Heritage Protection and Monument Preservation in the Fulfilment of Federal Tasks[^section_1_nature_protection_cultural_her-1]
 
 [^section_1_nature_protection_cultural_her-1]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 ([AS **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [BBl **1991** III 1121](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
@@ -61,7 +61,7 @@ The aim of this Act, subject to the authority of the Confederation under Article
 
 <sup>1</sup> The fulfilment of federal tasks as defined in Article 24<sup>sexies</sup> paragraph 2 of the Federal Constitution[^art_2-1] is taken to mean in particular:[^art_2-2]
 
-- a.[^art_2-3] the planning, construction and alteration of works and installations by the Confederation, its institutions and enterprises, such as buildings and installations of the federal administration, national roads, and buildings and installations of the Swiss Federal Railways;
+- a.[^art_2-3] the planning, construction and alteration of works and installations by the Confederation, its institutions and enterprises, such as buildings and installations of the federal administration, national roads, and buildings and installations of the Swiss Federal Railways;<br>
 - b. the issuing of licences and authorisations, such as those for the construction and operation of transport infrastructure and facilities (including approval of plans) and of works and installations for conveying energy, liquids or gases, and for telecommunications, as well as authorisations for forest-clearing operations;
 - c. the provision of subsidies for planning, works and installations, e.g. for land improvement projects, renovation of agricultural buildings, river training, water body protection structures and transport infrastructure.
 
@@ -278,7 +278,7 @@ If the organisation is unsuccessful in the proceedings, it shall bear the costs 
 
 [^art_12g-1]: Inserted by No II 1 of the FA of 20. Dec. 2006, in force since 1 July 2007 ([AS **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [BBl **2005** 5351](https://fedlex.data.admin.ch/eli/fga/2005/841)[5391](https://fedlex.data.admin.ch/eli/fga/2005/843)).
 
-### Section 2 Federal Support for Nature Protection, Cultural Heritage Protection and Monument Preservation, and Independent Federal Measures**[^section_2_federal_support_for_nature_pro-1]**
+### Section 2 Federal Support for Nature Protection, Cultural Heritage Protection and Monument Preservation, and Independent Federal Measures[^section_2_federal_support_for_nature_pro-1]
 
 [^section_2_federal_support_for_nature_pro-1]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 ([AS **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [BBl **1991** III 1121](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
@@ -345,13 +345,14 @@ In cases where a natural landscape as defined in Article 15, a historical site, 
 
 ##### Art. 16*a*[^art_16a-1] <a id="art-16a"></a>
 
-<sup>1</sup> The Federal Assembly shall approve by simple federal decree temporary framework credits to guarantee the provision of subsidies.
+<sup>1</sup> The Federal Assembly shall approve by simple federal decree temporary guarantee credits[^art_16a-2] to guarantee the provision of subsidies.
 
-<sup>2</sup> The financing of the areas of cultural heritage protection and monument preservation is governed by Article 27 of the Culture Promotion Act of 11 December 2009[^art_16a-2].[^art_16a-3]
+<sup>2</sup> The financing of the areas of cultural heritage protection and monument preservation is governed by Article 27 of the Culture Promotion Act of 11 December 2009[^art_16a-3].[^art_16a-4]
 
 [^art_16a-1]: Inserted by Annex No 9 of the Subsidies Act of 5 Oct. 1990 ([AS **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [BBl **1987** I 369](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)). Amended by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 ([AS **2007** 5779](https://fedlex.data.admin.ch/eli/oc/2007/787); [BBl **2005** 6029](https://fedlex.data.admin.ch/eli/fga/2005/976)).
-[^art_16a-2]: [SR **442.1**](https://fedlex.data.admin.ch/eli/cc/2011/854)
-[^art_16a-3]: Inserted by Annex No II 5 of the Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 ([AS **2011** 6127](https://fedlex.data.admin.ch/eli/oc/2011/854); [BBl **2007** 4819](https://fedlex.data.admin.ch/eli/fga/2007/681)[4857](https://fedlex.data.admin.ch/eli/fga/2007/683)).
+[^art_16a-2]: Term in accordance with Annex No 3 of the FA of 19 March 2021, in force since 1 Jan. 2022 ([AS **2021** 662](https://fedlex.data.admin.ch/eli/oc/2021/662); [BBl **2020** 349](https://fedlex.data.admin.ch/eli/fga/2020/18)).
+[^art_16a-3]: [SR **442.1**](https://fedlex.data.admin.ch/eli/cc/2011/854)
+[^art_16a-4]: Inserted by Annex No II 5 of the Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 ([AS **2011** 6127](https://fedlex.data.admin.ch/eli/oc/2011/854); [BBl **2007** 4819](https://fedlex.data.admin.ch/eli/fga/2007/681)[4857](https://fedlex.data.admin.ch/eli/fga/2007/683)).
 
 #### Repayment of subsidies
 
@@ -496,7 +497,7 @@ The establishment of animals and plants of species, subspecies and breeds not na
 
 [^art_23-1]: Amended by Art. 27 Section 2 of the Hunting Act of 20 June 1986, in force since 1 April 1988 ([AS **1988** 506](https://fedlex.data.admin.ch/eli/oc/1988/506_506_506); [BBl **1983** II 1197](https://fedlex.data.admin.ch/eli/fga/1983/2_1197_1229_1169)).
 
-### Section 3*a***[^section_3a_mires_and_mire_landscapes_of_-1]** Mires and Mire Landscapes of Outstanding Beauty and National Importance
+### Section 3*a*[^section_3a_mires_and_mire_landscapes_of_-1] Mires and Mire Landscapes of Outstanding Beauty and National Importance
 
 [^section_3a_mires_and_mire_landscapes_of_-1]: Inserted by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 ([AS **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [BBl **1991** III 1121](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
@@ -555,7 +556,7 @@ Articles 18*a*, 18*c* and 18*d* apply to the protection of mires of outstanding 
 - c. measures designed to protect people against natural disasters;
 - d. infrastructure required for the application of letters a–c above.
 
-### Section 3*b***[^section_3b_parks_of_national_importance-1]** Parks of National Importance
+### Section 3*b*[^section_3b_parks_of_national_importance-1] Parks of National Importance
 
 [^section_3b_parks_of_national_importance-1]: Inserted by No I of the FA of 6 Oct. 2006, in force since 1 Dec. 2007 ([AS **2007** 5237](https://fedlex.data.admin.ch/eli/oc/2007/742)5240; [BBl **2005** 2151](https://fedlex.data.admin.ch/eli/fga/2005/263)).
 
@@ -668,7 +669,7 @@ The Federal Council shall issue regulations on:
 
 [^art_23m-1]: [SR **454**](https://fedlex.data.admin.ch/eli/cc/1981/236_236_236)
 
-### Section 3*c***[^section_3c_genetic_resources-1]** Genetic Resources
+### Section 3*c*[^section_3c_genetic_resources-1] Genetic Resources
 
 [^section_3c_genetic_resources-1]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 12 Oct. 2014 ([AS **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [BBl **2013** 3009](https://fedlex.data.admin.ch/eli/fga/2013/611)).
 
@@ -732,14 +733,12 @@ Articles 23*n* and 23*o* also apply to traditional knowledge of indigenous and l
 
 ##### Art. 24[^art_24-1] <a id="art-24"></a>
 
-<sup>1</sup> Any person who wilfully and without authorisation:[^art_24-2]
+<sup>1</sup> Any person shall be liable to a term of imprisonment not exceeding one year or to a monetary penalty who wilfully and without authorisation:[^art_24-2]
 
 - a.[^art_24-3] destroys or seriously damages a natural or cultural monument protected under this Act, a protected historical site, a protected natural landscape or a protected biotope;
 - b. clears, covers up or otherwise destroys riparian vegetation as specified in Article 21;
 - c.[^art_24-4] destroys or seriously damages buried natural objects or antiquities of substantial scientific value[^art_24-5] (Art. 724 para. 1 Civil Code[^art_24-6]);
 - d.[^art_24-7] ...
-
-shall be liable to a term of imprisonment not exceeding one year or to a monetary penalty.
 
 <sup>2</sup> In cases of negligence, the penalty shall be a fine not exceeding 40,000 Swiss francs.[^art_24-8]
 
@@ -756,13 +755,11 @@ shall be liable to a term of imprisonment not exceeding one year or to a monetar
 
 ##### Art. 24*a*[^art_24a-1] <a id="art-24a"></a>
 
-<sup>1</sup> Any person who:
+<sup>1</sup> Any person shall be liable to a fine not exceeding 20,000 Swiss francs who:
 
 - a. fails to comply with a condition or requirement that makes specific reference to this provision that is related to the provision of a federal subsidy;
 - b.[^art_24a-2] contravenes an implementation regulation issued under Articles 16, 18, 18*a*, 18*b*, 18*c*, 19, 20, 23*c*, 23*d* or 25*a*, where infringements have been declared to be offences;
 - c. performs an action without authorisation where approval is required as specified in Articles 19, 22 paragraph 1, or 23
-
-shall be liable to a fine not exceeding 20,000 Swiss francs.
 
 <sup>2</sup> Any person who wilfully fails to provide information or provides false information under Article 23*o* shall be liable to a fine not exceeding 100,000 Swiss francs; in cases of negligence, the penalty shall be a fine not exceeding 40,000 Swiss francs. The court may order the publication of the judgment.[^art_24a-3]
 
@@ -811,7 +808,7 @@ Any person who damages a natural or cultural monument protected under this Act, 
 
 [^art_24e-1]: Inserted by No I of the FA of 19 June 1987 ([AS **1988** 254](https://fedlex.data.admin.ch/eli/oc/1988/254_254_254); [BBl **1985** II 1445](https://fedlex.data.admin.ch/eli/fga/1985/2_1445_1449_1261)). Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 ([AS **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [BBl **1991** III 1121](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
-### Section 5 Implementation, Organisation and Information**[^section_5_implementation_organisation_an-1]**
+### Section 5 Implementation, Organisation and Information[^section_5_implementation_organisation_an-1]
 
 [^section_5_implementation_organisation_an-1]: Amended by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 1 Sept. 2014 ([AS **2014** 2629](https://fedlex.data.admin.ch/eli/oc/2014/467); [BBl **2013** 3009](https://fedlex.data.admin.ch/eli/fga/2013/611)).
 
@@ -870,7 +867,7 @@ The cantons shall implement this Act unless implementation is assigned to the Co
 
 [^art_25a-1]: Inserted by No 1 of the Annex to the FA of 21 Dec. 1995, in force since 1 July 1997 ([AS **1997** 1155](https://fedlex.data.admin.ch/eli/oc/1997/1155_1155_1155)1174; [BBl **1993** II 1445](https://fedlex.data.admin.ch/eli/fga/1993/2_1445_1337_1213)).
 
-### Section 6 Final Provisions**[^section_6_final_provisions-1]**
+### Section 6 Final Provisions[^section_6_final_provisions-1]
 
 [^section_6_final_provisions-1]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 ([AS **1996** 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214); [BBl **1991** III 1121](https://fedlex.data.admin.ch/eli/fga/1991/3_1121_1137_897)).
 
