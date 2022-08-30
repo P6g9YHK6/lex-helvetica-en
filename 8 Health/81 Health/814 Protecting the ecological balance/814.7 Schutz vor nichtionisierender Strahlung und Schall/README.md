@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [814.711](814.711%20Ordinance%20to%20the%20Federal%20Act%20on%20Protection%20against%20the%20Risks%20associated%20with%20Non-Ionising%E2%80%A6%20%28O-NIRSA%29.md) | Ordinance of 27 February 2019 to the Federal Act on Protection against the Risks associated with Non-Ionising Radiation and with Sound (O-NIRSA) | O-NIRSA | 2019-06-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
+| [814.711](814.711%20Ordinance%20to%20the%20Federal%20Act%20on%20Protection%20against%20the%20Risks%20associated%20with%20Non-Ionising%E2%80%A6%20%28O-NIRSA%29.md) | Ordinance of 27 February 2019 to the Federal Act on Protection against the Risks associated with Non-Ionising Radiation and with Sound (O-NIRSA) | O-NIRSA | 2019-06-01 | 2022-08-31 ([AS 2022 478](https://fedlex.data.admin.ch/eli/oc/2022/478)) |
