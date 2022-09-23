@@ -3,8 +3,8 @@ sr: "531"
 title: "Federal Act of 8 October 1982  on the National Economic Supply (National Economic Supply Act, NESA)"
 short: "NESA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20220101/en"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20220924/en"
+version_date: "2022-09-24"
 type: "Federal act"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (National Economic Supply Act, NESA)
 
-of 17 June 2016 (Status as of 1 January 2022)
+of 17 June 2016 (Status as of 24 September 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -627,15 +627,29 @@ Commencement date: 1 June 2017[^art_66-1]
 
 ## Annex 1
 
+[^annex-279-1]
+
+[^annex-279-1]: Revised by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
+
 (Art. 34 para. 1 and 4)
 
 ### Temporary non-applicability of provisions of other legislation
 
 The Federal Council may declare the following provisions to be temporarily inapplicable:
 
-- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^temporary_non_applicability_of_provision-1].
+- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^temporary_non_applicability_of_provision-1];
+- 2. Articles 2, 8 paragraph 2 and 22 of the Spatial Planning Act of 22 June 1979[^temporary_non_applicability_of_provision-2];
+- 3. Article 10*a* of the Environmental Protection Act of 7 October 1983[^temporary_non_applicability_of_provision-3];
+- 4. Article 16 paragraph 1 of the Electricity Act of 24 June 1902[^temporary_non_applicability_of_provision-4];
+- 5. Articles 7 and 8 of the Employment Act of 13 March 1964[^temporary_non_applicability_of_provision-5];
+- 6. Article 2 paragraph 1 of the Pipelines Act of 4 October 1963[^temporary_non_applicability_of_provision-6].
 
 [^temporary_non_applicability_of_provision-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^temporary_non_applicability_of_provision-2]: [SR **700**](https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573)
+[^temporary_non_applicability_of_provision-3]: [SR **814.01**](https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122)
+[^temporary_non_applicability_of_provision-4]: [SR **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
+[^temporary_non_applicability_of_provision-5]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^temporary_non_applicability_of_provision-6]: [SR **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
 
 ## Annex 2
 
@@ -647,7 +661,7 @@ I
 
 The National Economic Supply Act of 8 October 1982[^repeal_and_amendment_of_other_legislatio-1] is repealed.
 
-[^repeal_and_amendment_of_other_legislatio-1]: [[AS **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Annex No 24, [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794), [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)Annex 2 No 1, [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205), [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)Annex No 48, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)Annex 1 No II 18, [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)No I 15]
+[^repeal_and_amendment_of_other_legislatio-1]: [[AS **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931); [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Annex No 24; [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794); [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)Annex 2 No 1; [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205); [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)Annex No 48; [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)Annex 1 No II 18; [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)No I 15]
 
 II
 
