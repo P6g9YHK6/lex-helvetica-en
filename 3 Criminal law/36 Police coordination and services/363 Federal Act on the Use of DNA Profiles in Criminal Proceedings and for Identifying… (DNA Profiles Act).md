@@ -2,8 +2,8 @@
 sr: "363"
 title: "Federal Act of 20 June 2003 on the Use of DNA Profiles in Criminal Proceedings and for Identifying Unidentified or Missing Persons (DNA Profiles Act)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20161001/en"
-version_date: "2016-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20221201/en"
+version_date: "2022-12-01"
 type: "Federal act"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
@@ -16,7 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (DNA Profiles Act)
 
-of 20 June 2003 (Status as of 1 October 2016)
+of 20 June 2003 (Status as of 1 December 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -60,11 +60,13 @@ If the prosecution or adjudication of an offence is regulated by the Criminal Pr
 
 ### Art. 2 DNA profile and use <a id="art-2"></a>
 
-<sup>1</sup> A DNA profile is a combination of letters and numbers unique to an individual that is obtained from the non-coding parts of DNA genetic material with the help of molecular biology techniques.
+<sup>1</sup> A DNA profile contains information about specific characteristics of the genetic material of a person that are determined by genetic testing and used to identify that person.[^art_2-1]
 
 <sup>2</sup> DNA analysis may only be used to determine the gender of the person concerned; it may not be used to determine their health or other personal characteristics.
 
 <sup>3</sup> A DNA profile and its underlying analysis material may not be used for any purposes other than those provided for under this Act (Art. 1).
+
+[^art_2-1]: Amended by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 ([AS **2022** 537](https://fedlex.data.admin.ch/eli/oc/2022/537); [BBl **2017** 5597](https://fedlex.data.admin.ch/eli/fga/2017/1501)).
 
 ## Section 2 Taking Samples and DNA Analysis
 
@@ -156,7 +158,12 @@ Immediately on a conviction taking legal effect, a sample may be taken from and 
 
 <sup>1</sup> The DNA profile information system facilitates the comparison of DNA profiles for the purpose of law enforcement and the identification of unidentified or missing persons.
 
-<sup>2</sup> The information system is operated exclusively by the Confederation.
+<sup>2</sup> The information system is operated exclusively by the Confederation. The Federal Council may delegate the operational management of the system and the related tasks to a recognised laboratory (coordination centre). This shall charge fees in order to finance its activities.[^art_10-1]
+
+<sup>3</sup> The Federal Council shall determine the tasks of the coordination centre and the level of its fees.[^art_10-2]
+
+[^art_10-1]: Amended by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 ([AS **2022** 537](https://fedlex.data.admin.ch/eli/oc/2022/537); [BBl **2017** 5597](https://fedlex.data.admin.ch/eli/fga/2017/1501)).
+[^art_10-2]: Inserted by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 ([AS **2022** 537](https://fedlex.data.admin.ch/eli/oc/2022/537); [BBl **2017** 5597](https://fedlex.data.admin.ch/eli/fga/2017/1501)).
 
 ### Art. 11 Registration in the information system <a id="art-11"></a>
 
