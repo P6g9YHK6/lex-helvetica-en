@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [172.222.1](172.222.1%20Federal%20Act%20on%20the%20Federal%20Pension%20Fund%20%28Publica%20Act%29.md) | Federal Act of 20 December 2006 on the Federal Pension Fund (Publica Act) |  | 2007-05-01 | 2012-01-01 ([AS 2011 5583](https://fedlex.data.admin.ch/eli/oc/2011/785)) |
+| [172.222.1](172.222.1%20Federal%20Act%20on%20the%20Federal%20Pension%20Fund%20%28Publica%20Act%29.md) | Federal Act of 20 December 2006 on the Federal Pension Fund (Publica Act) |  | 2007-05-01 | 2023-01-01 ([AS 2022 524](https://fedlex.data.admin.ch/eli/oc/2022/524)) |
