@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [211.231](211.231%20Federal%20Act%20on%20the%20Registered%20Partnership%20between%20Same-Sex%20Couples%20%28Same-Sex%20Partnership%20Act%2C%20SSPA%29.md) | Federal Act of 18 June 2004 on the Registered Partnership between Same-Sex Couples (Same-Sex Partnership Act, SSPA) | SSPA | 2007-01-01 | 2022-07-01 ([AS 2021 747](https://fedlex.data.admin.ch/eli/oc/2021/747)) |
+| [211.231](211.231%20Federal%20Act%20on%20the%20Registered%20Partnership%20between%20Same-Sex%20Couples%20%28Same-Sex%20Partnership%20Act%2C%20SSPA%29.md) | Federal Act of 18 June 2004 on the Registered Partnership between Same-Sex Couples (Same-Sex Partnership Act, SSPA) | SSPA | 2007-01-01 | 2023-01-01 ([AS 2021 312](https://fedlex.data.admin.ch/eli/oc/2021/312)) |
