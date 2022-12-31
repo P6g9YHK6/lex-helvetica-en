@@ -8,5 +8,5 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [952.03](952.03%20Ordinance%20on%20the%20Capital%20Adequacy%20and%20Risk%20Diversification%20of%20Banks%E2%80%A6%20%28Capital%20Adequacy%20Ordinance%2C%20CAO%29.md) | Ordinance of 1 June 2012 on the Capital Adequacy and Risk Diversification of Banks and Securities Firms (Capital Adequacy Ordinance, CAO) | CAO | 2013-01-01 | 2022-09-30 ([AS 2022 53](https://fedlex.data.admin.ch/eli/oc/2022/53)) |
+| [952.03](952.03%20Ordinance%20on%20the%20Capital%20Adequacy%20and%20Risk%20Diversification%20of%20Banks%E2%80%A6%20%28Capital%20Adequacy%20Ordinance%2C%20CAO%29.md) | Ordinance of 1 June 2012 on the Capital Adequacy and Risk Diversification of Banks and Securities Firms (Capital Adequacy Ordinance, CAO) | CAO | 2013-01-01 | 2023-01-01 ([AS 2022 804](https://fedlex.data.admin.ch/eli/oc/2022/804)) |
 | [952.05](952.05%20Ordinance%20of%20the%20Swiss%20Financial%20Market%20Supervisory%20Authority%E2%80%A6%20%28Banking%20Insolvency%20Ordinance%2C%20BIO-FINMA%29.md) | Ordinance of 30 August 2012 of the Swiss Financial Market Supervisory Authority on the Insolvency of Banks and Securities Dealers (Banking Insolvency Ordinance, BIO-FINMA) | BIO-FINMA | 2012-11-01 | 2021-01-01 ([AS 2020 5327](https://fedlex.data.admin.ch/eli/oc/2020/922)) |
