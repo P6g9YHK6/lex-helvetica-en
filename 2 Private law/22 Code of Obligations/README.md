@@ -2,13 +2,13 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 5](https://img.shields.io/badge/Acts-5-A3261F)
+![Acts: 6](https://img.shields.io/badge/Acts-6-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
-| [221](221%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Obligationenrecht/) | Ergänzungs- und Ausführungserlasse zum Obligationenrecht | <details><summary>4 acts, show contents</summary>📂 <a href="221%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Obligationenrecht/221.30%20Handelsgesellschaften%20und%20Genossenschaft/">221.30</a> Handelsgesellschaften und Genossenschaft (3)<br>📂 <a href="221%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Obligationenrecht/221.43%20Kaufm%C3%A4nnische%20Buchf%C3%BChrung%2C%20Rechnungslegung%2C%20weitere%E2%80%A6/">221.43</a> Kaufmännische Buchführung, Rechnungslegung, weitere Transparenz- und Sorgfaltspflichten (1)</details> |
+| [221](221%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Obligationenrecht/) | Ergänzungs- und Ausführungserlasse zum Obligationenrecht | <details><summary>5 acts, show contents</summary>📂 <a href="221%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Obligationenrecht/221.30%20Handelsgesellschaften%20und%20Genossenschaft/">221.30</a> Handelsgesellschaften und Genossenschaft (4)<br>📂 <a href="221%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Obligationenrecht/221.43%20Kaufm%C3%A4nnische%20Buchf%C3%BChrung%2C%20Rechnungslegung%2C%20weitere%E2%80%A6/">221.43</a> Kaufmännische Buchführung, Rechnungslegung, weitere Transparenz- und Sorgfaltspflichten (1)</details> |
 
 ## Acts
 
