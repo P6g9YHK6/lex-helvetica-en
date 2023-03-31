@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [142.20](142.20%20Federal%20Act%20on%20Foreign%20Nationals%20%28FNA%29.md) | Federal Act of 16 December 2005 on Foreign Nationals (FNA) | FNA | 2008-01-01 | 2022-12-17 ([AS 2022 818](https://fedlex.data.admin.ch/eli/oc/2022/818)) |
+| [142.20](142.20%20Federal%20Act%20on%20Foreign%20Nationals%20%28FNA%29.md) | Federal Act of 16 December 2005 on Foreign Nationals (FNA) | FNA | 2008-01-01 | 2023-04-01 ([AS 2023 147](https://fedlex.data.admin.ch/eli/oc/2023/147)) |
