@@ -3,8 +3,8 @@ sr: "531"
 title: "Federal Act of 8 October 1982 on the National Economic Supply (National Economic Supply Act, NESA)"
 short: "NESA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230401/en"
-version_date: "2023-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230501/en"
+version_date: "2023-05-01"
 type: "Federal act"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (National Economic Supply Act, NESA)
 
-of 17 June 2016 (Status as of 1 April 2023)
+of 17 June 2016 (Status as of 1 May 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -636,12 +636,12 @@ The Federal Council may declare the following provisions to be temporarily inapp
 - 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^temporary_non_applicability_of_provision-1];
 - 2.[^temporary_non_applicability_of_provision-2] Articles 2, 8 paragraph 2 and 22 of the Spatial Planning Act of 22 June 1979[^temporary_non_applicability_of_provision-3];
 - 3.[^temporary_non_applicability_of_provision-4] Article 10*a* of the Environmental Protection Act of 7 October 1983[^temporary_non_applicability_of_provision-5];
-- 3bis*.*[^temporary_non_applicability_of_provision-6] Article 15*e* of the Electricity Act of 24 June 1902[^temporary_non_applicability_of_provision-7];
-- 4.[^temporary_non_applicability_of_provision-8] Article 16 paragraph 1 of the Electricity Act of 24 June 1902[^temporary_non_applicability_of_provision-9];
-- 5.[^temporary_non_applicability_of_provision-10] Articles 7 and 8 of the Employment Act of 13 March 1964[^temporary_non_applicability_of_provision-11];
-- 6.[^temporary_non_applicability_of_provision-12] Article 2 paragraph 1 of the Pipelines Act of 4 October 1963[^temporary_non_applicability_of_provision-13];
-- 7.[^temporary_non_applicability_of_provision-14] …
-- 8.[^temporary_non_applicability_of_provision-15] …
+- 3<sup>bis</sup>*.*[^temporary_non_applicability_of_provision-6] …
+- 4.[^temporary_non_applicability_of_provision-7] Article 16 paragraph 1 of the Electricity Act of 24 June 1902[^temporary_non_applicability_of_provision-8];
+- 5.[^temporary_non_applicability_of_provision-9] Articles 7 and 8 of the Employment Act of 13 March 1964[^temporary_non_applicability_of_provision-10];
+- 6.[^temporary_non_applicability_of_provision-11] Article 2 paragraph 1 of the Pipelines Act of 4 October 1963[^temporary_non_applicability_of_provision-12];
+- 7.[^temporary_non_applicability_of_provision-13] …
+- 8.[^temporary_non_applicability_of_provision-14] …
 
 [^temporary_non_applicability_of_provision-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 [^temporary_non_applicability_of_provision-2]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
@@ -649,15 +649,14 @@ The Federal Council may declare the following provisions to be temporarily inapp
 [^temporary_non_applicability_of_provision-4]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
 [^temporary_non_applicability_of_provision-5]: [SR **814.01**](https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122)
 [^temporary_non_applicability_of_provision-6]: Inserted by No I of the O of 30 Sept. 2022, in force from 1 Oct. 2022 to 30 April 2023 ([AS **2022** 545](https://fedlex.data.admin.ch/eli/oc/2022/545)).
-[^temporary_non_applicability_of_provision-7]: [SR **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
-[^temporary_non_applicability_of_provision-8]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
-[^temporary_non_applicability_of_provision-9]: [SR **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
-[^temporary_non_applicability_of_provision-10]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
-[^temporary_non_applicability_of_provision-11]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
-[^temporary_non_applicability_of_provision-12]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
-[^temporary_non_applicability_of_provision-13]: [SR **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
+[^temporary_non_applicability_of_provision-7]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
+[^temporary_non_applicability_of_provision-8]: [SR **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
+[^temporary_non_applicability_of_provision-9]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
+[^temporary_non_applicability_of_provision-10]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^temporary_non_applicability_of_provision-11]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
+[^temporary_non_applicability_of_provision-12]: [SR **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
+[^temporary_non_applicability_of_provision-13]: Inserted by No I of the O of 30 Sept. 2022 ([AS **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 ([AS **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
 [^temporary_non_applicability_of_provision-14]: Inserted by No I of the O of 30 Sept. 2022 ([AS **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 ([AS **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
-[^temporary_non_applicability_of_provision-15]: Inserted by No I of the O of 30 Sept. 2022 ([AS **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 ([AS **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
 
 ## Annex 2
 
