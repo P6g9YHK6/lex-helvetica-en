@@ -3,8 +3,8 @@ sr: "531"
 title: "Federal Act of 8 October 1982 on the National Economic Supply (National Economic Supply Act, NESA)"
 short: "NESA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230601/en"
-version_date: "2023-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230701/en"
+version_date: "2023-07-01"
 type: "Federal act"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (National Economic Supply Act, NESA)
 
-of 17 June 2016 (Status as of 1 June 2023)
+of 17 June 2016 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -345,7 +345,8 @@ The Federal Council shall ensure, in particular with planning measures, that suf
 
 - a. help to considerably strengthen essential supply systems and infrastructure during preparations for a situation severe shortages; or
 - b. contribute significantly to the supply of essential goods and services in the case of imminent or existing severe shortages.
-- <sup>2</sup> The Confederation shall determine the measures that may receive support, the amount of funds and guarantees and the conditions under which support is given. In doing so it shall take account of the interests of national economic supply, the cost-effectiveness of each measure and the interests of the entities involved.
+
+<sup>2</sup> The Confederation shall determine the measures that may receive support, the amount of funds and guarantees and the conditions under which support is given. In doing so it shall take account of the interests of national economic supply, the cost-effectiveness of each measure and the interests of the entities involved.
 
 ### Art. 36 Guaranties for acquiring means of transport <a id="art-36"></a>
 
@@ -372,7 +373,7 @@ The Federal Council may grant guarantees to Swiss transport and logistics compan
 <sup>1</sup> The Confederation may pay compensation to private and public sector undertakings for measures under Articles 5 paragraph 4 and 31-33 insofar as:
 
 - a. the measures need to be taken quickly; and
-- b. the undertakings do not suffer any substantial unreasonable loss.
+- b. the undertakings thereby suffer a substantial disadvantage that they cannot reasonably be expected to bear.
 
 <sup>2</sup> The Federal Council shall decide on the conditions for compensation.
 
@@ -511,13 +512,18 @@ In cases of fraud in respect of payment and services, forgery of documents, obta
 
 <sup>2</sup> The person in receipt of stolen goods is liable to the penalties that may be imposed in respect of the principal offence if they are less severe.
 
-### Art. 53 Assisting offenders <a id="art-53"></a>
+### Art. 53[^art_53-1] Assisting offenders <a id="art-53"></a>
 
-<sup>1</sup> Any person who in relation to criminal proceedings for an offence under Articles 49–52 assists another in evading prosecution or the execution of a penalty, and any person who assists in securing for the offender or another participant the advantages obtained from such an offence is liable to the penalties that may be imposed on the offender.
+<sup>1</sup> Any person who:
 
-<sup>2</sup> Any person who assists by unlawful means in making the implementation of a measure under this Act or its implementing provisions impossible is liable to a custodial sentence not exceeding five years or to a monetary penalty.
+- a. in relation to criminal proceedings for an offence under Articles 49–52 assists another in evading prosecution or the execution of a penalty; or
+- b. assists by unlawful means in making the implementation of a measure under this Act or its implementing provisions impossible
 
-<sup>3</sup> If the offender is closely related to the beneficiaries of his offence, then the court may at its discretion reduce or dispense with the penalty.
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
+
+<sup>2</sup> If the offender assists a close relative or another person to whom he or she is so closely related that the offender’s conduct is excusable, no penalty shall be imposed.
+
+[^art_53-1]: Amended by No I 19 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
 ### Art. 54 Spreading rumours <a id="art-54"></a>
 
@@ -671,4 +677,4 @@ The following legislation is amended as follows:
 
 …[^repeal_and_amendment_of_other_legislatio-2]
 
-[^repeal_and_amendment_of_other_legislatio-2]: The amendment may be consulted under [AS **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308).
+[^repeal_and_amendment_of_other_legislatio-2]: The amendment may be consulted under [AS **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)..
