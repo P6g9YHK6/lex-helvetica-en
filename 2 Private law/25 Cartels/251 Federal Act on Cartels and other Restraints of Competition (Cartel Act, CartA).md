@@ -3,8 +3,8 @@ sr: "251"
 title: "Federal Act of 6 October 1995 on Cartels and other Restraints of Competition (Cartel Act, CartA)"
 short: "CartA"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20220101/en"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20230701/en"
+version_date: "2023-07-01"
 type: "Federal act"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Cartel Act, CartA)
 
-of 6 October 1995 (Status as of 1 January 2022)
+of 6 October 1995 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation
 
@@ -27,7 +27,7 @@ decrees:
 
 [^preamble-1]: This provision corresponds to Art. 31<sup>bis</sup> of the Federal Constitution of 29 May 1874 [BS **1** 3].
 [^preamble-2]: This provision corresponds to Art. 64 of the Federal Constitution of 29 May 1874 [BS **1** 3].
-[^preamble-3]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-3]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-4]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172)1390; [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 [^preamble-5]: [BBl **1995** I 468](https://fedlex.data.admin.ch/eli/fga/1995/1_468_472_389)
 
@@ -59,7 +59,7 @@ The purpose of this Act is to prevent the harmful economic or social effects of 
 <sup>3</sup> The procedures to assess restraints of competition under this Act shall take precedence over procedures under the Price Supervision Act of 20 December 1985[^art_3-2] unless the Competition Commission and the Price Supervisor jointly decide otherwise.
 
 [^art_3-1]: Sentence inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172)1390; [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
-[^art_3-2]: [SR **942.20**](https://fedlex.data.admin.ch/eli/cc/1986/895_895_895)
+[^art_3-2]: [SR **942.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11238)
 
 ### Art. 4 Definitions <a id="art-4"></a>
 
@@ -159,7 +159,7 @@ Agreements affecting competition and behaviour by dominant undertakings that hav
 - b. establish special criteria for the notification of concentrations in certain sectors of the economy.
 
 [^art_9-1]: Repealed by No I of the FA of 20 June 2003, with effect from 1 April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172)1390; [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
-[^art_9-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_9-2]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 [^art_9-3]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172)1390; [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 #### Art. 10 Assessment of concentrations <a id="art-10"></a>
@@ -175,7 +175,7 @@ Agreements affecting competition and behaviour by dominant undertakings that hav
 
 <sup>4</sup> In assessing the effects of a concentration on the effectiveness of competition, the Competition Commission also takes account of any market developments and the position of the undertakings in relation to international competition.
 
-[^art_10-1]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_10-1]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 [^art_10-2]: Amended by Annex No 8 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 ([AS **2008** 5207](https://fedlex.data.admin.ch/eli/oc/2008/736); BBL **2006** 2829).
 
 #### Art. 11 Exceptional authorisation for compelling public reasons <a id="art-11"></a>
@@ -196,7 +196,7 @@ A concentration of undertakings that has been prohibited in accordance with Arti
 
 <sup>3</sup> The rights set out in paragraph 1 above are also accorded to persons who are hindered by a lawful restraint of competition more than is necessary for the implementation of that restraint.
 
-[^art_12-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_12-1]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ### Art. 13 Enforcement of the right to elimination and desistance <a id="art-13"></a>
 
@@ -264,7 +264,7 @@ In order to enforce the right to elimination and desistance, the courts may, at 
 
 <sup>3</sup> If recusal is disputed, the Competition Commission or the relevant chamber shall decide in the absence of the member concerned.
 
-[^art_22-1]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
+[^art_22-1]: [SR **172.021**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5059)
 
 #### Art. 23 Duties of the Secretariat <a id="art-23"></a>
 
@@ -406,13 +406,13 @@ If a concentration that should have been notified has been implemented without d
 
 The Administrative Procedure Act of 20 December 1968[^art_39-1] applies to all procedures under this Act unless this Act stipulates otherwise.
 
-[^art_39-1]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
+[^art_39-1]: [SR **172.021**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5059)
 
 #### Art. 40 Duty to provide information <a id="art-40"></a>
 
 Parties to agreements, undertakings with market power, undertakings concerned in concentrations and affected third parties shall provide the competition authorities with all the information required for their investigations and produce the necessary documents. The right to refuse to provide information is governed by Articles 16 and 17of the Administrative Procedure Act of 20 December 1968[^art_40-1].[^art_40-2]
 
-[^art_40-1]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
+[^art_40-1]: [SR **172.021**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5059)
 [^art_40-2]: Second sentence amended by No I 3 of the FA of 28 Sept. 2012 on the Amendment of Procedural Provisions on Lawyers' Professional Secrecy, in force since 1 May 2013 ([AS **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [BBl **2011** 8181](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
 
 #### Art. 41 Administrative assistance <a id="art-41"></a>
@@ -426,8 +426,8 @@ Federal and cantonal government offices are required to co-operate with the comp
 <sup>2</sup> The competition authorities may order searches and seize any evidence. Articles 45–50 of the Federal Act of 22 March 1974[^art_42-3] on Administrative Criminal Law apply by analogy to these coercive measures. Searches and seizures are ordered by a member of the presiding body in response to a motion from the Secretariat.
 
 [^art_42-1]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172)1390; [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
-[^art_42-2]: [SR **273**](https://fedlex.data.admin.ch/eli/cc/1948/485_473_421)
-[^art_42-3]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_42-2]: [SR **273**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6141)
+[^art_42-3]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 #### Art. 42*a*[^art_42a-1] Investigations in proceedings under the Swiss/EC Air Transport Agreement <a id="art-42a"></a>
 
@@ -436,7 +436,7 @@ Federal and cantonal government offices are required to co-operate with the comp
 <sup>2</sup> If an undertaking opposes a review in proceedings under Article 11 of the Agreement, investigative measures pursuant to Article 42 may be undertaken at the request of the European Commission. Article 44 applies.
 
 [^art_42a-1]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172)1390; [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
-[^art_42a-2]: [SR **0.748.127.192.68**](https://fedlex.data.admin.ch/eli/cc/2002/258)
+[^art_42a-2]: [SR **0.748.127.192.68**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3158)
 
 #### Art. 42*b*[^art_42b-1] Disclosure of data to foreign competition authorities <a id="art-42b"></a>
 
@@ -469,7 +469,7 @@ Federal and cantonal government offices are required to co-operate with the comp
 
 <sup>4</sup> In proceedings for the review of concentrations of undertakings, only the undertakings concerned have the rights of parties.
 
-[^art_43-1]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
+[^art_43-1]: [SR **172.021**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5059)
 
 #### Art. 44[^art_44-1] <a id="art-44"></a>
 
@@ -509,7 +509,7 @@ Federal and cantonal government offices are required to co-operate with the comp
 
 <sup>2</sup> The Competition Commission shall submit an annual report to the Federal Council.
 
-### Section 6 Administrative Sanctions**[^section_6_administrative_sanctions-1]**
+### Section 6 Administrative Sanctions[^section_6_administrative_sanctions-1]
 
 [^section_6_administrative_sanctions-1]: Originally before Art. 50.
 
@@ -553,7 +553,7 @@ Any undertaking that does not, or does not fully fulfil its obligation to provid
 [^art_53-1]: Amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 [^art_53-2]: Repealed by Annex No 27 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### Section 7**[^section_7_fees-1]** Fees
+### Section 7[^section_7_fees-1] Fees
 
 [^section_7_fees-1]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172)1390; [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
@@ -579,11 +579,13 @@ Any person who wilfully violates an amicable settlement, a final and non-appeala
 
 Any person who wilfully does not, or does not fully comply with a ruling of the competition authorities concerning the obligation to provide information (Art. 40), who implements a concentration that should have been notified without filing a notification, or who violates rulings relating to concentrations of undertakings is liable to a fine not exceeding 20,000 Swiss francs.
 
-### Art. 56 Limitation period <a id="art-56"></a>
+### Art. 56[^art_56-1] Limitation period <a id="art-56"></a>
 
-<sup>1</sup> The power to prosecute violations of amicable settlements and administrative orders (Art. 54) is subject to a limitation period of five years. No suspension can extend the limitation period by more than half of its original duration.
+<sup>1</sup> The power to prosecute violations of amicable settlements and administrative orders (Art. 54) is subject to a limitation period of seven years.
 
-<sup>2</sup> The power to prosecute other offences (Art. 55) is subject to a limitation period of two years.
+<sup>2</sup> The power to prosecute other offences (Art. 55) is subject to a limitation period of four years.
+
+[^art_56-1]: Amended by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law of Criminal Sanctions, in force since 1 July 2023 ([AS **2023** 254](https://fedlex.data.admin.ch/eli/oc/2023/254); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
 ### Art. 57 Procedure and legal remedies <a id="art-57"></a>
 
@@ -591,7 +593,7 @@ Any person who wilfully does not, or does not fully comply with a ruling of the 
 
 <sup>2</sup> The prosecuting authority is the Secretariat in consultation with a member of the presiding body. The decision-making authority is the Competition Commission.
 
-[^art_57-1]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_57-1]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 ## Chapter 6 Implementation of International Agreements
 
@@ -607,7 +609,7 @@ Any person who wilfully does not, or does not fully comply with a ruling of the 
 
 <sup>2</sup> If an amicable settlement cannot be reached in time and one party to the agreement threatens to take protective measures against Switzerland, the EAER may in consultation with the Federal Department of Foreign Affairs determine the measures necessary to eliminate the restraint of competition in a ruling.
 
-## Chapter 6*a***[^chapter_6a_evaluation-1]** Evaluation
+## Chapter 6*a*[^chapter_6a_evaluation-1] Evaluation
 
 [^chapter_6a_evaluation-1]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172)1390; [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
@@ -645,7 +647,7 @@ The Cartel Act of 20 December 1985[^art_61-1] is repealed.
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-## Final provision to the amendment of 20 June 2003**[^final_provision_to_the_amendment_of_20_j-1]**
+## Final provision to the amendment of 20 June 2003[^final_provision_to_the_amendment_of_20_j-1]
 
 [^final_provision_to_the_amendment_of_20_j-1]: [AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)
 
