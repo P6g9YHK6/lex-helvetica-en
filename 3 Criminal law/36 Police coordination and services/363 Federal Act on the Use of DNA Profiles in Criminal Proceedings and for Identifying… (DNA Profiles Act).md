@@ -2,8 +2,8 @@
 sr: "363"
 title: "Federal Act of 20 June 2003 on the Use of DNA Profiles in Criminal Proceedings and for Identifying Unidentified or Missing Persons (DNA Profiles Act)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20230123/en"
-version_date: "2023-01-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20230801/en"
+version_date: "2023-08-01"
 type: "Federal act"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
@@ -16,7 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (DNA Profiles Act)
 
-of 20 June 2003 (Status as of 23 January 2023)
+of 20 June 2003 (Status as of 1 August 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -29,105 +29,96 @@ decrees:
 
 ## Section 1 General Provisions
 
-### Art. 1 Subject matter and purpose <a id="art-1"></a>
+### Art. 1[^art_1-1] Subject matter and purpose <a id="art-1"></a>
 
-<sup>1</sup> This Act regulates:
+This Act regulates:
 
-- a. the use of DNA profiles in criminal proceedings;
-- b. the processing of DNA profiles in a federal information system;
-- c. the use of DNA profiling to identify unidentified, missing or deceased persons outside of criminal proceedings.[^art_1-1]
-
-<sup>2</sup> The main purpose of this Act is to improve the efficiency of criminal prosecution procedures, in particular:
-
-  by using DNA profiling:
-  - 1. to identify suspects and exonerate other persons from suspicion,
-  - 2. to detect more rapidly links between criminal offences and thus identify, in particular, criminal groups operating on an organised basis as well as serial and repeat offenders, by systematically evaluating biological material,
-  - 3. to facilitate the establishment of the facts;
+  the following for use in criminal proceedings:
+  - 1. generating a DNA profile from samples taken from persons or from biological material relevant to a crime (forensic evidence),
+  - 2. familial DNA searches,
+  - 3. phenotyping;
 - a.
-- b. by enabling DNA profiling within the scope of mutual assistance and administrative assistance in police matters.
+- b. the use of DNA profiling to identify unidentified, missing or deceased persons outside of criminal proceedings;
+- c. the use of phenotyping to identify deceased persons outside of criminal proceedings;
+- d. the processing of DNA profiles in a federal information system.
 
-<sup>3</sup> …[^art_1-2]
+[^art_1-1]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-[^art_1-1]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 3121](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_1-2]: Repealed by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, with effect from 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 3121](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+### Art. 1*a*[^art_1a-1] <a id="art-1a"></a>
 
-### Art. 1*a*[^art_1a-1] Scope of application <a id="art-1a"></a>
-
-If the prosecution or adjudication of an offence is regulated by the Criminal Procedure Code of 5 October 2007[^art_1a-2], the provisions in Section 2 of this Act relating to criminal procedure do not apply.
-
-[^art_1a-1]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 3121](https://fedlex.data.admin.ch/eli/fga/2008/675)).
-[^art_1a-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_1a-1]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 3121](https://fedlex.data.admin.ch/eli/fga/2008/675)). Repealed by No I of the FA of 17 Dec. 2021, with effect from 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 2 DNA profile and use <a id="art-2"></a>
 
-<sup>1</sup> A DNA profile contains information about specific characteristics of the genetic material of a person that are determined by genetic testing and used to identify that person.[^art_2-1]
+<sup>1</sup> A DNA profile is the letter-number combination specific to an individual which is created from the genetic material DNA with the help of molecular biological techniques for the purpose of identifying persons.[^art_2-1]
 
 <sup>2</sup> DNA analysis may only be used to determine the gender of the person concerned; it may not be used to determine their health or other personal characteristics.
 
-<sup>3</sup> A DNA profile and its underlying analysis material may not be used for any purposes other than those provided for under this Act (Art. 1).
+<sup>3</sup> A DNA profile and its underlying analysis material may not be used for any purposes other than those provided for under the law of criminal procedure and for identifying persons outside criminal proceedings.[^art_2-2]
 
-[^art_2-1]: Amended by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 ([AS **2022** 537](https://fedlex.data.admin.ch/eli/oc/2022/537); [BBl **2017** 5597](https://fedlex.data.admin.ch/eli/fga/2017/1501)).
+[^art_2-1]: Amended by Annex 2 No 3 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_2-2]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-## Section 2 Taking Samples and DNA Analysis
+### Art. 2*a*[^art_2a-1] Familial DNA search <a id="art-2a"></a>
 
-### Art. 3 Taking samples and DNA analysis in criminal proceedings <a id="art-3"></a>
+A familial DNA search is a search in the information system in accordance with Article 10 when investigating a felony by which persons are sought who could be related to the person to whom forensic evidence pertains because of the similarity of their DNA profiles.
 
-<sup>1</sup> To investigate a felony or a misdemeanour, a sample, for example a buccal swab, may be taken for the purpose of DNA analysis from the following persons (persons concerned):
+[^art_2a-1]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-- a. suspects;
-- b. other persons, in particular victims or persons authorised to be at the scene of a crime, if this is necessary to distinguish their traces from those of suspects.
+### Art. 2*b*[^art_2b-1] Phenotyping <a id="art-2b"></a>
 
-<sup>2</sup> In mass testing conducted to solve a felony, a sample, for example a buccal swab, may be taken for the purpose of DNA analysis from persons who have certain features that have been identified in connection with the commission of the crime, in order to be able to identify them as, or exclude them from being, the possible perpetrator.
+<sup>1</sup> Phenotyping is the analysis of special DNA markers which are used to obtain information about externally visible characteristics of a person to whom forensic evidence pertains.
 
-<sup>3</sup> Except in the case of mass testing, the sample will not be analysed until it is clear that the conditions for registering the DNA profile in the information system have been met (Art. 11).
+<sup>2</sup> The following may be ascertained:
 
-### Art. 4 Collecting trace evidence and taking samples from deceased persons <a id="art-4"></a>
+- a. eye, hair and skin colour;
+- b. biogeographical origin;
+- c. age.
 
-A DNA profile is generated from biological material (trace evidence) relevant to a crime and from samples taken from deceased persons if there is a firm indication that this may help to solve a felony or a misdemeanour.
+<sup>3</sup> Health-related and personal characteristics such as character, behaviour and intelligence shall not be evaluated.
 
-### Art. 5 Taking samples and DNA analysis in the case of convicted persons <a id="art-5"></a>
+<sup>4</sup> The Federal Council may specify additional externally visible characteristics depending on technical progress and if reliability in practice is guaranteed.
 
-Immediately on a conviction taking legal effect, a sample may be taken from and a DNA profile generated for persons:
+[^art_2b-1]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-- a.[^art_5-1] who have been sentenced to a custodial sentence or measure of more than one year for wilfully committing a felony;
-- b. who have been convicted of wilfully committing a felony or a misdemeanour against life and limb or sexual integrity; or
-- c.[^art_5-2] who have been ordered to undergo a therapeutic measure (Art. 59–63 of the Swiss Criminal Code, SCC[^art_5-3]), indefinite incarceration (Art. 64 SCC) or a placement (Art. 15 of the Juvenile Criminal Code of 20 June 2003[^art_5-4]).
+### Art. 3[^art_3-1] Surplus information <a id="art-3"></a>
 
-[^art_5-1]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), 2008 3121).
-[^art_5-2]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), 2008 3121).
-[^art_5-3]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_5-4]: [SR **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+<sup>1</sup> When analysing DNA for DNA profiling or phenotyping, generating results that are not required or which are not on the list of permitted personal characteristics in Article 2*b* shall if possible be avoided.
 
-### Art. 6 Identification outside criminal proceedings <a id="art-6"></a>
+<sup>2</sup> If such information is nevertheless obtained, it must remain in the laboratory and may not be disclosed to the authority requesting the analysis or to any other third party
 
-<sup>1</sup> If identification is not possible by other means, a DNA profile of the following persons may be generated outside criminal proceedings:
+[^art_3-1]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+
+### Art. 4 and 5[^art_4-1] <a id="art-4"></a>
+
+[^art_4-1]: Repealed by No I of the FA of 17 Dec. 2021, with effect from 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+
+## Section 2 Identification outside Criminal Proceedings[^section_2_identification_outside_crimina-1]
+
+[^section_2_identification_outside_crimina-1]: Originally before Art. 3. Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+
+### Art. 6 …[^art_6-1] <a id="art-6"></a>
+
+<sup>1</sup> Outside criminal proceedings, if identification is not possible by other means, the competent cantonal or federal authority may order that a DNA profile of the following persons be generated:[^art_6-2]
 
 - a. deceased persons;
 - b. persons who due to age, accident, permanent illness, disability, physical disorder or disturbance of consciousness are unable to provide information on their identity.
 
 <sup>2</sup> Biological material from these persons may also be analysed if this can help to identify them.
 
-<sup>3</sup> Biological material from missing persons may be analysed for their later identification.
+<sup>2bis</sup> Phenotyping in accordance with Article 2*b* may be ordered for a deceased person if they cannot otherwise be identified.[^art_6-3]
+
+<sup>3</sup> Biological material from missing persons may be analysed for their subsequent identification.
 
 <sup>4</sup> DNA profiles of presumed relatives of the person to be identified may be generated for comparison purposes if they give their written consent.
 
-### Art. 7 Ordering authorities <a id="art-7"></a>
+[^art_6-1]: Repealed by No I of the FA of 17 Dec. 2021, with effect from 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_6-2]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_6-3]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-<sup>1</sup> Police, law enforcement services and criminal courts (ordering authorities) may order:
+### Art. 7[^art_7-1] <a id="art-7"></a>
 
-- a. the non-invasive taking of a sample from persons (Art. 3 para. 1) and the analysis of the sample in order to generate a DNA profile;
-- b. the analysis of trace evidence and of samples from deceased persons in order to generate a DNA profile (Art. 4).
-
-<sup>2</sup> If the police order a sample to be taken, they shall notify the person concerned of their right to contest this decision with the investigating authority. If the order is contested, a sample will only be taken if the investigating authority upholds the decision.
-
-<sup>3</sup> Judicial authorities decide on:
-
-- a. conducting mass testing (Art. 3 para. 2);
-- b. taking an invasive sample and analysing the sample to generate a DNA profile.
-
-<sup>4</sup> The judicial authority concerned decides on the taking and analysis of a sample for generating a DNA profile of persons who have been convicted (Art. 5).
-
-<sup>5</sup> If a different investigating authority is responsible for identification in the cases defined in Article 6, that authority may also order a sample to be taken and analysed in order to generate a DNA profile.
+[^art_7-1]: Repealed by No I of the FA of 17 Dec. 2021, with effect from 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ## Section 3 DNA Analysis Arrangements
 
@@ -139,81 +130,111 @@ Immediately on a conviction taking legal effect, a sample may be taken from and 
 
 <sup>3</sup> The sample is anonymised using a process control number, which is also used for personal data and other identification data (photos, fingerprints).
 
-<sup>4</sup> Besides the sample, the laboratory is given only the data it requires for generating the DNA profile and assessing its probative value, namely details of the race of the person concerned, of the location of the crime and of the location where the trace evidence was found.
+<sup>4</sup> Besides the sample, the laboratory is given only the data it requires for generating the DNA profile and assessing its probative value, namely details of the location of the crime and of the location where the forensic evidence was found.[^art_8-1]
 
-### Art. 9 Destroying samples <a id="art-9"></a>
+[^art_8-1]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-<sup>1</sup> The ordering authority shall arrange to have the sample taken from a person destroyed:
+### Art. 9[^art_9-1] Destruction of samples <a id="art-9"></a>
 
-- a. if a DNA profile of that person has already been generated;
-- b. three months after the sample has been taken if it has not arranged an analysis;
+<sup>1</sup> The ordering authority shall arrange for the destruction of a sample taken from a person:
+
+- a. if a DNA profile of that person has already been generated, unless the DNA profile was generated before the Amendment of 17 December 2021 came into force and the sample from which the profile was generated has already been destroyed;
+- b. six months after the sample has been taken if it has not arranged an analysis;
 - c. if the person concerned can be ruled out as the perpetrator; or
 - d. after identification of the person in the cases defined in Article 6.
 
-<sup>2</sup> The laboratory shall destroy the sample taken from a person as soon as the DNA profile generated from it meets the qualitative requirements for inclusion in the DNA profile information system (Art. 10–13), but at the latest three months after the laboratory has received the sample.
+<sup>2</sup> The laboratory shall destroy the sample taken from a person fifteen years after the laboratory has received the sample.
+
+<sup>3</sup> It shall destroy samples taken by mass testing in accordance with Article 256 of the Criminal Procedure Code (CrimPC)[^art_9-2] or Article 73*t* of the Military Criminal Procedure Code of 23 March 1979[^art_9-3] (MCPC) on conclusion of the investigation on the order of the director of proceedings.
+
+[^art_9-1]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_9-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_9-3]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+
+### Art. 9*a*[^art_9a-1] Retyping <a id="art-9a"></a>
+
+While retained, the sample may only be used for retyping if this is required:
+
+- a. to expand the informative value of an existing DNA profile if this is required for its interpretation in a specific case or to implement new analysis specifications;
+- b. to narrow down the group of persons to be investigated in a familial DNA search in accordance with Article 258*a* CrimPC[^art_9a-2] or Article 73*w* MCPC[^art_9a-3].
+
+[^art_9a-1]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_9a-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_9a-3]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
 
 ## Section 4 DNA Profile Information System
 
 ### Art. 10 Basic principles <a id="art-10"></a>
 
-<sup>1</sup> The DNA profile information system facilitates the comparison of DNA profiles for the purpose of law enforcement and the identification of unidentified or missing persons.
+<sup>1</sup> The DNA profile information system facilitates the comparison of DNA profiles for the purpose of law enforcement and the identification of unidentified or missing persons.[^art_10-1]
 
-<sup>2</sup> The information system is operated exclusively by the Confederation. The Federal Council may delegate the operational management of the system and the related tasks to a recognised laboratory (coordination centre). This shall charge fees in order to finance its activities.[^art_10-1]
+<sup>2</sup> The information system is operated exclusively by the Confederation. The Federal Council may delegate the operational management of the system and the related tasks to a recognised laboratory (coordination centre). This laboratory shall charge fees in order to fund its activities.[^art_10-2]
 
-<sup>3</sup> The Federal Council shall determine the tasks of the coordination centre and the level of its fees.[^art_10-2]
+<sup>3</sup> The Federal Council shall determine the tasks of the coordination centre and the level of its fees.[^art_10-3]
 
-[^art_10-1]: Amended by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 ([AS **2022** 537](https://fedlex.data.admin.ch/eli/oc/2022/537); [BBl **2017** 5597](https://fedlex.data.admin.ch/eli/fga/2017/1501)).
-[^art_10-2]: Inserted by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 ([AS **2022** 537](https://fedlex.data.admin.ch/eli/oc/2022/537); [BBl **2017** 5597](https://fedlex.data.admin.ch/eli/fga/2017/1501)).
+[^art_10-1]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_10-2]: Amended by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 ([AS **2022** 537](https://fedlex.data.admin.ch/eli/oc/2022/537); [BBl **2017** 5597](https://fedlex.data.admin.ch/eli/fga/2017/1501)).
+[^art_10-3]: Inserted by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 ([AS **2022** 537](https://fedlex.data.admin.ch/eli/oc/2022/537); [BBl **2017** 5597](https://fedlex.data.admin.ch/eli/fga/2017/1501)).
 
-### Art. 11 Registration in the information system <a id="art-11"></a>
+### Art. 11 Recording in the information system <a id="art-11"></a>
 
-<sup>1</sup> The DNA profiles of the following shall be registered in the information system:
+<sup>1</sup> The DNA profiles of the following shall be recorded in the information system:
 
 - a. persons suspected of committing or taking part in a felony or a misdemeanour (Art. 3);
 - b. convicted persons (Art. 5);
-- c. trace evidence and deceased persons (Art. 4).
+- c. forensic evidence and deceased persons (Art. 4).
 
-<sup>2</sup> The DNA profiles of the following shall also be registered in the information system:
+<sup>2</sup> The DNA profiles of the following shall also be recorded in the information system:
 
 - a. unidentified living or deceased persons (Art. 6 para. 1);
 - b. biological material that can be attributed to missing persons (Art. 6 para. 3);
 - c. relatives of deceased or missing persons whose identification is required outside criminal proceedings (Art. 6 para. 4).
 
-<sup>3</sup> DNA profiles transmitted from abroad as part of international co-operation and required in Swiss proceedings (Art. 13) shall be registered in the information system if one of the conditions defined under paragraphs 1 and 2 of this Article is met.
+<sup>3</sup> DNA profiles transmitted from abroad as part of international co-operation and required in Swiss proceedings (Art. 13) shall be recorded in the information system if any of the conditions defined under paragraphs 1 and 2 of this Article is met.
 
-<sup>4</sup> The DNA profiles of the following shall not be registered in the information system:
+<sup>3bis</sup> Y-DNA profiles generated on the basis of Article 255 paragraph 3 CrimPC[^art_11-1] may be recorded in the information system.[^art_11-2]
+
+<sup>4</sup> The DNA profiles of the following shall not be recorded in the information system:
 
 - a. identified victims (Art. 3 para. 1 let. b);
-- b. persons authorised to be at the scene of a crime whose traces must be distinguished from those of perpetrators (Art. 3 para. 1 let. b);
-- c. persons who in mass testing have been excluded from being the perpetrator (Art. 3 Abs. 2);
+- b. persons authorised to be at the scene of a crime whose biological material must be distinguished from those of perpetrators (Art. 3 para. 1 let. b);
+- c.[^art_11-3] persons who have been excluded from being the perpetrator in mass testing in accordance with Article 256 CrimPC or 73*t* MCPC[^art_11-4];
 - d. suspects who have been excluded from being the perpetrator of the felony or misdemeanour in question;
 - e. persons who were involved in proceedings that have been abandoned.
 
+[^art_11-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_11-2]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_11-3]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_11-4]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+
 ### Art. 12 Responsible federal authority <a id="art-12"></a>
 
-<sup>1</sup> The Federal Council shall designate the federal office responsible for the information system in accordance with the Federal Act of 19 June 1992[^art_12-1] on Data Protection (Federal Office).
+<sup>1</sup> The Federal Office of Police (fedpol) is responsible for the information system in accordance with Article 10.[^art_12-1]
 
 <sup>2</sup> Authorised laboratories may be connected online with the information system. The Department decides on the connection.
 
-[^art_12-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_12-1]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 13 International cooperation <a id="art-13"></a>
 
-<sup>1</sup> As part of INTERPOL cooperation under Articles 351<sup>ter </sup>and 351<sup>quinquies</sup> SCC[^art_13-1], the Federal Office may forward foreign requests for the verification of DNA profiles and submit Swiss requests.
+<sup>1</sup> In terms of its cooperation with Interpol in accordance with Articles 350 and 352 and with Europol in accordance 355*a* of the Swiss Criminal Code[^art_13-1] (SCC), fedpol may handle foreign requests for the verification of DNA profiles and submit Swiss requests.[^art_13-2]
 
 <sup>2</sup> The provision of international cooperation is conditional on the conditions for taking samples complying with this Act and on the comparability of the DNA profiles.
 
 [^art_13-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_13-2]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ## Section 5 Processing Further Data
 
 ### Art. 14 <a id="art-14"></a>
 
-<sup>1</sup> The ordering authority shall provide the Federal Office with the known personal data, and with details of the location of the crime and where the trace evidence was found (additional data).
+<sup>1</sup> The ordering authority shall provide fedpol[^art_14-1] with the known personal data, and with details of the location of the crime and where the forensic evidence was found (additional data).
 
-<sup>2</sup> The Federal Office shall process the additional data in an information system that is separate from the DNA profile information system.
+<sup>2</sup> fedpol shall process the additional data in an information system that is separate from the DNA profile information system.
 
-<sup>3</sup> The DNA profiles are linked with the additional data using a process control number. The linking of profiles with the additional data may only be carried out by the Federal Office.
+<sup>3</sup> The DNA profiles are linked with the additional data using a process control number. The linking of profiles with the additional data may only be carried out by fedpol.
+
+[^art_14-1]: Name in accordance with No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)). This change has been made throughout the text.
 
 ## Section 6 Data Protection
 
@@ -221,72 +242,88 @@ Immediately on a conviction taking legal effect, a sample may be taken from and 
 
 <sup>1</sup> Before taking a sample, the ordering authority shall inform the person concerned about the registration of their DNA profile in the information system, their right to information and the requirements for deletion.
 
-<sup>2</sup> Any person has the right to ask the Federal Office whether a DNA profile is registered in the information system under their name.
+<sup>2</sup> Any person has the right to ask fedpol whether a DNA profile is recorded in the information system under their name.
 
 <sup>3</sup> Articles 8 and 9 of the Federal Act of 19 June 1992[^art_15-1] on Data Protection govern the right to, and the refusal, restriction or deferral of information.
 
 [^art_15-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
-### Art. 16 Deletion of the DNA profiles of persons <a id="art-16"></a>
+### Art. 16[^art_16-1] Deletion of the DNA profiles of persons <a id="art-16"></a>
 
-<sup>1</sup> The Federal Office shall delete the DNA profiles of persons defined in Articles 3 and 5:
+<sup>1</sup> fedpol shall delete the DNA profiles of persons generated in accordance with Articles 255 and 257 CrimPC[^art_16-2] or 73*s* and 73*u* MCPC[^art_16-3]:
 
 - a. as soon as the person concerned can be excluded as the perpetrator during the proceedings;
-- b. after the death of the person concerned;
-- c. as soon as the relevant proceedings have been legally concluded with an acquittal;
-- d.[^art_16-1] one year after the order to abandon proceedings or not bring proceedings has become legally binding;
-- e.[^art_16-2] five years after expiry of the probationary period in the case of a suspended or partially suspended sentence;
-- f.[^art_16-3] five years after the payment of a monetary penalty, after the completion of community service or after any related alternative custodial sentence has been served;
-- g.[^art_16-4] five years after issue of a reprimand, after payment of a fine or completion of a personal work order in accordance with Articles 22–24 JCLA[^art_16-5];
-- h.[^art_16-6] five years after the probationary period for the suspended execution of a fine, a personal work order or a custodial measure in accordance with Article 35 JCLA;
-- i.[^art_16-7] five years after the enforcement of a protection measure in accordance with Articles 12–14 JCLA;
-- j.[^art_16-8] ten years after the enforcement of a deprivation of liberty in accordance with Article 25 JCLA;
-- k.[^art_16-9] ten years after ending the enforcement of a placement in accordance with Article 15 JCLA;
-- l.[^art_16-10] ten years after the end of a prohibition from carrying on an activity or of a contact prohibition and exclusion order in accordance with Article 67 and 67*b* SCC[^art_16-11], Articles 50 and 50*b* of the Military Criminal Code of 13 June 1927[^art_16-12] or Article 16*a* JCLA, unless the profile must be deleted at later date in accordance with paragraph 4.
+- b. ten years after the death of the person concerned;
+- c. as soon as the relevant proceedings have been concluded with an acquittal;
+- d. one year after the order to abandon proceedings or not to bring proceedings has become final;
 
-<sup>2</sup> If in a case under paragraph 1 letter c or d, it is anticipated in view of certain circumstances that the DANN profile of the accused may be required to investigate future offences, it may be retained and used with the agreement of the director of proceedings for a maximum of ten years from the decision becoming legally binding. The DNA profile shall not be deleted in accordance with paragraph 1 letter c or d if the perpetrator is acquitted or proceedings are abandoned due to an absence of legal responsibility.[^art_16-13]
+<sup>2</sup> It shall delete a DNA profile that has been generated in accordance with Articles 255 and 257 CrimPC or 73*s* and 73*u* MCPC:
 
-<sup>3</sup> The Federal Office shall delete after 30 years all DNA profiles that have not already been deleted in accordance with paragraph 1, unless the profile must be deleted at later date in accordance with paragraph 4.
+- a. in the event of conviction and a suspended custodial sentence or suspended monetary penalty or a community service order being imposed: after 10 years;
+- b. in the event of conviction and an unsuspended custodial sentence not exceeding three years, an alternative custodial sentence or an unsuspended monetary penalty being imposed: after 20 years;
+- c. in the event of conviction and a custodial sentence of more than three but no more than ten years being imposed: after 30 years;
+- d. in the event of conviction and a custodial sentence of more than ten years being imposed: after 40 years;
+- e. in the event of a protective measure under Articles 12–14 of the Juvenile Criminal Law Act of 20 June 2003[^art_16-4] (JCLA) being imposed or a reprimand being issued or conviction and a personal work order or a fine in accordance with Articles 22–24 JCLA being imposed: after 5 years;
+- f. in the event of a custody order being imposed in accordance with Article 25 JCLA or a placement in accordance with Article 15 JCLA: after 10 years;
+- g. in the event of an order prohibiting the offender from carrying on an activity or a contact prohibition and exclusion order in accordance with Article 67 and 67*b* SCC[^art_16-5], Articles 50 and 50*b* of the Military Criminal Code of 13 June 1927[^art_16-6] (MCC) or Article 16*a* JCLA being imposed as the only sanction: after 5 years;
+- h. in the event of judicial expulsion in accordance with Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC being ordered: after 30 years; if lifelong expulsion is ordered: after the death of the person concerned.
 
-<sup>4</sup> In cases involving a custodial sentence, indefinite incarceration, therapeutic measures or expulsion under Article 66*a* or 66*a*<sup>bis</sup> of the Criminal Code[^art_16-14] or Article 49*a* or 49*a*<sup>bis</sup> of the Military Criminal Code of 13 June 1927[^art_16-15], the Federal Office shall delete the DNA profile 20 years after release from custody, after incarceration, after enforcement of the therapeutic measure or after expulsion.[^art_16-16]
+<sup>3</sup> The periods specified in paragraph 2 begin from the date on which the judgment becomes final.
 
-[^art_16-1]: Amended by Annex 1 No 8 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600); [BBl **2014** 5713](https://fedlex.data.admin.ch/eli/fga/2014/1229)).
-[^art_16-2]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), 2008 3121).
-[^art_16-3]: Amended by Annex 1 No 8 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600); [BBl **2014** 5713](https://fedlex.data.admin.ch/eli/fga/2014/1229)).
-[^art_16-4]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), 2008 3121).
-[^art_16-5]: [SR **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_16-6]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), 2008 3121).
-[^art_16-7]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), 2008 3121).
-[^art_16-8]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), 2008 3121).
-[^art_16-9]: Inserted by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), 2008 3121).
-[^art_16-10]: Inserted by Annex No 4 of the FA of 13 December 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion orders, in force since 1 Jan. 2015 ([AS **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355)); [BBl **2012** 8819](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
-[^art_16-11]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_16-12]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_16-13]: Amended by Annex 1 No 8 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600); [BBl **2014** 5713](https://fedlex.data.admin.ch/eli/fga/2014/1229)).
-[^art_16-14]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_16-15]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_16-16]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 FC on the deportation of criminal foreigners), in force since 1 Oct. 2016 ([AS **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [BBl **2013** 5975](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
+<sup>4</sup> In a case under paragraph 1 letter c or d, if it is anticipated in view of certain circumstances that the DNA profile of the accused may be required to investigate future offences, it may be retained and used with the agreement of the director of proceedings for a maximum of ten years from the acquittal or the decision to abandon or not to take proceedings becoming final.
 
-### Art. 17 Deletions requiring authorisation <a id="art-17"></a>
+<sup>5</sup> If the decisions under paragraph 1 letter c or d are taken because of the offender’s lack of legal capacity, the DNA profile shall be deleted after 20 years.
 
-<sup>1</sup> In cases where Article 16 paragraphs 1 letters e–k and 4 apply, the Federal Office shall obtain the authorisation of the appropriate judicial authority.[^art_17-1] The judicial authority may refuse to grant authorisation if definite suspicion of a felony or a misdemeanour that is not time-barred remains, or if there is concern about a repeat offence.
+<sup>6</sup> In cases involving lifelong incarceration or therapeutic measures, a DNA profile generated in accordance with Articles 255 and 257 CrimPC or 73*s* and 73*u* MCPC shall be deleted 20 years after final release from incarceration or final discharge from the therapeutic measure.
+
+<sup>7</sup> In all other cases that are not covered by paragraphs 2–6, a DNA profile shall be deleted after ten years counting from the date on which the judgment becomes final.
+
+[^art_16-1]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_16-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_16-3]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+[^art_16-4]: [SR **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_16-5]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_16-6]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+
+### Art. 17 Extension of the retention period by the adjudicating authority[^art_17-1] <a id="art-17"></a>
+
+<sup>1</sup> In cases under Article 16 paragraph 2 letters a–f and h and paragraph 6, a DNA profile may with the consent of the competent adjudicating authority be retained for a maximum of ten years beyond the expiry of the deletion deadline if there is still reasonable suspicion that the person concerned has committed a felony or a misdemeanour that is not time-barred, or if there is concern about a repeat offence.[^art_17-2]
 
 <sup>2</sup> Obtaining the authorisation of a foreign authority may be waived.
 
-[^art_17-1]: Amended by Annex No 3 of the Juvenile Criminal Procedure Code of 20 March 2009, in force since 1 Jan. 2011 ([AS **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124), 2008 3121).
+[^art_17-1]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_17-2]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
-### Art. 18 Deletion of DNA profiles generated from trace evidence and samples taken from deceased persons <a id="art-18"></a>
+### Art. 17*a*[^art_17a-1] Deletion of a Y-DNA profile <a id="art-17a"></a>
 
-The Federal Office shall delete DNA profiles generated from trace evidence or samples taken from deceased persons in accordance with Article 4:
+If, in addition to a DNA profile generated from forensic evidence or a personal sample, a corresponding Y-DNA profile in accordance with Article 11 paragraph 3<sup>bis</sup> has been recorded in the information system, the Y-DNA profile shall be deleted at the same time as the DNA profile.
 
-- a. at the request of the ordering authority; the ordering authority shall request deletion as soon as the trace evidence can be matched to a person who has been ruled out as the perpetrator;
+[^art_17a-1]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+
+### Art. 18 Deletion of DNA profiles generated from forensic evidence and samples taken from deceased persons <a id="art-18"></a>
+
+fedpol shall delete DNA profiles generated from samples taken from deceased persons or from forensic evidence in accordance with Article 255 paragraph 1 letters c and d CrimPC[^art_18-1] or Article 73*s* paragraph 1 letters c and d MCPC[^art_18-2]:[^art_18-3]
+
+- a. at the request of the ordering authority; the ordering authority shall request deletion as soon as the forensic evidence can be matched to a person who has been ruled out as the perpetrator;
 - b. automatically after 30 years, except for offences that are not subject to a statute of limitations.
+
+[^art_18-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_18-2]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+[^art_18-3]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 19 Deletion of DNA profiles generated outside criminal proceedings <a id="art-19"></a>
 
 DNA profiles that have been generated outside criminal proceedings in accordance with Article 6 shall be deleted as soon as the person concerned has been identified, but in any case after 50 years.
 
 ## Section 7 Funding
+
+### Art. 20*a*[^art_20a-1] Evaluation <a id="art-20a"></a>
+
+<sup>1</sup> With the assistance of scientific experts and researchers, fedpol shall prepare a report on the expediency and efficacy of this Act that shall be submitted to the Federal council five years after the Amendment of 17 December 2021 comes into force.
+
+<sup>2</sup> No later than six years after Amendment of 17 December 2021 comes into force, the Federal Council shall submit a report to Parliament, in particular with regard to the implementation of Article 2*b*.
+
+[^art_20a-1]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 20 <a id="art-20"></a>
 
@@ -304,25 +341,40 @@ The cantons are responsible for implementing this Act in their area of competenc
 
 The Federal Council shall issue the implementing provisions, in which it shall regulate in particular:
 
-- a. the processing of data under this Act, in particular the registration of data in the information system;
+- a. the processing of data under this Act, in particular the recording of data in the information system;
 - b. the details concerning the identification of unidentified living or deceased persons and missing persons;
 - c. the arrangements and processes for generating DNA profiles;
 - d. the conditions and the procedure for approving the laboratories;
-- e. the notification of the Federal Office on procedure completion;
-- f. the registration of DNA profiles generated abroad.
+- e. the notification of fedpol on procedure completion;
+- f. the registration of DNA profiles generated abroad;
+- g.[^art_22-1] familial DNA searches in accordance with Article 2*a*;
+- h.[^art_22-2] phenotyping in accordance with Article 2*b*.
+
+[^art_22-1]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_22-2]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 23 Transitional provisions <a id="art-23"></a>
 
-<sup>1</sup> This Act also applies to DNA profiles already registered in the information system under the Ordinance of 31 May 2000[^art_23-1] on the DNA Profiles Information System (EDNA Ordinance).
+<sup>1</sup> This Act also applies to DNA profiles already recorded in the information system under the Ordinance of 31 May 2000[^art_23-1] on the DNA Profiles Information System (EDNA Ordinance).
 
 <sup>2</sup> The temporary approval of laboratories under Article 20 of the EDNA Ordinance remains valid for two years after this Act comes into force.
 
-<sup>3</sup> A sample may be taken and a DNA profile generated and registered in the information system from persons who before this Act comes into force were sentenced to an unconditional custodial sentence exceeding one year or to a custodial measure under Articles 59, 61 or 64 SCC[^art_23-2], provided that the custodial sentence or custodial measure remains in force, but for a maximum of one year after this Act comes into force.
+<sup>3</sup> A sample may be taken and a DNA profile generated and recorded in the information system from persons who before this Act comes into force were sentenced to an unsuspended custodial sentence exceeding one year or to a custodial measure under Articles 59, 61 or 64 SCC[^art_23-2], provided that the custodial sentence or custodial measure remains in effect, but within a maximum of one year after this Act comes into force.
 
 [^art_23-1]: [[AS **2000** 1715](https://fedlex.data.admin.ch/eli/oc/2000/258), [**2002** 111](https://fedlex.data.admin.ch/eli/oc/2002/20)Art. 19 No 1]
 [^art_23-2]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-### Art. 24 Referendum and entry into force <a id="art-24"></a>
+### Art. 23*a*[^art_23a-1] Transitional provision to the Amendment of 17 December 2021 <a id="art-23a"></a>
+
+<sup>1</sup> The rules on deletion in Articles 16 and 17 also apply to DNA profiles generated before the Amendment of 17 December 2021 comes into force and for which no judicial consent to deletion as required under the previous law had been obtained at that time.
+
+<sup>2</sup> The cantons and the federal authorities that have DNA profiles generated in accordance with Articles 255 and 257 CrimPC[^art_23a-2] or 73*s* and 73*u* MCPC[^art_23a-3] shall notify fedpol within five years after the Amendment of 17 December 2021 comes into force of the new deletion deadline in accordance with this Amendment for every DNA profile. In justified exceptional cases, the Department may grant an extension of this period.
+
+[^art_23a-1]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_23a-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_23a-3]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+
+### Art. 24 Referendum and commencement <a id="art-24"></a>
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
