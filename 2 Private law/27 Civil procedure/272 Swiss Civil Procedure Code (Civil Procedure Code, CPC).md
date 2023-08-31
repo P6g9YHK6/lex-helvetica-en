@@ -3,8 +3,8 @@ sr: "272"
 title: "Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230101/en"
-version_date: "2023-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230901/en"
+version_date: "2023-09-01"
 type: "Federal act"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Civil Procedure Code, CPC)
 
-of 19 December 2008 (Status as of 1 January 2023)
+of 19 December 2008 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -203,9 +203,10 @@ The court at the domicile or registered office of either of the parties has juri
 - a. actions based on an invasion of the personal privacy;
 - b. requests for a right of reply;
 - c. actions for name protection and actions challenging a name change;
-- d. actions and requests based on Article 15 of the Federal Act of 19 June 1992[^art_20-1] on Data Protection.
+- d.[^art_20-1] actions and requests under the Data Protection Act of 25 September 2020[^art_20-2] (FADP).
 
-[^art_20-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_20-1]: Amended by Annex 1 No II 24 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_20-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ###### Art. 21 Declaration of death and declaration of presumed death <a id="art-21"></a>
 
@@ -327,7 +328,9 @@ The court at the domicile or registered office of the defendant or at the place 
 
 <sup>2</sup> Actions against the Swiss National Bureau of Insurance (Art. 74 of the Road Traffic Act of 19 December 1958[^art_38-1]; RTA) or against the Swiss National Guarantee Fund (Art. 76 RTA) may also be brought before the court at the place of any branch of such institutions.
 
-**Art. 38**a[^art_38-2] Nuclear damage
+[^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+
+###### Art. 38*a*[^art_38a-1] Nuclear damage <a id="art-38a"></a>
 
 <sup>1</sup> In the case of actions arising from nuclear incidents, the court in the canton where the incident took place has mandatory jurisdiction.
 
@@ -335,8 +338,7 @@ The court at the domicile or registered office of the defendant or at the place 
 
 <sup>3</sup> If two or more courts have jurisdiction in accordance with these rules, the court in the canton that is most closely linked to the incident and which is most seriously affected by it has mandatory jurisdiction.
 
-[^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
-[^art_38-2]: Inserted by Annex 2 No 1, in force since 1 Jan. 2022 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
+[^art_38a-1]: Inserted by Annex 2 No 1, in force since 1 Jan. 2022 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 
 ###### Art. 39 Incidental civil claim <a id="art-39"></a>
 
@@ -820,7 +822,11 @@ The court may demand that the plaintiff make an advance payment up to the amount
 
 - a. in simplified proceedings, with the exception of financial disputes under Article 243 paragraph 1;
 - b. in divorce proceedings;
-- c. in summary proceedings, with the exception of the proceedings in clear cases (Art. 257).
+- c. in summary proceedings, with the exception of the proceedings in clear cases (Art. 257);
+- d.[^art_99-1] in proceedings relating to a dispute under the FADP[^art_99-2].
+
+[^art_99-1]: Inserted by Annex 1 No II 24 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_99-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 100 Nature and amount of security <a id="art-100"></a>
 
@@ -884,7 +890,8 @@ Decisions relating to advances of costs and security may be challenged by way of
 - d. in proceedings relating to a registered partnership;
 - e. if the proceedings are dismissed as groundless and the law does not provide otherwise;
 - f. if there are other extraordinary circumstances that would result in an allocation according to the outcome of the case being inequitable.
-- <sup>1bis</sup> In the event of the dismissal of actions under company law for performance to the company, the court may at its discretion apportion the procedural costs between the company and the plaintiff.[^art_107-1]
+
+<sup>1bis</sup> In the event of the dismissal of actions under company law for performance to the company, the court may at its discretion apportion the procedural costs between the company and the plaintiff.[^art_107-1]
 
 <sup>2</sup> Court costs that are not attributable to any party or third party may be charged to the canton if equitable.
 
@@ -936,13 +943,16 @@ The decision on costs may be separately challenged by way of objection only.
 - c. relating to the rental and lease of residential and business property or the lease of agricultural property;
 - d. relating to an employment contract or the Recruitment Act of 6 October 1989[^art_113-3] up to an amount in dispute of 30,000 francs;
 - e. relating to the Participation Act of 17 December 1993[^art_113-4];
-- f. relating to insurance supplementary to the social health insurance under the Federal Act of 18 March 1994[^art_113-5] on Health Insurance.
+- f. relating to insurance supplementary to the social health insurance under the Federal Act of 18 March 1994[^art_113-5] on Health Insurance;
+- g.[^art_113-6] under the FADP[^art_113-7].
 
 [^art_113-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_113-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
 [^art_113-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
 [^art_113-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
 [^art_113-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_113-6]: Inserted by Annex 1 No II 24 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_113-7]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 114 Litigation proceedings <a id="art-114"></a>
 
@@ -953,7 +963,8 @@ In litigation proceedings, no court costs are charged in disputes:
 - c. relating to an employment contract or the Recruitment Act of 6 October 1989[^art_114-3] up to an amount in dispute of 30,000 francs;
 - d. relating to the Participation Act of 17 December 1993[^art_114-4];
 - e. relating to insurance supplementary to the social health insurance under the Federal Act of 18 March 1994[^art_114-5] on Health Insurance;
-- f.[^art_114-6] because of violence, threats or harassment under Article 28*b* CC[^art_114-7] or relating to electronic monitoring under Article 28*c* CC.
+- f.[^art_114-6] because of violence, threats or harassment under Article 28*b* CC[^art_114-7] or relating to electronic monitoring under Article 28*c* CC;
+- g.[^art_114-8] under the FADP[^art_114-9].
 
 [^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
@@ -962,6 +973,8 @@ In litigation proceedings, no court costs are charged in disputes:
 [^art_114-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 [^art_114-6]: Inserted by No I 2 of the FA of 14 Dec. 2018 on Improving the Protection of Persons Affected by Violence, in force since 1 July 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_114-7]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_114-8]: Inserted by Annex 1 No II 24 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_114-9]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 115 Obligation to bear costs <a id="art-115"></a>
 
@@ -2102,9 +2115,9 @@ If for any other reasons the proceedings end without a decision, the proceedings
 - a. disputes under the Gender Equality Act of 24 March 1995[^art_243-2];
 - b.[^art_243-3] disputes concerning violence, threats or stalking pursuant to Article 28*b* CC[^art_243-4] or concerning electronic monitoring pursuant to Article 28*c* CC;
 - c. disputes concerning the tenancy and lease of residential and business property or the lease of agricultural property if they concern the deposit of rent, protection against abusive rent, protection against termination, or the extension of the rental relationship;
-- d. disputes concerning the right of access to personal data provided by the Federal Act of 19 June 1992[^art_243-5] on Data Protection;
-- e. disputes concerning the Participation Act of 17 December 1993[^art_243-6];
-- f. disputes concerning insurance supplementary to the social health insurance under the Federal Act of 18 March 1994[^art_243-7] on Health Insurance.
+- d.[^art_243-5] disputes concerning the right of access to personal data under Article 25 FADP[^art_243-6];
+- e. disputes concerning the Participation Act of 17 December 1993[^art_243-7];
+- f. disputes concerning insurance supplementary to the social health insurance under the Federal Act of 18 March 1994[^art_243-8] on Health Insurance.
 
 <sup>3</sup> The simplified proceedings do not apply to disputes before the court of sole cantonal instance in accordance with Articles 5 and 8 and before the Commercial Court in accordance with Article 6.
 
@@ -2112,9 +2125,10 @@ If for any other reasons the proceedings end without a decision, the proceedings
 [^art_243-2]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_243-3]: Amended by No I 2 of the FA of 14 Dec. 2018 on Improving the Protection of Persons Affected by Violence, in force since 1 July 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_243-5]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_243-6]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_243-7]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_243-5]: Amended by Annex 1 No II of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_243-6]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_243-7]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_243-8]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 #### Art. 244 Simplified statement of claim <a id="art-244"></a>
 
@@ -3309,7 +3323,8 @@ Any claim over which the parties may freely dispose may be the object of an arbi
 - a. the appointment, challenge, removal and replacement of the arbitrators;
 - b. the extension of the arbitral tribunal's term of office;
 - c. supporting the arbitral tribunal in all its procedural acts.
-- <sup>3</sup> The competent ordinary court decides in summary proceedings other than in cases under paragraph 1 letter a.[^art_356-1]
+
+<sup>3</sup> The competent ordinary court decides in summary proceedings other than in cases under paragraph 1 letter a.[^art_356-1]
 
 [^art_356-1]: Inserted by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
@@ -3787,9 +3802,17 @@ In proceedings that are pending when the Amendment of 28 September 2012 to this 
 
 [^chapter_5_transitional_provision_to_the_-1]: Inserted by No I 2 of the FA of 14 Dec. 2018 on Improving the Protection of Persons Affected by Violence, in force since 1 July 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
-**Art. 407**d
+##### Art. 407*d* <a id="art-407d"></a>
 
-The new law applies to proceedings pending at the date of commencement of the amendment of 14 December 2018.
+The new law applies to proceedings pending when the amendment of 14 December 2018 comes into force.
+
+#### Chapter 6[^chapter_6_transitional_provision_to_the_-1] Transitional Provision to the Amendment of 25 September 2020
+
+[^chapter_6_transitional_provision_to_the_-1]: Inserted by Annex 1 No II of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+
+##### Art. 407*e* <a id="art-407e"></a>
+
+The new law applies to proceedings pending when the amendment of 25 September 2020 comes into force.
 
 ### Title 4 Referendum and Commencement
 
