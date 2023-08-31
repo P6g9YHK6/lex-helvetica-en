@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [235.13](235.13%20Ordinance%20on%20Data%20Protection%20Certification%20%28DPCO%29.md) | Ordinance of 28 September 2007 on Data Protection Certification (DPCO) | DPCO | 2008-01-01 | 2016-11-01 ([AS 2016 3447](https://fedlex.data.admin.ch/eli/oc/2016/582)) |
+| [235.13](235.13%20Ordinance%20on%20Data%20Protection%20Certification%20%28DPCO%29.md) | Ordinance of 31 August 2022 on Data Protection Certification (DPCO) | DPCO | 2023-09-01 | 2023-09-01 ([AS 2022 569](https://fedlex.data.admin.ch/eli/oc/2022/569)) |
