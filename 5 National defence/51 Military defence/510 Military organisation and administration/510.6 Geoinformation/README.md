@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [510.62](510.62%20Federal%20Act%20on%20Geoinformation%20%28Geoinformation%20Act%2C%20GeoIA%29.md) | Federal Act of 5 October 2007 on Geoinformation (Geoinformation Act, GeoIA) | GeoIA | 2008-07-01 | 2023-01-01 ([AS 2021 654](https://fedlex.data.admin.ch/eli/oc/2021/654)) |
+| [510.62](510.62%20Federal%20Act%20on%20Geoinformation%20%28Geoinformation%20Act%2C%20GeoIA%29.md) | Federal Act of 5 October 2007 on Geoinformation (Geoinformation Act, GeoIA) | GeoIA | 2008-07-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |

@@ -2,8 +2,8 @@
 sr: "363"
 title: "Federal Act of 20 June 2003 on the Use of DNA Profiles in Criminal Proceedings and for Identifying Unidentified or Missing Persons (DNA Profiles Act)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20230801/en"
-version_date: "2023-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20230901/en"
+version_date: "2023-09-01"
 type: "Federal act"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
@@ -16,7 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (DNA Profiles Act)
 
-of 20 June 2003 (Status as of 1 August 2023)
+of 20 June 2003 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -180,9 +180,9 @@ While retained, the sample may only be used for retyping if this is required:
 
 <sup>1</sup> The DNA profiles of the following shall be recorded in the information system:
 
-- a. persons suspected of committing or taking part in a felony or a misdemeanour (Art. 3);
-- b. convicted persons (Art. 5);
-- c. forensic evidence and deceased persons (Art. 4).
+- a. persons suspected of committing or taking part in a felony or a misdemeanour (Art. 3[^art_11-1]);
+- b. convicted persons (Art. 5[^art_11-2]);
+- c. forensic evidence and deceased persons (Art. 4[^art_11-3]).
 
 <sup>2</sup> The DNA profiles of the following shall also be recorded in the information system:
 
@@ -192,20 +192,23 @@ While retained, the sample may only be used for retyping if this is required:
 
 <sup>3</sup> DNA profiles transmitted from abroad as part of international co-operation and required in Swiss proceedings (Art. 13) shall be recorded in the information system if any of the conditions defined under paragraphs 1 and 2 of this Article is met.
 
-<sup>3bis</sup> Y-DNA profiles generated on the basis of Article 255 paragraph 3 CrimPC[^art_11-1] may be recorded in the information system.[^art_11-2]
+<sup>3bis</sup> Y-DNA profiles generated on the basis of Article 255 paragraph 3 CrimPC[^art_11-4] may be recorded in the information system.[^art_11-5]
 
 <sup>4</sup> The DNA profiles of the following shall not be recorded in the information system:
 
 - a. identified victims (Art. 3 para. 1 let. b);
 - b. persons authorised to be at the scene of a crime whose biological material must be distinguished from those of perpetrators (Art. 3 para. 1 let. b);
-- c.[^art_11-3] persons who have been excluded from being the perpetrator in mass testing in accordance with Article 256 CrimPC or 73*t* MCPC[^art_11-4];
+- c.[^art_11-6] persons who have been excluded from being the perpetrator in mass testing in accordance with Article 256 CrimPC or 73*t* MCPC[^art_11-7];
 - d. suspects who have been excluded from being the perpetrator of the felony or misdemeanour in question;
 - e. persons who were involved in proceedings that have been abandoned.
 
-[^art_11-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_11-2]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
-[^art_11-3]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
-[^art_11-4]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+[^art_11-1]: Presently: art. 255 para. 1 lett. a CrimPC or art. 73*s* para. 1 lett. a MStP.
+[^art_11-2]: Presently: art. 257 CrimPC or art. 73*u* MStP.
+[^art_11-3]: Presently: art. 255 para. 1 lett. c and d CrimPC or art. 73*s* para. 1 lett. c and d MStP.
+[^art_11-4]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_11-5]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_11-6]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_11-7]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
 
 ### Art. 12 Responsible federal authority <a id="art-12"></a>
 
@@ -213,7 +216,7 @@ While retained, the sample may only be used for retyping if this is required:
 
 <sup>2</sup> Authorised laboratories may be connected online with the information system. The Department decides on the connection.
 
-[^art_12-1]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_12-1]: Amended by Annex 2 No 1 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 13 International cooperation <a id="art-13"></a>
 
@@ -244,9 +247,10 @@ While retained, the sample may only be used for retyping if this is required:
 
 <sup>2</sup> Any person has the right to ask fedpol whether a DNA profile is recorded in the information system under their name.
 
-<sup>3</sup> Articles 8 and 9 of the Federal Act of 19 June 1992[^art_15-1] on Data Protection govern the right to, and the refusal, restriction or deferral of information.
+<sup>3</sup> Articles 25 and 26 of the Data Protection Act of 25 September 2020[^art_15-1] on Data Protection govern the right to, and the refusal, restriction or deferral of information.[^art_15-2]
 
 [^art_15-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_15-2]: Amended by Annex 1 No II 31 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Art. 16[^art_16-1] Deletion of the DNA profiles of persons <a id="art-16"></a>
 
@@ -317,14 +321,6 @@ DNA profiles that have been generated outside criminal proceedings in accordance
 
 ## Section 7 Funding
 
-### Art. 20*a*[^art_20a-1] Evaluation <a id="art-20a"></a>
-
-<sup>1</sup> With the assistance of scientific experts and researchers, fedpol shall prepare a report on the expediency and efficacy of this Act that shall be submitted to the Federal council five years after the Amendment of 17 December 2021 comes into force.
-
-<sup>2</sup> No later than six years after Amendment of 17 December 2021 comes into force, the Federal Council shall submit a report to Parliament, in particular with regard to the implementation of Article 2*b*.
-
-[^art_20a-1]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
-
 ### Art. 20 <a id="art-20"></a>
 
 <sup>1</sup> The Confederation shall fund the establishment and operation of the information system.
@@ -332,6 +328,14 @@ DNA profiles that have been generated outside criminal proceedings in accordance
 <sup>2</sup> The ordering authority shall fund the collection and transmission of samples, and analysis and evaluation.
 
 ## Section 8 Final Provisions
+
+### Art. 20*a*[^art_20a-1] Evaluation <a id="art-20a"></a>
+
+<sup>1</sup> With the assistance of scientific experts and researchers, fedpol shall prepare a report on the expediency and efficacy of this Act that shall be submitted to the Federal council five years after the Amendment of 17 December 2021 comes into force.
+
+<sup>2</sup> No later than six years after Amendment of 17 December 2021 comes into force, the Federal Council shall submit a report to Parliament, in particular with regard to the implementation of Article 2*b*.
+
+[^art_20a-1]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
 
 ### Art. 21 Implementation by the cantons <a id="art-21"></a>
 
