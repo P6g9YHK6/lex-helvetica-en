@@ -3,8 +3,8 @@ sr: "455"
 title: "Animal Welfare Act of 16 December 2005 (AniWA)"
 short: "AniWA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20220101/en"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20230901/en"
+version_date: "2023-09-01"
 type: "Federal act"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (AniWA)
 
-of 16 December 2005 (Status as of 1 January 2022)
+of 16 December 2005 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -25,7 +25,7 @@ based on Articles 80, paragraphs 1 and 2, and 120, paragraph 2<br>of the Federal
 
 decrees:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: [BBl **2003** 657](https://fedlex.data.admin.ch/eli/fga/2003/118)
 
 ## Chapter 1 General Provisions
@@ -40,11 +40,11 @@ The purpose of this Act is to protect the dignity and welfare of animals.
 
 <sup>2</sup> The following are reserved: the Hunting Act of 20 June 1986[^art_2-1], the Federal Act of 1 July 1966[^art_2-2] on the Protection of Nature and Cultural Heritage, the Federal Act of 21 June 1991[^art_2-3] on Fishing, the Vocational and Professional Training and Education Act of 13 December 2002[^art_2-4] and the Epizootic Diseases Act of 1 July 1966[^art_2-5].
 
-[^art_2-1]: [SR **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
-[^art_2-2]: [SR **451**](https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679)
-[^art_2-3]: [SR **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
-[^art_2-4]: [SR **412.10**](https://fedlex.data.admin.ch/eli/cc/2003/674)
-[^art_2-5]: [SR **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+[^art_2-1]: [SR **922.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10979)
+[^art_2-2]: [SR **451**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7166)
+[^art_2-3]: [SR **923.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10989)
+[^art_2-4]: [SR **412.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6351)
+[^art_2-5]: [SR **916.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10835)
 
 ### Art. 3 Definitions <a id="art-3"></a>
 
@@ -145,7 +145,7 @@ The Federal Council may define the areas other than agriculture in which the use
 
 <sup>4</sup> It may allow exemptions from the authorisation requirement or simplifications in the authorisation procedure, particularly if it is certain that the animals will not experience pain, suffering or harm, or develop behavioural disorders as a result of the production and breeding methods and that their dignity will otherwise be taken into account.
 
-[^art_11-1]: [SR **814.91**](https://fedlex.data.admin.ch/eli/cc/2003/705)
+[^art_11-1]: [SR **814.91**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9621)
 
 #### Art. 12 Reporting requirement <a id="art-12"></a>
 
@@ -155,7 +155,7 @@ The Federal Council may define the areas other than agriculture in which the use
 
 <sup>3</sup> The Federal Council regulates the details of the report.
 
-### Section 3 Trade in Animals and Animal Products**[^section_3_trade_in_animals_and_animal_pr-1]**
+### Section 3 Trade in Animals and Animal Products[^section_3_trade_in_animals_and_animal_pr-1]
 
 [^section_3_trade_in_animals_and_animal_pr-1]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
@@ -255,11 +255,9 @@ Animal experiments which inflict pain, suffering or harm on animals, induce anxi
 [^art_20a-1]: Inserted by No I of the FA of 15 June 2012, in force since 1 May 2014 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742), [**2013** 3707](https://fedlex.data.admin.ch/eli/oc/2013/696); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 [^art_20a-2]: The name of the administrative unit was modified by applying Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 ([AS **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)) with effect from 1 Jan. 2014. The modification was implemented throughout the text.
 
-### Section 6*a***[^section_6a-1]**
+### Section 6*a*[^section_6a_animal_experiment_information-1] Animal Experiment Information System
 
-[^section_6a-1]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
-
-### Animal Experiment Information System
+[^section_6a_animal_experiment_information-1]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
 #### Art. 20*b* Purpose and content <a id="art-20b"></a>
 
@@ -279,14 +277,16 @@ Animal experiments which inflict pain, suffering or harm on animals, induce anxi
 
 #### Art. 20*c* Access rights <a id="art-20c"></a>
 
-<sup>1</sup> The following individuals may, in the course of their statutory duties, process personal data, in particular personal data that requires particular protection, and personality profiles and access them using the call procedure:
+<sup>1</sup> The following individuals may, in the course of their statutory duties, process personal data, including sensitive personal data, and access them online:[^art_20c-1]
 
-- a. Employees of the FSVO who perform tasks relating to oversight;
-- b. Employees of the cantonal authorisation authorities within their areas of responsibility;
-- c. The members of the cantonal committees on animal experiments within their areas of responsibility;
-- d. Employees of the institutes, laboratories and experimental animal housing, breeding and trading facilities within their areas of responsibility.
+- a. employees of the FSVO who perform tasks relating to oversight;
+- b. employees of the cantonal authorisation authorities within their areas of responsibility;
+- c. members of the cantonal committees on animal experiments within their areas of responsibility;
+- d. employees of the institutes, laboratories and experimental animal housing, breeding and trading facilities within their areas of responsibility.
 
 <sup>2</sup> Employees of the cantonal authorisation authorities and members of the cantonal committees on animal experiments may, in the course of their statutory duties, inspect data relating to authorisation requests and decisions from other cantons using the call procedure.
+
+[^art_20c-1]: Amended by Annex 1 No II 39 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 20*d* Fees <a id="art-20d"></a>
 
@@ -361,7 +361,7 @@ The Federal Council regulates:
 
 <sup>2</sup> The cantonal authorities must immediately inform the FSVO of their decisions.
 
-[^art_25-1]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_25-1]: Amended by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)
 
 ## Chapter 5 Criminal Provisions
 
@@ -421,7 +421,7 @@ The statute of limitations is five years for the prosecution of contraventions a
 
 Article 6 of the Federal Act of 22 March 1974[^art_30-1] on Administrative Criminal Law applies.
 
-[^art_30-1]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_30-1]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 ### Art. 31[^art_31-1] Prosecution <a id="art-31"></a>
 
@@ -434,15 +434,15 @@ Article 6 of the Federal Act of 22 March 1974[^art_30-1] on Administrative Crimi
 <sup>4</sup> If any contravention as defined in paragraph 1, 2 or 3 simultaneously constitutes a contravention to be prosecuted by the same federal authority under the Federal Act of 16 March 2012[^art_31-6] on Trade in Protected Animal and Plant Species, the Customs Act of 18 March 2005, the Value Added Tax Act of 12 June 2009, the Foodstuffs Act of 20 June 2014[^art_31-7], the Epizootic Diseases Act of 1 July 1966[^art_31-8], the Hunting Act of 20 June 1986[^art_31-9] or the Federal Act of 21 June 1991[^art_31-10] on Fishing, then the penalty for the most serious contravention applies; it may be increased commensurately.[^art_31-11]
 
 [^art_31-1]: Amended by No I of the FA of 15 June 2012, in force since 1 Oct. 2013 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)). See also Article 45*a* below.
-[^art_31-2]: [SR **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
-[^art_31-3]: [SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
+[^art_31-2]: [SR **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
+[^art_31-3]: [SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)
 [^art_31-4]: Amended by No I 11 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 ([AS **2020** 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)).
 [^art_31-5]: Amended by No I 11 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 ([AS **2020** 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)).
-[^art_31-6]: [SR **453**](https://fedlex.data.admin.ch/eli/cc/2013/600)
-[^art_31-7]: [SR **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
-[^art_31-8]: [SR **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
-[^art_31-9]: [SR **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
-[^art_31-10]: [SR **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_31-6]: [SR **453**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7189)
+[^art_31-7]: [SR **817.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9645)
+[^art_31-8]: [SR **916.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10835)
+[^art_31-9]: [SR **922.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10979)
+[^art_31-10]: [SR **923.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10989)
 [^art_31-11]: Amended by Annex No II 2 of the Foodstuffs Act of 20 June 2014, in force since 1 May 2017 ([AS **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [BBl **2011** 5571](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
 ## Chapter 6 Final Provisions
@@ -558,15 +558,13 @@ Enforcement of this Act by the cantons is supervised on behalf of the federal go
 
 <sup>2</sup> The cantons shall notify the Federal Department of Home Affairs of the implementing regulations.
 
-### Section 2
-
-### Repeal of Existing Law and Transitional Provisions
+### Section 2 Repeal of Existing Law and Transitional Provisions
 
 #### Art. 43 Repeal of existing law <a id="art-43"></a>
 
 The Animal Welfare Act of 9 March 1978[^art_43-1] is repealed.
 
-[^art_43-1]: [[AS **1981** 562](https://fedlex.data.admin.ch/eli/oc/1981/562_562_562), [**1991** 2345](https://fedlex.data.admin.ch/eli/oc/1991/2345_2345_2345), [**1995** 1469](https://fedlex.data.admin.ch/eli/oc/1995/1469_1469_1469)Art. 59 No 1, [**2003** 4181](https://fedlex.data.admin.ch/eli/oc/2003/618)[4803](https://fedlex.data.admin.ch/eli/oc/2003/705)Annex No 3, [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)Annex No 45]
+[^art_43-1]: [[AS **1981** 562](https://fedlex.data.admin.ch/eli/oc/1981/562_562_562); [**1991** 2345](https://fedlex.data.admin.ch/eli/oc/1991/2345_2345_2345); [**1995** 1469](https://fedlex.data.admin.ch/eli/oc/1995/1469_1469_1469)Art. 59 No 1; [**2003** 4181](https://fedlex.data.admin.ch/eli/oc/2003/618), [4803](https://fedlex.data.admin.ch/eli/oc/2003/705)Annex No 3, [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)Annex No 45]
 
 #### Art. 44 Transitional provision to Article 16 <a id="art-44"></a>
 
@@ -576,13 +574,13 @@ The surgical castration of piglets without anaesthetic is forbidden as from 1 Ja
 
 Until the commencement of the Administrative Court Act of 17 June 2005[^art_45-1], rights of appeal are regulated, in addition to the general provisions on the administration of federal justice, as follows: the Appeals Commission of the Federal Department of Economic Affairs shall assess appeals against decisions of the Federal Food Safety and Veterinary Office.
 
-[^art_45-1]: [SR **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352)This Act entered into force on 1 Jan. 2007.
+[^art_45-1]: [SR **173.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5621). This Act entered into force on 1 Jan. 2007.
 
 #### Art. 45*a*[^art_45a-1] Coordination provision <a id="art-45a"></a>
 
 Irrespective of whether the Federal Act of 16 March 2012[^art_45a-2] on the Trade in Protected Animal and Plant Species (FA-CITES) or the amendment of 15 June 2012 to the AniPA comes into force first, Articles 27 paragraph 1, 31 and 32 paragraph 5 AniPA shall be amended as follows on the commencement of the Act that comes into force later or if both come into force at the same time:
 
-...*[^art_45a-3]*
+…[^art_45a-3]
 
 [^art_45a-1]: Inserted by No I of the FA of 15 June 2012, in force since 1 Jan. 2013 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 [^art_45a-2]: [BBl **2012** 3465](https://fedlex.data.admin.ch/eli/fga/2012/458)

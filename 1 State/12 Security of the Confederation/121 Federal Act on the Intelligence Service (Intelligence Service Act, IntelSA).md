@@ -3,8 +3,8 @@ sr: "121"
 title: "Federal Act of 25 September 2015 on the Intelligence Service (Intelligence Service Act, IntelSA)"
 short: "IntelSA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20210701/en"
-version_date: "2021-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20230901/en"
+version_date: "2023-09-01"
 type: "Federal act"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Intelligence Service Act, IntelSA)
 
-of 25 September 2015 (Status as of 1 July 2021)
+of 25 September 2015 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -192,8 +192,10 @@ Public sources of information are in particular:
 
 - a. publicly accessible media;
 - b. publicly accessible registers of federal and cantonal authorities;
-- c. data collections made publicly accessible by private individuals;
+- c.[^art_13-1] personal data made publicly accessible by private individuals;
 - d. statements made in public.
+
+[^art_13-1]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 14 Observation of public in generally accessible locations <a id="art-14"></a>
 
@@ -606,13 +608,15 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 
 #### Art. 44 Principles <a id="art-44"></a>
 
-<sup>1</sup> The FIS and the cantonal executive authorities may process personal data, including sensitive personal data and personality profiles.
+<sup>1</sup> The FIS and the cantonal executive authorities are authorised to process personal data, including personal data that permits an assessment of the level of risk that a person poses, irrespective of whether the data are sensitive personal data or not.[^art_44-1]
 
 <sup>2</sup> The FIS may also process information that proves to be disinformation or false information if this is necessary in order to assess the situation or a source. It shall mark the relevant data as incorrect.
 
 <sup>3</sup> It may transfer the same data to several information systems. The specifications for the information system concerned apply.
 
 <sup>4</sup> It may record data within an information system through a network and evaluate it automatically.
+
+[^art_44-1]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 45 Quality assurance <a id="art-45"></a>
 
@@ -634,11 +638,13 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 
 #### Art. 46 Data processing in the cantons <a id="art-46"></a>
 
-<sup>1</sup> The cantonal executive authorities shall not maintain any data collections of their own in application of this Act.
+<sup>1</sup> The cantonal executive authorities shall not maintain any databases of their own in application of this Act.[^art_46-1]
 
 <sup>2</sup> If the cantons process data on their own initiative, they shall ensure that the cantonal data makes no reference to the existence or content of federal data.
 
 <sup>3</sup> The cantonal executive authorities may pass on situation assessments and data that they receive from the FIS if this is necessary in order to assess measures to safeguard security or to avert a significant danger. The Federal Council shall regulate the agencies and the extent to which assessments and data may be passed on.
+
+[^art_46-1]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Section 2 Intelligence Information Systems
 
@@ -825,7 +831,7 @@ The FIS shall ensure before disclosing any personal data or products that the pe
 
 <sup>1</sup> The FIS may disclose personal data or lists of personal data to foreign countries. It shall verify before any disclosure whether the legal requirements for disclosure are met.
 
-<sup>2</sup> If the legislation of the receiving state does not guarantee appropriate data protection, the personal data may be disclosed to this state in derogation from Article 6 paragraph 2 of the Federal Act of 19 June 1992[^art_61-1] on Data Protection (FADP) only if Switzerland maintains diplomatic relations with that state and one of the following requirements is met:
+<sup>2</sup> If the legislation of the receiving state does not guarantee appropriate data protection, the personal data may be disclosed to this state in derogation from Article 16 paragraph 1 of the Data Protection Act of 25 September 2020[^art_61-1] on (FADP) only if Switzerland maintains diplomatic relations with that state and one of the following requirements is met:[^art_61-2]
 
 - a. Switzerland is required by law or by an international agreement to disclose the personal data to the state.
 - b. Disclosure is required to safeguard an overriding public security interest in Switzerland or in the receiving state such as preventing a serious criminal offence which is also a serious offence in Switzerland or bringing its perpetrators to justice.
@@ -837,12 +843,13 @@ The FIS shall ensure before disclosing any personal data or products that the pe
 
 <sup>4</sup> It may disclose personal data online to foreign security agencies whose states guarantee an appropriate standard of data protection and with which Switzerland has concluded an agreement in accordance with Article 70 paragraph 3.
 
-<sup>5</sup> Personal data may not be disclosed to a foreign security agency if the person concerned will be exposed to the risk of being punished twice or of serious harm to his or her life, limb or freedom in terms of the Convention of 4 November 1950[^art_61-2] on the Protection of Human Rights and Fundamental Freedoms or other international agreements that Switzerland has ratified.
+<sup>5</sup> Personal data may not be disclosed to a foreign security agency if the person concerned will be exposed to the risk of being punished twice or of serious harm to his or her life, limb or freedom in terms of the Convention of 4 November 1950[^art_61-3] on the Protection of Human Rights and Fundamental Freedoms or other international agreements that Switzerland has ratified.
 
 <sup>6</sup> If the personal data is required in legal proceedings, the relevant provisions on mutual assistance apply.
 
 [^art_61-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_61-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_61-2]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_61-3]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 #### Art. 62 Disclosure of personal data to third parties <a id="art-62"></a>
 
@@ -877,27 +884,31 @@ The disclosure of personal data to third parties is only permitted if:
 
 <sup>1</sup> The FDPIC shall conduct an examination in accordance with Article 63 paragraph 3 if so requested by the applicant.
 
-<sup>2</sup> It shall notify the applicant either that no data relating to the applicant has been unlawfully processed or that it has identified errors relating to the deferral of the provision of information and has made a recommendation as defined in Article 27 FADP[^art_64-1] to the FIS in respect of their rectification.
+<sup>2</sup> It shall notify the applicant either that no data relating to the applicant has been unlawfully processed or that it has identified errors relating to the deferral of the provision of information and has opened an investigation under Article 49 FADP[^art_64-1].[^art_64-2]
 
-<sup>3</sup> It shall notify the applicant that he or she may request the Federal Administrative Court to review this notification or the implementation of the recommendation.
+<sup>3</sup> …[^art_64-3]
 
-<sup>4</sup> Article 27 paragraphs 4–6 FADP applies by analogy to the recommendation in accordance with paragraph 2.
+<sup>4</sup> If it identifies errors while processing the data or when deferring the provision of information, it shall order the FIS to rectify the same.[^art_64-4]
 
-<sup>5</sup> If the applicant credibly shows that a deferral of the provision of information will cause him or her considerable harm that cannot be rectified, the FDPIC may recommend that the FIS issue information immediately by way of exception provided this will not pose a risk to internal or external security.
+<sup>5</sup> If the applicant credibly shows that a deferral of the provision of information will cause him or her considerable harm that cannot be rectified, the FDPIC may order the FIS to issue information immediately by way of exception provided this will not pose a risk to internal or external security.[^art_64-5]
 
 [^art_64-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_64-2]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_64-3]: Repealed by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, with effect from 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_64-4]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_64-5]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
-#### Art. 65 Review by the Federal Administrative Court <a id="art-65"></a>
+#### Art. 65[^art_65-1] <a id="art-65"></a>
 
-<sup>1</sup> At the request of the applicant, the Federal Administrative Court shall conduct a review in accordance with Article 64 paragraph 3 and notify the applicant thereafter that it has done so.
-
-<sup>2</sup> If there have been errors in relation to data processing or the deferral of the provision of information, the Federal Administrative Court shall issue a ruling on their rectification to the FIS. The foregoing also applies if the FDPIC’s recommendation is not followed. The FIS may appeal against this ruling to the Federal Supreme Court.
+[^art_65-1]: Repealed by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, with effect from 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 66 Form of notification and exclusion of appeals <a id="art-66"></a>
 
-<sup>1</sup> The notifications in accordance with Articles 63 paragraph 3, 64 paragraph 2 and 65 paragraph 1 shall always be worded in the same way and do not contain a statement of reasons.
+<sup>1</sup> The notifications in accordance with Articles 63 paragraph 3 and 64 paragraph 2 shall always be worded in the same way and do not contain a statement of reasons.[^art_66-1]
 
 <sup>2</sup> The persons concerned may not contest the notifications.
+
+[^art_66-1]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 67 Exception from the principle of freedom of information <a id="art-67"></a>
 
@@ -1052,11 +1063,13 @@ The FIS shall ensure by means of suitable quality assurance and control measures
 
 <sup>4</sup> It has access to all relevant information and documents and access to all the premises of the subjects of supervision. It may request copies of documents. Within the scope of its supervision activities, it may request information from and may inspect files held by other federal and cantonal agencies, provided this information is related to the cooperation between these agencies and the subjects of supervision.
 
-<sup>5</sup> In order to carry out its supervision activities, it may have access to all the information systems and data collections of the subjects of supervision; it may also have access to sensitive personal data. It may only store the data thereby obtained until the audit is completed. The proprietors of the data collection concerned must keep a record of access to the various data collections.
+<sup>5</sup> In order to carry out its supervision activities, it may have access to all the information systems and databases of the subjects of supervision; it may also have access to sensitive personal data. It may only store the data thereby obtained until the audit is completed. The controllers concerned must keep a record of access to the various information systems and databases.[^art_78-1]
 
 <sup>6</sup> The independent supervisory authority shall provide the DDPS with a written report on the results of its audit. It may issue recommendations.
 
 <sup>7</sup> The DDPS shall ensure that the recommendations are implemented. If the DDPS rejects a recommendation, it shall submit the same to the Federal Council for a decision.
+
+[^art_78-1]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 79 Independent control authority for radio and cable communications intelligence <a id="art-79"></a>
 
