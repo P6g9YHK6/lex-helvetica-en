@@ -3,8 +3,8 @@ sr: "291"
 title: "Federal Act on Private International Law (PILA)"
 short: "PILA"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20220701/en"
-version_date: "2022-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20230901/en"
+version_date: "2023-09-01"
 type: "Federal act"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (PILA)
 
-of 18 December 1987 (Status as of 1 July 2022)
+of 18 December 1987 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -769,7 +769,7 @@ Divorce and separation are governed by Swiss law.
 
 [^art_65-1]: Amended by Annex No 2 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 ([AS **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [BBl **2019** 8595](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1273](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
-## Chapter 3*a***[^chapter_3a_registered_partnership-1]** Registered Partnership**[^chapter_3a_registered_partnership-2]**
+## Chapter 3*a*[^chapter_3a_registered_partnership-1] Registered Partnership[^chapter_3a_registered_partnership-2]
 
 [^chapter_3a_registered_partnership-1]: Inserted by Annex No 17 of the Same-Sex Partnerships Act of 18 June 2004, in force since 1 Jan. 2007 ([AS **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [BBl **2003** 1288](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 [^chapter_3a_registered_partnership-2]: Amended by No I 5 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 ([AS **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [BBl **2011** 2185](https://fedlex.data.admin.ch/eli/fga/2011/292)).
@@ -969,7 +969,7 @@ The Swiss courts referred to in Articles 79 and 80 also have jurisdiction to hea
 
 <sup>2</sup> The provisions of this Act relating to the name (Art. 39), the protection of minors (Art. 85) and succession (Art. 96) are reserved.
 
-## Chapter 5 Guardianship, Protection of Adults and Other Protective Measures**[^chapter_5_guardianship_protection_of_adu-1]**
+## Chapter 5 Guardianship, Protection of Adults and Other Protective Measures[^chapter_5_guardianship_protection_of_adu-1]
 
 [^chapter_5_guardianship_protection_of_adu-1]: Amended by Annex No 13 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
@@ -1213,7 +1213,7 @@ The provisions in other acts relating to rights *in rem* in ships, aircraft or o
 
 [^art_108-1]: Repealed by Art. 2 of the FD of 3 Oct. 2008 on the Approval and Implementation of the Convention on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary, with effect from 1 Jan. 2010 ([AS **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [BBl **2006** 9315](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
-## Chapter 7*a***[^chapter_7a_intermediated_securities-1]** Intermediated securities
+## Chapter 7*a*[^chapter_7a_intermediated_securities-1] Intermediated securities
 
 [^chapter_7a_intermediated_securities-1]: Inserted by Art. 2 of the FD of 3 Oct. 2008 on the Approval and Implementation of the Convention on the Law Applicable to Certain Rights in Respect of Securities held with an Intermediary, in force since 1 Jan. 2010 ([AS **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [BBl **2006** 9315](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
@@ -1502,18 +1502,19 @@ The Swiss courts at the domicile or, in the absence of a domicile, at the habitu
 
 <sup>2</sup> If the Swiss courts have jurisdiction under this Convention, the action shall be brought in the canton in whose territory the incident occurred, or, where the place of the incident lies outside the sovereign territory of the contracting parties or cannot be determined with certainty, in the canton in whose territory the nuclear installation of the operator liable is located. If several courts have jurisdiction in accordance with these rules, the action shall be brought in the canton that in accordance with Article 13 paragraph (f) number (ii) of the Convention is most closely related to the incident and is the most affected by its effects.
 
-<sup>3</sup> The rules on jurisdiction in paragraph 2 also apply by analogy to actions arising from nuclear incidents to which the Convention does not apply. If in the case of such an action, neither the place of the incident nor that of the nuclear installation lies in Switzerland, the action may also be filed in the canton in whose territory the alleged damage occurred. If damage occurred in two or more cantons, the canton that is most affected by the incident shall have jurisdiction.
+<sup>3</sup> The rules on jurisdiction in paragraph 2 also apply by analogy to actions arising from nuclear incidents to which the Convention does not apply. If in the case of such an action, neither the place of the incident nor that of the nuclear installation lies in Switzerland, the action may also be filed in the canton in whose territory the alleged damage occurred. If damage occurred in two or more cantons, the canton that is most affected by the incident shall have jurisdiction.[^art_130-3]
 
 [^art_130-1]: Amended by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022, published 27 Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 [^art_130-2]: [SR **0.732.44**](https://fedlex.data.admin.ch/eli/cc/2022/44)
+[^art_130-3]: Amended by Annex 2 No 1 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
-###### b. Right of access in connection with databases
+###### b. Right to information or access in connection with personal data
 
 ###### Art. 130*a*[^art_130a-1] <a id="art-130a"></a>
 
-Actions to enforce the right of access directed against the controller of a database may be brought before the courts mentioned in Article 129 or before the Swiss courts at the place where the database is managed or used.
+Actions to enforce the right to information or access in connection with the processing of personal data may be brought before the courts mentioned in Article 129.
 
-[^art_130a-1]: Inserted by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022, published 27 Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
+[^art_130a-1]: Inserted by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)). Amended by Annex 2 No 1 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### 3. Direct action against an insurer
 
@@ -1733,7 +1734,7 @@ Where a creditor is entitled to assert their claim against two or more debtors, 
 [^art_149-1]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 [^art_149-2]: Amended by Annex No II 3 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022, published 27 Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 
-## Chapter 9*a***[^chapter_9a_trusts-1]** Trusts
+## Chapter 9*a*[^chapter_9a_trusts-1] Trusts
 
 [^chapter_9a_trusts-1]: Inserted by Art. 2 of the FD of 20 Dec. 2006 on the Approval and Implementation of the Hague Convention on the Law Applicable to Trusts and on their Recognition, in force since 1 July 2007 ([AS **2007** 2849](https://fedlex.data.admin.ch/eli/oc/2007/374); [BBl **2006** 551](https://fedlex.data.admin.ch/eli/fga/2006/54)).
 
