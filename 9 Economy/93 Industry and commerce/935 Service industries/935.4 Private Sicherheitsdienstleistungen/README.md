@@ -9,4 +9,4 @@
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [935.41](935.41%20Federal%20Act%20on%20Private%20Security%20Services%20provided%20Abroad%20%28PSSA%29.md) | Federal Act of 27 September 2013 on Private Security Services provided Abroad (PSSA) | PSSA | 2015-09-01 | 2021-12-01 ([AS 2021 650](https://fedlex.data.admin.ch/eli/oc/2021/650)) |
-| [935.411](935.411%20Ordinance%20on%20Private%20Security%20Services%20provided%20Abroad%20%28OPSA%29.md) | Ordinance of 24 June 2015 on Private Security Services provided Abroad (OPSA) | OPSA | 2015-09-01 | 2021-01-01 ([AS 2020 5323](https://fedlex.data.admin.ch/eli/oc/2020/921)) |
+| [935.411](935.411%20Ordinance%20on%20Private%20Security%20Services%20provided%20Abroad%20%28OPSA%29.md) | Ordinance of 24 June 2015 on Private Security Services provided Abroad (OPSA) | OPSA | 2015-09-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |

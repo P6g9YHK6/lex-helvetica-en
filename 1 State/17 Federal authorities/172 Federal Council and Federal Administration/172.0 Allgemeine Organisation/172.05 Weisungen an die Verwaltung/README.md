@@ -9,4 +9,4 @@
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [172.056.1](172.056.1%20Federal%20Act%20on%20Public%20Procurement%20%28PPA%29.md) | Federal Act of 21 June 2019 on Public Procurement (PPA) | PPA | 2021-01-01 | 2022-01-01 ([AS 2021 899](https://fedlex.data.admin.ch/eli/oc/2021/899)) |
-| [172.056.11](172.056.11%20Ordinance%20on%20Public%20Procurement%20%28PPO%29.md) | Ordinance of 12 February 2020 on Public Procurement (PPO) | PPO | 2021-01-01 | 2023-01-23 ([AS 2022 698](https://fedlex.data.admin.ch/eli/oc/2022/698)) |
+| [172.056.11](172.056.11%20Ordinance%20on%20Public%20Procurement%20%28PPO%29.md) | Ordinance of 12 February 2020 on Public Procurement (PPO) | PPO | 2021-01-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
