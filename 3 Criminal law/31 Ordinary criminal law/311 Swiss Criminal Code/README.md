@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [311.0](311.0%20Swiss%20Criminal%20Code%20%28SCC%29.md) | Swiss Criminal Code of 21 December 1937 | SCC | 1942-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [311.0](311.0%20Swiss%20Criminal%20Code%20%28SCC%29.md) | Swiss Criminal Code of 21 December 1937 | SCC | 1942-01-01 | 2023-12-06 ([AS 2023 739](https://fedlex.data.admin.ch/eli/oc/2023/739)) |
