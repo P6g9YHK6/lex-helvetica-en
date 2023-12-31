@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [632.10](632.10%20Customs%20Tariff%20Act%20%28CTA%29.md) | Customs Tariff Act of 9 October 1986 (CTA) | CTA | 1988-01-01 | 2022-01-01 ([AS 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
+| [632.10](632.10%20Customs%20Tariff%20Act%20%28CTA%29.md) | Customs Tariff Act of 9 October 1986 (CTA) | CTA | 1988-01-01 | 2024-01-01 ([AS 2022 119](https://fedlex.data.admin.ch/eli/oc/2022/119)) |
