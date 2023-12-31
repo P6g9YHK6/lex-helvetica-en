@@ -3,8 +3,8 @@ sr: "121"
 title: "Federal Act of 25 September 2015 on the Intelligence Service (Intelligence Service Act, IntelSA)"
 short: "IntelSA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20230901/en"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20240101/en"
+version_date: "2024-01-01"
 type: "Federal act"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Intelligence Service Act, IntelSA)
 
-of 25 September 2015 (Status as of 1 September 2023)
+of 25 September 2015 (Status as of 1 January 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -25,7 +25,7 @@ on the basis of Articles 54 paragraph 1, 123 paragraph 1 and 173 paragraph 2 of 
 
 decrees:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^preamble-3]: [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)
 
@@ -41,7 +41,7 @@ This Act regulates:
 
 ### Art. 2 Aim <a id="art-2"></a>
 
-This Act serves to protect important national interests; its aim is
+This Act serves to protect important national interests; its aim is:
 
 - a. to contribute towards safeguarding Switzerland’s democratic and constitutional principles and protecting the freedoms of its population;
 - b. to increase the security of the Swiss population and of Swiss citizens abroad;
@@ -97,7 +97,7 @@ This Act applies to the following authorities and persons:
   - 1. terrorism,
   - 2. espionage,
   - 3. the proliferation of nuclear, biological or chemical weapons, including their delivery systems, and all civilian and military goods and technologies required to manufacture such weapons (ABC proliferation) or the illegal trade in radioactive substances, war material and other armaments,
-  - 4. attacks on information, communication, energy, transport and other infrastructures that are essential for the proper functioning of society, the economy and the state (critical infrastructures),
+  - 4.[^art_6-1] attacks on supply systems for energy and drinking water, information, communication and transport infrastructures and other processes, systems and facilities that are essential for the proper functioning of the economy and well-being of the population (critical infrastructures),
   - 5. violent extremism;
 - a.
 - b. to identify, observe and assess events outside Switzerland that are of security-policy significance;
@@ -116,6 +116,8 @@ This Act applies to the following authorities and persons:
 
 <sup>7</sup> It protects its employees, its facilities, its sources and the data that it processes.
 
+[^art_6-1]: Amended by Annex 1 No 2 of the Information Security Act of 18 Dec. 2020, in force since 1 Jan. 2024 ([AS **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [BBl **2017** 2953](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+
 #### Art. 7 Protective and security measures <a id="art-7"></a>
 
 <sup>1</sup> The FIS shall take measures to guarantee the protection, safety and security of its employees, facilities and the data that it processes. To this end it may:
@@ -131,7 +133,7 @@ This Act applies to the following authorities and persons:
 
 <sup>2</sup> The FIS shall operate a secure computer network for its information systems that must in particular be protected against access by unauthorised persons.
 
-[^art_7-1]: [SR **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
+[^art_7-1]: [SR **784.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9171)
 
 #### Art. 8 Weapons <a id="art-8"></a>
 
@@ -219,7 +221,7 @@ Public sources of information are in particular:
 
 <sup>5</sup> The measures mentioned in paragraphs 3 and 4 are limited to the period of actual danger. By way of exception, a time limit may be dispensed with or a temporary measure may be changed into a permanent measure if the risks to the persons concerned are particularly serious and it must be expected that they will continue to apply.
 
-[^art_15-1]: [SR **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^art_15-1]: [SR **831.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10002)
 
 #### Art. 16 Alerts on persons and property <a id="art-16"></a>
 
@@ -234,8 +236,8 @@ Public sources of information are in particular:
 
 <sup>3</sup> The alert may not be issued in order to monitor the vehicle of a third party that belongs to any of the professions mentioned in Articles 171–173 of the Criminal Procedure Code (CrimPC)[^art_16-2].
 
-[^art_16-1]: [SR **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
-[^art_16-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_16-1]: [SR **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
+[^art_16-2]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
 
 ### Section 2 Cover Stories and Alias Identities
 
@@ -273,7 +275,7 @@ Public sources of information are in particular:
 
 <sup>5</sup> The FIS shall take the required measures to protect the person’s true identity from being revealed.
 
-### Section 3 Duties to provide Information and to report
+### Section 3 Duties to provide Information and to Report
 
 #### Art. 19 Obligation to provide information in the case of a specific threat <a id="art-19"></a>
 
@@ -293,9 +295,9 @@ Public sources of information are in particular:
 
 <sup>5</sup> The Federal Council shall specify in an ordinance the organisations that are required to provide information; these include in particular public and private organisations that do not form part of the Federal Administration but which issue legislation or first-instance rulings as defined in Article 5 of the Administrative Procedure Act of 20 December 1968[^art_19-3] or which fulfil executive tasks that have been delegated to them by the Confederation; the cantons are not regarded as such organisations.
 
-[^art_19-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_19-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_19-3]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
+[^art_19-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_19-2]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_19-3]: [SR **172.021**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5059)
 
 #### Art. 20 Special obligation to provide information and report <a id="art-20"></a>
 
@@ -318,7 +320,7 @@ Public sources of information are in particular:
 
 <sup>4</sup> The Federal Council shall specify in an unpublished list which activities and intelligence must be reported to the FIS without a request being required. It shall specify the extent of the obligation to report and the procedure for providing information.
 
-[^art_20-1]: [SR **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
+[^art_20-1]: [SR **955.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11599)
 [^art_20-2]: The correction of the FA Drafting Committee of 12 March 2020, published 24 March 2020, relates to the French text only ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 21 Professional confidentiality <a id="art-21"></a>
@@ -331,7 +333,7 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 
 <sup>2</sup> In the case of differences of opinion between the FIS and an organisation, officer or authority that does not form part of the Federal Administration with regard to an obligation to provide information in accordance with Article 19 or 20, the Federal Administrative Court shall decide in accordance with Article 36*a* of the Administrative Court Act of 17 June 2005[^art_22-1].
 
-[^art_22-1]: [SR **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352)
+[^art_22-1]: [SR **173.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5621)
 
 #### Art. 23 Reports and information from third parties <a id="art-23"></a>
 
@@ -356,10 +358,10 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 - a. from a natural person or legal entity that carries out transport operations for commercial gain or provides or arranges means of transport: information about a service that it has provided;
 - b. from private operators of security infrastructures, in particular image transmission and image recording devices: the handover of recordings, including recordings of events in public locations.
 
-<sup>2</sup> The FIS may also obtain information in accordance with Article 15 of the Federal Act of 18 March 2016[^art_25-1] on the Surveillance of Postal and Telecommunications Traffic (SPTA).[^art_25-2]
+<sup>2</sup> The FIS may also obtain information in accordance with Article 15 of the Federal Act of 18 March 2016[^art_25-1] on Post and Telecommunications Surveillance (FAPTS).[^art_25-2]
 
-[^art_25-1]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
-[^art_25-2]: Amended by Art. 46 No 2 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
+[^art_25-1]: [SR **780.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9117)
+[^art_25-2]: Amended by Art. 46 No 2 of the FA of 18 March 2016 on Post and Telecommunications Surveillance, in force since 1 March 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 ### Section 4 Information Gathering Measures requiring Authorisation
 
@@ -367,7 +369,7 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 
 <sup>1</sup> The following information gathering measures require authorisation:
 
-- a.[^art_26-1] surveillance of post and telecommunications and requests for marginal data relating to post and telecommunications in accordance with the SPTA[^art_26-2];
+- a.[^art_26-1] post and telecommunications surveillance and requests for marginal data relating to post and telecommunications in accordance with the FAPTS[^art_26-2];
 - a<sup>bis</sup>.[^art_26-3] the use of special technical devices to monitor telecommunications, to record transmissions or to identify a person or object or to ascertain their location if monitoring in accordance with letter a has been unsuccessful, would be without prospect of success or would be unreasonably difficult and the licences under telecommunications law for the special technical devices have been obtained;
 - b. the use of localisation devices to establish the location and the movements of persons or objects;
 - c. the use of monitoring devices in order to listen to and record words spoken in non-public places or to observe and record events at non-public or not generally accessible locations;
@@ -379,9 +381,9 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 
 <sup>2</sup> The measures shall be carried out covertly; the person concerned is not made aware thereof.
 
-[^art_26-1]: Amended by Art. 46 No 2 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
-[^art_26-2]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
-[^art_26-3]: Inserted by Art. 46 No 2 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
+[^art_26-1]: Amended by Art. 46 No 2 of the FA of 18 March 2016 on Post and Telecommunications Surveillance, in force since 1 March 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
+[^art_26-2]: [SR **780.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9117)
+[^art_26-3]: Inserted by Art. 46 No 2 of the FA of 18 March 2016 on Post and Telecommunications Surveillance, in force since 1 March 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 #### Art. 27 Principle <a id="art-27"></a>
 
@@ -401,7 +403,7 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 
 <sup>2</sup> The measure may not be ordered if the third party belongs to one of the professional groups mentioned in Articles 171–173 CrimPC[^art_28-1].
 
-[^art_28-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_28-1]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
 
 #### Art. 29 Authorisation procedure <a id="art-29"></a>
 
@@ -416,7 +418,7 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 
 <sup>2</sup> The president of the competent division of the Federal Administrative Court shall issue as a single judge a decision with a brief statement of reasons within five working days of receipt of the application; he or she may delegate this task to another judge.
 
-<sup>3</sup> The president of the competent division of the Federal Administrative Court shall not authorise a requested information gathering measure if that measure has already been authorised in connection with criminal proceedings against the persons concerned in accordance with paragraph 1 letter b and the criminal investigation is connection with a specific threat that the FIS information gathering measure is intended to clarify. The competent courts responsible for compulsory measures or the Post and Telecommunications Surveillance Bureau shall provide the Federal Administrative Court with the required information.
+<sup>3</sup> The president of the competent division of the Federal Administrative Court shall not authorise a requested information gathering measure if that measure has already been authorised in connection with criminal proceedings against the persons concerned in accordance with paragraph 1 letter b and the criminal investigation is connection with a specific threat that the FIS information gathering measure is intended to clarify. The competent courts responsible for compulsory measures or the Post and Telecommunications Surveillance Service shall provide the Federal Administrative Court with the required information.
 
 <sup>4</sup> The president of the competent division of the Federal Administrative Court may require a hearing of representatives of the FIS as part of the decision-making process.
 
@@ -514,7 +516,7 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 
 <sup>7</sup> The FIS shall ensure the protection of its employees deployed abroad.
 
-[^art_36-1]: [SR **833.1**](https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043)
+[^art_36-1]: [SR **833.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10252)
 
 #### Art. 37 Intrusion into computer systems and computer networks <a id="art-37"></a>
 
@@ -721,7 +723,10 @@ The FIS shall allocate incoming data as follows:
 - a. FIS employees have access to the data in paragraph 3 letters a and b, provided they have the task of ensuring the early recognition and prevention of threats to Switzerland and its population;
 - b. employees of the cantonal executive authorities in order to carry out their tasks in terms of this Act and to process and pass on their data from preliminary investigations and their reports to the FIS and to other cantonal executive authorities; only employees of the cantonal executive authority that carried out the preliminary investigations and the employees of the FIS quality assurance service have access to data in accordance with paragraph 3 letter c;
 - c. employees of the Federal Office of Police have access to the data in accordance with paragraph 3 letter a in order to conduct security-related, criminal investigation and administrative-policing tasks and to assess allegations of money laundering and terrorism financing contained in reports from Swiss financial institutions;
-- d. the employees of the DDPS Information Security and Facility Protection Unit have access to the data in accordance with paragraph 3 letter a in order to carry out personnel security screening procedures.
+- d.[^art_51-1] the employees of the specialist units in accordance with Article 31 paragraph 2 of the Information Security Act of 18 December 2020[^art_51-2] responsible for carrying out personnel security screening procedures have access to the data in accordance with paragraph 3 letter a in order to carry out personnel security screening procedures and assess trustworthiness and potential for violence.
+
+[^art_51-1]: Amended by Annex 1 No 2 of the Information Security Act of 18 Dec. 2020, in force since 1 Jan. 2024 ([AS **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [BBl **2017** 2953](https://fedlex.data.admin.ch/eli/fga/2017/647)).
+[^art_51-2]: [SR **128**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40013)
 
 #### Art. 52 GEVER FIS <a id="art-52"></a>
 
@@ -805,8 +810,8 @@ The FIS shall allocate incoming data as follows:
 - c. the retention period for the data and the procedure for destroying data;
 - d. data security.
 
-[^art_58-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_58-2]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_58-1]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+[^art_58-2]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
 
 ### Section 4 Special Provisions on Data Protection
 
@@ -824,8 +829,8 @@ The FIS shall ensure before disclosing any personal data or products that the pe
 
 <sup>4</sup> The FIS shall advise the prosecution authorities of the origin of the data. The subsequent procedure is governed by the CrimPC[^art_60-1] or the Military Criminal Procedure Code of 23 March 1979[^art_60-2].
 
-[^art_60-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_60-2]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
+[^art_60-1]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+[^art_60-2]: [SR **322.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6248)
 
 #### Art. 61 Disclosure of personal data to foreign authorities <a id="art-61"></a>
 
@@ -847,9 +852,9 @@ The FIS shall ensure before disclosing any personal data or products that the pe
 
 <sup>6</sup> If the personal data is required in legal proceedings, the relevant provisions on mutual assistance apply.
 
-[^art_61-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_61-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_61-2]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_61-3]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_61-3]: [SR **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
 
 #### Art. 62 Disclosure of personal data to third parties <a id="art-62"></a>
 
@@ -878,7 +883,7 @@ The disclosure of personal data to third parties is only permitted if:
 
 <sup>5</sup> The FIS shall notify persons in respect of whom no data is being processed of this fact no later than three years after receipt of their request.
 
-[^art_63-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_63-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 #### Art. 64 Examination by the FDPIC <a id="art-64"></a>
 
@@ -892,7 +897,7 @@ The disclosure of personal data to third parties is only permitted if:
 
 <sup>5</sup> If the applicant credibly shows that a deferral of the provision of information will cause him or her considerable harm that cannot be rectified, the FDPIC may order the FIS to issue information immediately by way of exception provided this will not pose a risk to internal or external security.[^art_64-5]
 
-[^art_64-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_64-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_64-2]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_64-3]: Repealed by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, with effect from 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_64-4]: Amended by Annex 1 No II 2 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
@@ -914,7 +919,7 @@ The disclosure of personal data to third parties is only permitted if:
 
 The Freedom of Information Act of 17 December 2004[^art_67-1] does not apply to access to official documents relating to information gathering in terms of this Act.
 
-[^art_67-1]: [SR **152.3**](https://fedlex.data.admin.ch/eli/cc/2006/355)
+[^art_67-1]: [SR **152.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4937)
 
 ### Section 5 Archiving
 
@@ -928,7 +933,7 @@ The Freedom of Information Act of 17 December 2004[^art_67-1] does not apply to 
 
 <sup>4</sup> It shall destroy data and files that the Federal Archives has designated as not worth archiving.
 
-[^art_68-1]: [SR **152.1**](https://fedlex.data.admin.ch/eli/cc/1999/354)
+[^art_68-1]: [SR **152.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4931)
 
 ## Chapter 5 Services
 
@@ -1013,9 +1018,9 @@ The Freedom of Information Act of 17 December 2004[^art_67-1] does not apply to 
 
 [^art_74-1]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_74-2]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
-[^art_74-3]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_74-3]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_74-4]: Inserted by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
-[^art_74-5]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_74-5]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_74-6]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_74-7]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 
@@ -1050,7 +1055,7 @@ The FIS shall ensure by means of suitable quality assurance and control measures
 
 <sup>4</sup> The employment contracts of the head and the staff of the independent supervisory authority are governed by the Federal Personnel Act of 24 March 2000[^art_77-1]. The head is not subject to the assessment system in accordance with Article 4 paragraph 3 of the Federal Personnel Act.[^art_77-2]
 
-[^art_77-1]: [SR **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
+[^art_77-1]: [SR **172.220.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5345)
 [^art_77-2]: The correction of the FA Drafting Committee of 12 March 2020, published 24 March 2020, relates to the French text only ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 78 Tasks, rights to information and recommendations of the supervisory authority <a id="art-78"></a>
@@ -1102,7 +1107,7 @@ The FIS shall ensure by means of suitable quality assurance and control measures
 
 <sup>2</sup> Cantonal parliamentary supervisory bodies may oversee implementation in accordance with Article 85 paragraph 1.
 
-[^art_81-1]: [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)
+[^art_81-1]: [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)
 
 #### Art. 82 Cantonal supervision <a id="art-82"></a>
 
@@ -1118,7 +1123,7 @@ The FIS shall ensure by means of suitable quality assurance and control measures
 
 <sup>6</sup> The Federal Council shall regulate the support given to the cantonal supervisory authority by federal agencies.
 
-[^art_82-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_82-1]: [SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ### Section 3 Legal Remedies
 
@@ -1132,7 +1137,7 @@ The FIS shall ensure by means of suitable quality assurance and control measures
 
 <sup>4</sup> Appeal decisions of the Federal Administrative Court may be appealed to the Federal Supreme Court. The procedure is governed by the Federal Supreme Court Act of 17 June 2005[^art_83-1].
 
-[^art_83-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_83-1]: [SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ## Chapter 7 Final Provisions
 
@@ -1194,4 +1199,4 @@ The legislation below is amended as follows:
 
 …[^repeal_and_amendment_of_other_legislatio-2]
 
-[^repeal_and_amendment_of_other_legislatio-2]: The amendments may be consulted under [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
+[^repeal_and_amendment_of_other_legislatio-2]: The amendments may be consulted under [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)..
