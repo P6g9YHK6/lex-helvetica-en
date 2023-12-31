@@ -2,13 +2,13 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 36](https://img.shields.io/badge/Acts-36-A3261F)
+![Acts: 35](https://img.shields.io/badge/Acts-35-A3261F)
 
 ## Areas
 
 | SR | Area | Acts |
 |---|---|---|
-| [21](21%20Civil%20Code/) | Civil Code | <details><summary>8 acts, show contents</summary>📂 <a href="21%20Civil%20Code/211%20Supplementary%20and%20implementing%20provisions%20to%20the%20Civil%20Code/">211</a> Supplementary and implementing provisions to the Civil Code (7)<br>📄 <a href="21%20Civil%20Code/210%20Swiss%20Civil%20Code%20%28CC%29.md">210</a> Swiss Civil Code of 10 December 1907</details> |
+| [21](21%20Civil%20Code/) | Civil Code | <details><summary>7 acts, show contents</summary>📂 <a href="21%20Civil%20Code/211%20Supplementary%20and%20implementing%20provisions%20to%20the%20Civil%20Code/">211</a> Supplementary and implementing provisions to the Civil Code (6)<br>📄 <a href="21%20Civil%20Code/210%20Swiss%20Civil%20Code%20%28CC%29.md">210</a> Swiss Civil Code of 10 December 1907</details> |
 | [22](22%20Code%20of%20Obligations/) | Code of Obligations | <details><summary>7 acts, show contents</summary>📂 <a href="22%20Code%20of%20Obligations/221%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Obligationenrecht/">221</a> Ergänzungs- und Ausführungserlasse zum Obligationenrecht (6)<br>📄 <a href="22%20Code%20of%20Obligations/220%20Federal%20Act%20on%20the%20Amendment%20of%20the%20Swiss%20Civil%20Code%20%28Part%20Five%20-%20The%20Code%20of%20Obligations%29.md">220</a> Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)</details> |
 | [23](23%20Intellectual%20property%20and%20data%20protection/) | Intellectual property and data protection | <details><summary>15 acts, show contents</summary>📂 <a href="23%20Intellectual%20property%20and%20data%20protection/231%20Copyright/">231</a> Copyright (2)<br>📂 <a href="23%20Intellectual%20property%20and%20data%20protection/232%20Industrial%20property%20rights/">232</a> Industrial property rights (10)<br>📂 <a href="23%20Intellectual%20property%20and%20data%20protection/235%20Data%20protection/">235</a> Data protection (3)</details> |
 | [24](24%20Unfair%20Competition/) | Unfair Competition | <details><summary>1 acts, show contents</summary>📄 <a href="24%20Unfair%20Competition/241%20Federal%20Act%20on%20Unfair%20Competition%20%28Unfair%20Competition%20Act%2C%20UCA%29.md">241</a> Federal Act of 19 December 1986 on Unfair Competition (Unfair Competition Act, UCA)</details> |
