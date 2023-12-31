@@ -8,5 +8,5 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [211.432.2](211.432.2%20Ordinance%20on%20Official%20Cadastral%20Surveying.md) | Ordinance of 18 November 1992 on Official Cadastral Surveying |  | 1993-01-01 | 2023-09-01 ([AS 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
+| [211.432.2](211.432.2%20Ordinance%20on%20Official%20Cadastral%20Surveying.md) | Ordinance of 18 November 1992 on Official Cadastral Surveying |  | 1993-01-01 | 2024-01-01 ([AS 2023 529](https://fedlex.data.admin.ch/eli/oc/2023/529)) |
 | [211.432.21](211.432.21%20DDPS%20Technical%20Ordinance%20on%20Official%20Cadastral%20Surveying%20%28TOCS%29%20%281994%29.md) | DDPS Technical Ordinance of 10 June 1994 on Official Cadastral Surveying (TOCS) | TOCS | 1994-07-01 | 2008-07-01 ([AS 2008 2759](https://fedlex.data.admin.ch/eli/oc/2008/386)) |
