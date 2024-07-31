@@ -9,4 +9,4 @@
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [748.131.3](748.131.3%20Ordinance%20on%20Airport%20Charges.md) | Ordinance of 25 April 2012 on Airport Charges |  | 2012-06-01 | 2019-08-01 ([AS 2019 2067](https://fedlex.data.admin.ch/eli/oc/2019/380)) |
-| [748.941](748.941%20DETEC%20Ordinance%20on%20Special%20Category%20Aircraft%20%28OSCA%29.md) | DETEC Ordinance of 24 November 2022 on Special Category Aircraft (OSCA) | OSCA | 2023-01-01 | 2023-01-01 ([AS 2022 802](https://fedlex.data.admin.ch/eli/oc/2022/802)) |
+| [748.941](748.941%20DETEC%20Ordinance%20on%20Special%20Category%20Aircraft%20%28OSCA%29.md) | DETEC Ordinance of 24 November 2022 on Special Category Aircraft (OSCA) | OSCA | 2023-01-01 | 2024-08-01 ([AS 2024 298](https://fedlex.data.admin.ch/eli/oc/2024/298)) |
