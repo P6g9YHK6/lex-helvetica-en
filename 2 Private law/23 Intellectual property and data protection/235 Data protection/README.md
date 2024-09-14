@@ -9,5 +9,5 @@
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [235.1](235.1%20Federal%20Act%20on%20Data%20Protection%20%28Data%20Protection%20Act%2C%20FADP%29.md) | Federal Act of 25 September 2020 on Data Protection (Data Protection Act, FADP) | FADP | 2023-09-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
-| [235.11](235.11%20Ordinance%20on%20Data%20Protection%20%28Data%20Protection%20Ordinance%2C%20DPO%29.md) | Ordinance of 31 August 2022 on Data Protection (Data Protection Ordinance, DPO) | DPO | 2023-09-01 | 2024-01-01 ([AS 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
+| [235.11](235.11%20Ordinance%20on%20Data%20Protection%20%28Data%20Protection%20Ordinance%2C%20DPO%29.md) | Ordinance of 31 August 2022 on Data Protection (Data Protection Ordinance, DPO) | DPO | 2023-09-01 | 2024-09-15 ([AS 2024 435](https://fedlex.data.admin.ch/eli/oc/2024/435)) |
 | [235.13](235.13%20Ordinance%20on%20Data%20Protection%20Certification%20%28DPCO%29.md) | Ordinance of 31 August 2022 on Data Protection Certification (DPCO) | DPCO | 2023-09-01 | 2023-09-01 ([AS 2022 569](https://fedlex.data.admin.ch/eli/oc/2022/569)) |
