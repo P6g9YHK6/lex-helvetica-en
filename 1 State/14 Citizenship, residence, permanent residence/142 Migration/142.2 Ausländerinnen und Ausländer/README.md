@@ -8,5 +8,5 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [142.20](142.20%20Federal%20Act%20on%20Foreign%20Nationals%20%28FNA%29.md) | Federal Act of 16 December 2005 on Foreign Nationals (FNA) | FNA | 2008-01-01 | 2024-07-01 ([AS 2022 818](https://fedlex.data.admin.ch/eli/oc/2022/818)) |
+| [142.20](142.20%20Federal%20Act%20on%20Foreign%20Nationals%20%28FNA%29.md) | Federal Act of 16 December 2005 on Foreign Nationals (FNA) | FNA | 2008-01-01 | 2025-01-01 ([AS 2024 590](https://fedlex.data.admin.ch/eli/oc/2024/590)) |
 | [142.206](142.206%20Ordinance%20on%20the%20Entry-Exit%20System%20%28EESO%29.md) | Ordinance of 10 November 2021 on the Entry/Exit System (EESO) | EESO | 2022-05-01 | 2024-01-01 ([AS 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
