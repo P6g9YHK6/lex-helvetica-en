@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [291](291%20Federal%20Act%20on%20Private%20International%20Law%20%28PILA%29.md) | Federal Act on Private International Law (PILA) | PILA | 1989-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [291](291%20Federal%20Act%20on%20Private%20International%20Law%20%28PILA%29.md) | Federal Act on Private International Law (PILA) | PILA | 1989-01-01 | 2025-01-01 ([AS 2023 491](https://fedlex.data.admin.ch/eli/oc/2023/491)) |
