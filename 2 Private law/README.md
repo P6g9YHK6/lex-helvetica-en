@@ -2,7 +2,7 @@
 
 [⬆️ Parent folder](../README.md)
 
-![Acts: 35](https://img.shields.io/badge/Acts-35-A3261F)
+![Acts: 36](https://img.shields.io/badge/Acts-36-A3261F)
 
 ## Areas
 
@@ -14,4 +14,5 @@
 | [24](24%20Unfair%20Competition/) | Unfair Competition | <details><summary>1 acts, show contents</summary>📄 <a href="24%20Unfair%20Competition/241%20Federal%20Act%20on%20Unfair%20Competition%20%28Unfair%20Competition%20Act%2C%20UCA%29.md">241</a> Federal Act of 19 December 1986 on Unfair Competition (Unfair Competition Act, UCA)</details> |
 | [25](25%20Cartels/) | Cartels | <details><summary>3 acts, show contents</summary>📄 <a href="25%20Cartels/251%20Federal%20Act%20on%20Cartels%20and%20other%20Restraints%20of%20Competition%20%28Cartel%20Act%2C%20CartA%29.md">251</a> Federal Act of 6 October 1995 on Cartels and other Restraints of Competition (Cartel Act, CartA)<br>📄 <a href="25%20Cartels/251.4%20Ordinance%20on%20the%20Control%20of%20Concentrations%20of%20Undertakings%20%28Merger%20Control%20Ordinance%2C%20MCO%29.md">251.4</a> Ordinance of 17 June 1996 on the Control of Concentrations of Undertakings (Merger Control Ordinance, MCO)<br>📄 <a href="25%20Cartels/251.5%20Ordinance%20on%20Sanctions%20imposed%20for%20Unlawful%20Restraints%E2%80%A6%20%28Cartel%20Act%20Sanctions%20Ordinance%2C%20CASO%29.md">251.5</a> Ordinance of 12 March 2004 on Sanctions imposed for Unlawful Restraints of Competition (Cartel Act Sanctions Ordinance, CASO)</details> |
 | [27](27%20Civil%20procedure/) | Civil procedure | <details><summary>1 acts, show contents</summary>📄 <a href="27%20Civil%20procedure/272%20Swiss%20Civil%20Procedure%20Code%20%28Civil%20Procedure%20Code%2C%20CPC%29.md">272</a> Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC)</details> |
+| [28](28%20Enforcement%20and%20bankruptcy/) | Enforcement and bankruptcy | <details><summary>1 acts, show contents</summary>📂 <a href="28%20Enforcement%20and%20bankruptcy/281%20Ordinary%20procedure%20in%20enforcement%20and%20bankruptcy/">281</a> Ordinary procedure in enforcement and bankruptcy (1)</details> |
 | [29](29%20Private%20International%20Law/) | Private International Law | <details><summary>1 acts, show contents</summary>📄 <a href="29%20Private%20International%20Law/291%20Federal%20Act%20on%20Private%20International%20Law%20%28PILA%29.md">291</a> Federal Act on Private International Law (PILA)</details> |
