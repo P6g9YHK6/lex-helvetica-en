@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [211.223.13](211.223.13%20Federal%20Act%20on%20Compulsory%20Social%20Measures%20and%20Placements%20prior%20to%201981%20%28CSMPA%29.md) | Federal Act of 30 September 2016 on Compulsory Social Measures and Placements prior to 1981 (CSMPA) | CSMPA | 2017-04-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [211.223.13](211.223.13%20Federal%20Act%20on%20Compulsory%20Social%20Measures%20and%20Placements%20prior%20to%201981%20%28CSMPA%29.md) | Federal Act of 30 September 2016 on Compulsory Social Measures and Placements prior to 1981 (CSMPA) | CSMPA | 2017-04-01 | 2025-02-01 ([AS 2025 51](https://fedlex.data.admin.ch/eli/oc/2025/51)) |
