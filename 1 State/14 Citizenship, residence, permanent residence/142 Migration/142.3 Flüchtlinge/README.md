@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [142.31](142.31%20Asylum%20Act%20%28AsylA%29.md) | Asylum Act of 26 June 1998 (AsylA) | AsylA | 1999-10-01 | 2025-01-01 ([AS 2024 590](https://fedlex.data.admin.ch/eli/oc/2024/590)) |
+| [142.31](142.31%20Asylum%20Act%20%28AsylA%29.md) | Asylum Act of 26 June 1998 (AsylA) | AsylA | 1999-10-01 | 2025-04-01 ([AS 2024 189](https://fedlex.data.admin.ch/eli/oc/2024/189)) |
