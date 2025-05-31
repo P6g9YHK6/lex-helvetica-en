@@ -9,4 +9,4 @@
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [784.40](784.40%20Federal%20Act%20on%20Radio%20and%20Television%20%28RTVA%29.md) | Federal Act of 24 March 2006 on Radio and Television (RTVA) | RTVA | 2007-04-01 | 2024-10-01 ([AS 2024 457](https://fedlex.data.admin.ch/eli/oc/2024/457)) |
-| [784.401](784.401%20Ordinance%20on%20Radio%20and%20Television%20%28RTVO%29.md) | Ordinance of 9 March 2007 on Radio and Television (RTVO) | RTVO | 2007-04-01 | 2024-01-01 ([AS 2023 533](https://fedlex.data.admin.ch/eli/oc/2023/533)) |
+| [784.401](784.401%20Ordinance%20on%20Radio%20and%20Television%20%28RTVO%29.md) | Ordinance of 9 March 2007 on Radio and Television (RTVO) | RTVO | 2007-04-01 | 2025-06-01 ([AS 2025 318](https://fedlex.data.admin.ch/eli/oc/2025/318)) |
