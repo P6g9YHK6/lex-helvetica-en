@@ -9,4 +9,4 @@
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
 | [814.20](814.20%20Federal%20Act%20on%20the%20Protection%20of%20Waters%20%28Waters%20Protection%20Act%2C%20WPA%29.md) | Federal Act of 24 January 1991 on the Protection of Waters (Waters Protection Act, WPA) | WPA | 1992-11-01 | 2025-08-01 ([AS 2025 430](https://fedlex.data.admin.ch/eli/oc/2025/430)) |
-| [814.201](814.201%20Waters%20Protection%20Ordinance%20%28WPO%29.md) | Waters Protection Ordinance of 28 October 1998 (WPO) | WPO | 1999-01-01 | 2025-01-01 ([AS 2024 252](https://fedlex.data.admin.ch/eli/oc/2024/252)) |
+| [814.201](814.201%20Waters%20Protection%20Ordinance%20%28WPO%29.md) | Waters Protection Ordinance of 28 October 1998 (WPO) | WPO | 1999-01-01 | 2025-08-01 ([AS 2025 450](https://fedlex.data.admin.ch/eli/oc/2025/450)) |
