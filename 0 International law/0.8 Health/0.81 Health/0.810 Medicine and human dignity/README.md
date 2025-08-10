@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [0.810.3](0.810.3%20Council%20of%20Europe%20Convention%20against%20Trafficking%20in%20Human%20Organs%20%282015%29.md) | Council of Europe Convention of 25 March 2015 against Trafficking in Human Organs |  | 2021-02-01 | 2025-02-13 ([AS 2025 114](https://fedlex.data.admin.ch/eli/oc/2025/114)) |
+| [0.810.3](0.810.3%20Council%20of%20Europe%20Convention%20against%20Trafficking%20in%20Human%20Organs%20%282015%29.md) | Council of Europe Convention of 25 March 2015 against Trafficking in Human Organs |  | 2021-02-01 | 2025-08-11 ([AS 2025 513](https://fedlex.data.admin.ch/eli/oc/2025/513)) |
