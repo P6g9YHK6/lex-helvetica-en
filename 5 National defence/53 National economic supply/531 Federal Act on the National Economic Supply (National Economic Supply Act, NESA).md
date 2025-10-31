@@ -3,21 +3,21 @@ sr: "531"
 title: "Federal Act of 8 October 1982 on the National Economic Supply (National Economic Supply Act, NESA)"
 short: "NESA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230701/en"
-version_date: "2023-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20251101/en"
+version_date: "2025-11-01"
 type: "Federal act"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
 source_format: "xml"
 ---
 
-# Federal Act on National Economic Supply
+# Federal Act on the National Economic Supply
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
 (National Economic Supply Act, NESA)
 
-of 17 June 2016 (Status as of 1 July 2023)
+of 17 June 2016 (Status as of 1 November 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -25,7 +25,7 @@ based on Article 102 of the Federal Constitution[^preamble-1], and having consid
 
 decrees:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: [BBl **2014** 7119](https://fedlex.data.admin.ch/eli/fga/2014/1571)
 
 ## Chapter 1 General Provisions
@@ -38,18 +38,20 @@ This Act regulates the measures designed to guarantee the country’s supply of 
 
 In this Act:
 
-- a. *national economic supply* means supplying the country with essential goods and services;
-- b. *severe shortages* is a supply situation in which there is an extreme risk of immediate, major damage to the economy or considerable disruption to national economic supply;
-- c. *specialist divisions* are organisational units composed of specialists from the private sector and the Confederation, cantons and communes responsible for implementing this Act;
+- a. *the national economic supply* means supplying the country with essential goods and services;
+- b. *severe shortages* is a supply situation in which there is an extreme risk of immediate, major damage to the economy or considerable disruption to the national economic supply;
+- c.[^art_2-1] ...
 - d. *placing on the market* is the release, free of charge or in return for payment, of compulsory stocks.
+
+[^art_2-1]: Repealed by No I of the FA of 20 June 2025, with effect from 1 Nov. 2025 ([AS **2025** 618](https://fedlex.data.admin.ch/eli/oc/2025/618); [BBl **2025** 812](https://fedlex.data.admin.ch/eli/fga/2025/812)).
 
 ### Art. 3 Principles <a id="art-3"></a>
 
-<sup>1</sup> National economic supply is the responsibility of the private sector.
+<sup>1</sup> The national economic supply is the responsibility of the private sector.
 
-<sup>2</sup> If the private sector is unable to guarantee national economic supply in times of severe shortages, the Confederation and, if necessary, the cantons shall take any measures required.
+<sup>2</sup> If the private sector is unable to guarantee the national economic supply in times of severe shortages, the Confederation and, if necessary, the cantons shall take any measures required.
 
-<sup>3</sup> The private sector and the public sector shall cooperate. Before any implementing provisions are issued, it should first be ensured that the private sector is unable to ensure national economic supply through voluntary measures.
+<sup>3</sup> The private sector and the public sector shall cooperate. Before any implementing provisions are issued, it should first be ensured that the private sector is unable to guarantee the national economic supply through voluntary measures.
 
 ### Art. 4 Essential goods and services <a id="art-4"></a>
 
@@ -57,10 +59,10 @@ In this Act:
 
 <sup>2</sup> Essential goods are, in particular:
 
-- a. energy sources, together with all the means of production and processing required therefor;
-- b. foodstuffs, feedstuffs, therapeutic products, seed and plants;
-- c. other indispensable goods that meet day-to-day needs;
-- d. raw materials and auxiliary agents for agriculture, trade and industry.
+- energy sources, together with all the means of production and processing required therefor;
+- foodstuffs, feedstuffs, therapeutic products, seed and plants;
+- other indispensable goods that meet day-to-day needs;
+- raw materials and auxiliary agents for agriculture, trade and industry.
 
 <sup>3</sup> Essential services are, in particular:
 
@@ -78,19 +80,22 @@ In this Act:
 
 #### Art. 5 Mandate <a id="art-5"></a>
 
-<sup>1</sup> The Federal Council shall mandate the specialist divisions to take preparatory measures to ensure that national economic supply can be ensured in the event of imminent or already existing serious shortages.
+<sup>1</sup> The Federal Council shall mandate the organisation responsible for the national economic supply (National Economic Supply) to take preparatory measures to guarantee the national economic supply in the event of imminent or already existing serious shortages.[^art_5-1]
 
-<sup>2</sup> The specialist divisions shall ensure that the preparatory measures do not distort competition.
+<sup>2</sup> The preparatory measures must not distort competition.[^art_5-2]
 
 <sup>3</sup> The Federal Council is responsible for coordination between the departments. The Federal Department of Economic Affairs, Education and Research (EAER) has overall responsibility.
 
-<sup>4</sup> If the voluntary measures taken by the private sector are insufficient, the Federal Council may require companies that are of particular importance to national economic supply to ensure that they are in a position to continue production, processing and delivery, and in particular to have technical and administrative measures in place.
+<sup>4</sup> If the voluntary measures taken by the private sector are insufficient, the Federal Council may require companies that are of particular importance to the national economic supply to ensure that they are in a position to continue production, processing and delivery, and in particular to have technical and administrative measures in place.
 
 <sup>5</sup> The foregoing applies without prejudice to the activities of other public authorities to ensure the supply of essential goods and services.
 
+[^art_5-1]: Amended by No I of the FA of 20 June 2025, in force since 1 Nov. 2025 ([AS **2025** 618](https://fedlex.data.admin.ch/eli/oc/2025/618); [BBl **2025** 812](https://fedlex.data.admin.ch/eli/fga/2025/812)).
+[^art_5-2]: Amended by No I of the FA of 20 June 2025, in force since 1 Nov. 2025 ([AS **2025** 618](https://fedlex.data.admin.ch/eli/oc/2025/618); [BBl **2025** 812](https://fedlex.data.admin.ch/eli/fga/2025/812)).
+
 #### Art. 6 Industry agreements <a id="art-6"></a>
 
-The Federal Council may decree that industry agreements on ensuring national economic supply in times of severe shortages shall be generally binding provided:
+The Federal Council may decree that industry agreements on guaranteeing the national economic supply in times of severe shortages shall be generally binding provided:
 
 - a. a qualified majority of the businesses in the industry concerned has approved them;
 - b. they are in accordance with the federal supply targets;
@@ -140,7 +145,7 @@ The compulsory stocks agreement regulates in particular the following:
 
 <sup>3</sup> The EAER may issue a compulsory purchase order if this is necessary in order to exploit existing capacity or to construct warehouses or storage facilities for compulsory stocks. This shall be done in accordance with the Compulsory Purchase Act of 20 June 1930[^art_11-1].
 
-[^art_11-1]: [SR **711**](https://fedlex.data.admin.ch/eli/cc/47/689_701_723)
+[^art_11-1]: [SR **711**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8369)
 
 #### Art. 12 Compulsory stocks ownership <a id="art-12"></a>
 
@@ -229,7 +234,7 @@ The Confederation shall guarantee bank loans for funding the goods held as compu
 
 <sup>2</sup> Private or public law rights to such compulsory stocks and indemnity rights that are held by third parties in terms of the law or the agreement shall remain ineffective in the event that the Confederation holds a right of separation settlement or of lien. The sole exception to the foregoing is the lien held by the owner of storage depots in respect of claims under Article 485 of the Code of Obligations[^art_23-1].
 
-[^art_23-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_23-1]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 #### Art. 24 Right of separation <a id="art-24"></a>
 
@@ -243,8 +248,8 @@ The Confederation shall guarantee bank loans for funding the goods held as compu
 
 <sup>3</sup> If the Confederation or third-party undertaking, after deduction of all the costs, is not repaid in full by taking ownership of or selling the goods, it shall participate in the bankruptcy proceedings or in the composition agreement. In the case of a stay of bankruptcy or an emergency moratorium on debt enforcement, the Confederation or third-party undertaking shall acquire an interest-bearing claim against the debtor that is not subject to prescription.
 
-[^art_24-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_24-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_24-1]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
+[^art_24-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 #### Art. 25 Lien <a id="art-25"></a>
 
@@ -258,7 +263,7 @@ The Confederation shall guarantee bank loans for funding the goods held as compu
 
 Avoidance claims in accordance with Articles 285–292 of the Federal Act of 11 April 1889[^art_26-1] on Debt Enforcement and Bankruptcy resulting from rulings on goods for which the Confederation or a third party have a right of separation in accordance with Article 24 of this act or a lien in accordance with Article 25 can only be assigned to a creditor once the Confederation or third party has waived the claims.
 
-[^art_26-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_26-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ### Section 5 Transport and Other Services
 
@@ -270,7 +275,7 @@ The Federal Council shall take the measures required to guarantee adequate means
 
 #### Art. 28 Forestry <a id="art-28"></a>
 
-<sup>1</sup> In order to guarantee national economic supply, the Federal Council may order the increased exploitation of the forests.
+<sup>1</sup> In order to guarantee the national economic supply, the Federal Council may order the increased exploitation of the forests.
 
 <sup>2</sup> If a compensation fund is created in order to cover the costs incurred thereby, the Federal Council may provide for forestry enterprises that do not participate in such a fund to be required to make financial contributions, provided the fund:
 
@@ -341,18 +346,18 @@ The Federal Council shall ensure, in particular with planning measures, that suf
 
 ### Art. 35 Support for measures undertaken by private sector and public entities <a id="art-35"></a>
 
-<sup>1</sup> The Confederation may support measures undertaken by private and public entities to secure national economic supply within the bounds of the funds approved therefor, provided the measures:
+<sup>1</sup> The Confederation may support measures undertaken by private and public entities to guarantee the national economic supply within the bounds of the funds approved therefor, provided the measures:
 
-- a. help to considerably strengthen essential supply systems and infrastructure during preparations for a situation severe shortages; or
-- b. contribute significantly to the supply of essential goods and services in the case of imminent or existing severe shortages.
+- help to considerably strengthen essential supply systems and infrastructure during preparations for a situation of severe shortages; or
+- contribute significantly to the supply of essential goods and services in the case of imminent or existing severe shortages.
 
-<sup>2</sup> The Confederation shall determine the measures that may receive support, the amount of funds and guarantees and the conditions under which support is given. In doing so it shall take account of the interests of national economic supply, the cost-effectiveness of each measure and the interests of the entities involved.
+<sup>2</sup> The Confederation shall determine the measures that may receive support, the amount of funds and guarantees and the conditions under which support is given. In doing so it shall take account of the interests of the national economic supply, the cost-effectiveness of each measure and the interests of the entities involved.
 
 ### Art. 36 Guaranties for acquiring means of transport <a id="art-36"></a>
 
 The Federal Council may grant guarantees to Swiss transport and logistics companies to finance means of transport in as far as:
 
-- a. the vehicles are essential for national economic supply;
+- the vehicles are essential for the national economic supply;
 - b. the vehicles are registered or matriculated in Switzerland; and
 - c. the vehicles have not already been acquired with funds provided by the Confederation under other legislation.
 
@@ -364,7 +369,7 @@ The Federal Council may grant guarantees to Swiss transport and logistics compan
 
 <sup>3</sup> The provisions concerning the right of separation and lien over compulsory stocks (Art. 24–26) apply mutatis mutandis.
 
-<sup>4</sup> The FONES can demand additional security if the value of the means of transport and the indemnity rights are insufficient or uncertain to cover the guarantee claim.
+<sup>4</sup> The FONES can demand additional security if the value of the means of transport and the indemnity rights is insufficient or uncertain to cover the guarantee claim.
 
 <sup>5</sup> The Federal Council shall regulate the details of granting guarantees and the technical requirements for the means of transport.
 
@@ -389,7 +394,7 @@ The Federal Council may grant guarantees to Swiss transport and logistics compan
 
 <sup>2</sup> It may provide insurance cover against the risk of war and other risks such as piracy, insurgency and terrorism.
 
-<sup>3</sup> The Federal Council shall regulate the scope and application of insurance and reinsurance cover, and determine the date from which such insurance may come into force and the date on which cover may be granted.
+<sup>3</sup> The Federal Council shall regulate the scope and application of insurance and reinsurance cover and determine the date from which such insurance may come into force and the date on which cover may be granted.
 
 <sup>4</sup> The Confederation shall provide cover in accordance with the principles customary for private insurance and against payment of a premium. It may deviate from this only to the extent that these principles would make the insurance cover which is necessary for the economic provision of the country impossible.
 
@@ -424,7 +429,7 @@ If any of the provisions in this Act, the implementing ordinances, rulings or co
 
 <sup>5</sup> Recovery and forfeiture pursuant to this provision take precedence over the provisions on forfeiture in Articles 70–72 of the Swiss Criminal Code[^art_41-1].
 
-[^art_41-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_41-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ### Art. 42 Ruling on administrative measures <a id="art-42"></a>
 
@@ -484,56 +489,52 @@ The civil courts have jurisdiction in disputes over:
 
 ## Chapter 7 Criminal Provisions
 
-### Art. 49 Violation of national economic supply measures <a id="art-49"></a>
+### Art. 49 Violation of the national economic supply measures <a id="art-49"></a>
 
-<sup>1</sup> Any person who wilfully:
+<sup>1</sup> A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who intentionally:
 
 - a. violates regulations on measures based on Articles 5 paragraph 4, 28 paragraph 1, 29, 31 paragraph 1, 32 paragraph 1 and 33 paragraph 2;
 - b. ignores a ruling based on this Act or related implementing provisions despite being notified of the penalties that may be imposed under this Article;
 - c. breaches a contract entered into on the basis of this Act or related implementing provisions despite being notified of the penalties that may be imposed under this Article
 
-is liable to a custodial sentence not exceeding three years or a monetary penalty.
-
-<sup>2</sup> If the offender acts negligently, the penalty shall be a monetary penalty not exceeding 180 daily penalty units.
+<sup>2</sup> If the offender acts through negligence, the penalty shall be a monetary penalty not exceeding 180 daily penalty units.
 
 ### Art. 50 Violation of the obligation to provide information <a id="art-50"></a>
 
-Any person who is required to provide information under Article 64, a related implementing provision, a ruling or agreement but provides untrue or incomplete information is liable to a custodial sentence not exceeding one year or to a monetary penalty.
+Any person who is required to provide information under Article 64, a related implementing provision, a ruling or agreement but provides untrue or incomplete information shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.
 
 ### Art. 51 Fraud in respect of payments and services <a id="art-51"></a>
 
-In cases of fraud in respect of payment and services, forgery of documents, obtaining a false certificate by fraud, and suppression of documents, Articles 14–16 of the Federal Act on Administrative Criminal Law of 22 March 1974[^art_51-1] apply. The penalty is however a custodial sentence not exceeding five years or a monetary penalty.
+In cases of fraud in respect of payment and services, forgery of documents, obtaining a false certificate by fraud, and suppression of documents, Articles 14–16 of the Federal Act on Administrative Criminal Law of 22 March 1974[^art_51-1] apply. The penalty shall however be a custodial sentence not exceeding five years or a monetary penalty.
 
-[^art_51-1]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_51-1]: [SR **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 ### Art. 52 Handling stolen goods <a id="art-52"></a>
 
-<sup>1</sup> Any person who takes possession of, accepts as a gift or as the subject of a pledge, conceals, or assists in the disposal of goods which he knows or must believe to have been acquired by way of an offence under this Act is liable to a custodial sentence not exceeding five years or to a monetary penalty.
+<sup>1</sup> Any person who takes possession of, accepts as a gift or as the subject of a pledge, conceals, or assists in the disposal of goods which they know or must believe were acquired by way of an offence under this Act shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> The person in receipt of stolen goods is liable to the penalties that may be imposed in respect of the principal offence if they are less severe.
+<sup>2</sup> The person in receipt of stolen goods shall be liable to the penalties that may be imposed in respect of the principal offence if they are less severe.
 
 ### Art. 53[^art_53-1] Assisting offenders <a id="art-53"></a>
 
-<sup>1</sup> Any person who:
+<sup>1</sup> A custodial sentence not exceeding three years or to a monetary penalty shall be imposed on any person who:
 
-- a. in relation to criminal proceedings for an offence under Articles 49–52 assists another in evading prosecution or the execution of a penalty; or
-- b. assists by unlawful means in making the implementation of a measure under this Act or its implementing provisions impossible
+- in relation to criminal proceedings for an offence under Articles 49–52, assists another in evading prosecution or the execution of a penalty; or
+- assists by unlawful means in making the implementation of a measure under this Act or its implementing provisions impossible.
 
-shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
-
-<sup>2</sup> If the offender assists a close relative or another person to whom he or she is so closely related that the offender’s conduct is excusable, no penalty shall be imposed.
+<sup>2</sup> If the offender assists a close relative or another person to whom they are so closely related that the offender’s conduct is excusable, no penalty shall be imposed.
 
 [^art_53-1]: Amended by No I 19 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
 ### Art. 54 Spreading rumours <a id="art-54"></a>
 
-Any person who in times of impending threat or existing severe shortages knowingly spreads false or distorting allegations in relation to measures relating to national economic supply with the intention of obtaining undue advantage for himself or another is liable to a custodial sentence not exceeding three years or to a monetary penalty.
+Any person who in times of impending threat or existing severe shortages knowingly spreads false or distorting allegations in relation to measures relating to the national economic supply with the intention of obtaining undue advantage for themselves or another shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 ### Art. 55 Prosecution <a id="art-55"></a>
 
-<sup>1</sup> The cantons prosecute and judge offences under this Act.
+<sup>1</sup> The cantons shall prosecute and judge offences under this Act.
 
-<sup>2</sup> Offences against the provisions of this Act relating to authorisation requirements for the import of goods (Art. 7 para. 3) and on restricting exports (Art. 31 para. 2 let. i) are prosecuted and judged by the Federal Office for Customs and Border Security (FOCBS).[^art_55-1]
+<sup>2</sup> Offences against the provisions of this Act relating to authorisation requirements for the import of goods (Art. 7 para. 3) and on restricting exports (Art. 31 para. 2 let. i) shall be prosecuted and judged by the Federal Office for Customs and Border Security (FOCBS).[^art_55-1]
 
 <sup>3</sup> If an offence both contravenes paragraph 2 and constitutes an offence prosecuted by the FOCBS, the penalty for the more serious offence applies. The FOCBS may increase the penalty appropriately.[^art_55-2]
 
@@ -550,7 +551,7 @@ The FONES may exercise the rights of a private plaintiff in proceedings and may 
 
 <sup>1</sup> The Federal Council shall issue the implementing provisions and order all necessary measures.
 
-<sup>2</sup> It shall appoint the individual specialist divisions. These may maintain full-time offices.
+<sup>2</sup> …[^art_57-1]
 
 <sup>3</sup> To mitigate severe shortages, it may transfer the authority to release compulsory stocks to the EAER as a precautionary measure.
 
@@ -558,11 +559,43 @@ The FONES may exercise the rights of a private plaintiff in proceedings and may 
 
 <sup>5</sup> It shall ensure that the general public, private sector and public authorities are sufficiently informed about the supply situation and issues recommendations on increasing security of supply.
 
-### Art. 58 Delegate for National Economic Supply <a id="art-58"></a>
+[^art_57-1]: Repealed by No I of the FA of 20 June 2025, with effect from 1 Nov. 2025 ([AS **2025** 618](https://fedlex.data.admin.ch/eli/oc/2025/618); [BBl **2025** 812](https://fedlex.data.admin.ch/eli/fga/2025/812)).
 
-<sup>1</sup> The Federal Council shall appoint a Delegate for National Economic Supply from the private sector.
+### Art. 58[^art_58-1] National Economic Supply system <a id="art-58"></a>
 
-<sup>2</sup> The Delegate heads the FONES and the specialist divisions on a part-time basis.
+<sup>1</sup> The National Economic Supply system comprises the Office of the Delegate, the specialist divisions and the FONES.
+
+<sup>2</sup> The Federal Council may designate further federal offices to fulfil the tasks of the National Economic Supply system.
+
+[^art_58-1]: Amended by No I of the FA of 20 June 2025, in force since 1 Nov. 2025 ([AS **2025** 618](https://fedlex.data.admin.ch/eli/oc/2025/618); [BBl **2025** 812](https://fedlex.data.admin.ch/eli/fga/2025/812)).
+
+### Art. 58*a*[^art_58a-1] Delegate <a id="art-58a"></a>
+
+<sup>1</sup> The Federal Council shall appoint a Delegate for the National Economic Supply. This person must have extensive experience in the private sector.
+
+<sup>2</sup> The Delegate heads the National Economic Supply system.
+
+<sup>3</sup> The Delegate may consult the offices mentioned in Article 58 paragraph 2.
+
+<sup>4</sup> The Delegate and the specialist divisions shall monitor the supply situation and conduct the statistical surveys required to guarantee the national economic supply. The Delegate shall also take account of surveys conducted by other authorities or the private sector.
+
+<sup>5</sup> The Delegate shall ensure that the processing of statistical data does not distort competition.
+
+[^art_58a-1]: Inserted by No I of the FA of 20 June 2025, in force since 1 Nov. 2025 ([AS **2025** 618](https://fedlex.data.admin.ch/eli/oc/2025/618); [BBl **2025** 812](https://fedlex.data.admin.ch/eli/fga/2025/812)).
+
+### Art. 58*b*[^art_58b-1] Specialist divisions <a id="art-58b"></a>
+
+<sup>1</sup> The Federal Council shall appoint the specialist divisions. These may maintain full-time offices.
+
+<sup>2</sup> The specialist divisions shall comprise as a majority experts from the private sector as well as experts from the Federal Administration, the cantons, the cities and the communes. The members of the specialist divisions shall disclose their vested interests.
+
+<sup>3</sup> The specialist divisions shall provide their expertise and professional network to guarantee the national economic supply.
+
+<sup>4</sup> They shall work with the FONES to plan and develop the preparatory measures in accordance with Article 5 paragraph 1.
+
+<sup>5</sup> The Federal Council may delegate tasks to the specialist divisions in the event of measures being taken under Articles 31–33. It may authorise the specialist divisions to issue ordinances.
+
+[^art_58b-1]: Inserted by No I of the FA of 20 June 2025, in force since 1 Nov. 2025 ([AS **2025** 618](https://fedlex.data.admin.ch/eli/oc/2025/618); [BBl **2025** 812](https://fedlex.data.admin.ch/eli/fga/2025/812)).
 
 ### Art. 59 Cantons <a id="art-59"></a>
 
@@ -586,7 +619,7 @@ The FONES may exercise the rights of a private plaintiff in proceedings and may 
 
 ### Art. 61 International cooperation <a id="art-61"></a>
 
-<sup>1</sup> In order to ensure national economic supply, the Federal Council may conclude international agreements on:
+<sup>1</sup> In order to guarantee the national economic supply, the Federal Council may conclude international agreements on:
 
 - a. the exchange of information and cooperation;
 - b. participation in international bodies in the field of economic supply;
@@ -594,11 +627,9 @@ The FONES may exercise the rights of a private plaintiff in proceedings and may 
 
 <sup>2</sup> It may also introduce economic intervention measures to meet international obligations even if there is no existing domestic supply shortage or threat thereof.
 
-### Art. 62 Monitoring of supply situation and statistical surveys <a id="art-62"></a>
+### Art. 62[^art_62-1] <a id="art-62"></a>
 
-<sup>1</sup> The Federal Council shall constantly monitor the supply situation and commission statistical surveys required to guarantee national economic supply.
-
-<sup>2</sup> In this it refers to surveys conducted by other authorities and by the private sector. It ensures that the gathering and processing of statistical data does not distort competition.
+[^art_62-1]: Repealed by No I of the FA of 20 June 2025, with effect from 1 Nov. 2025 ([AS **2025** 618](https://fedlex.data.admin.ch/eli/oc/2025/618); [BBl **2025** 812](https://fedlex.data.admin.ch/eli/fga/2025/812)).
 
 ### Art. 63 Duty of confidentiality <a id="art-63"></a>
 
@@ -612,7 +643,7 @@ Any person involved in the implementation of this Act is required to preserve pr
 
 <sup>3</sup> Irrespective of any duty of confidentiality, the FOCBS shall provide the FONES, the specialist divisions, the private entities managing the guarantee funds and the private-sector organisations with receipts and data, insofar as these are essential for the implementation of the Act.[^art_64-2]
 
-[^art_64-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_64-1]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
 [^art_64-2]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 ([AS **2020** 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)).
 
 ## Chapter 9 Final provisions
@@ -639,7 +670,7 @@ Commencement date: 1 June 2017[^art_66-1]
 
 The Federal Council may declare the following provisions to be temporarily inapplicable:
 
-- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^temporary_non_applicability_of_provision-1];
+- Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^temporary_non_applicability_of_provision-1];
 - 2.[^temporary_non_applicability_of_provision-2] ...
 - 3.[^temporary_non_applicability_of_provision-3] ...
 - 3<sup>bis</sup>*.*[^temporary_non_applicability_of_provision-4] ...
@@ -649,7 +680,7 @@ The Federal Council may declare the following provisions to be temporarily inapp
 - 7.[^temporary_non_applicability_of_provision-8] …
 - 8.[^temporary_non_applicability_of_provision-9] …
 
-[^temporary_non_applicability_of_provision-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^temporary_non_applicability_of_provision-1]: [SR **741.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8613)
 [^temporary_non_applicability_of_provision-2]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
 [^temporary_non_applicability_of_provision-3]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
 [^temporary_non_applicability_of_provision-4]: Inserted by No I of the O of 30 Sept. 2022, in force from 1 Oct. 2022 to 30 April 2023 ([AS **2022** 545](https://fedlex.data.admin.ch/eli/oc/2022/545)).
