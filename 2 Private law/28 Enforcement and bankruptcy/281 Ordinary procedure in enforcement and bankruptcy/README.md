@@ -8,4 +8,4 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [281.1](281.1%20Federal%20Act%20on%20Debt%20Enforcement%20and%20Bankruptcy%20%28DEBA%29.md) | Federal Act of 11 April 1889 on Debt Enforcement and Bankruptcy (DEBA) | DEBA | 1892-01-01 | 2025-01-01 ([AS 2023 491](https://fedlex.data.admin.ch/eli/oc/2023/491)) |
+| [281.1](281.1%20Federal%20Act%20on%20Debt%20Enforcement%20and%20Bankruptcy%20%28DEBA%29.md) | Federal Act of 11 April 1889 on Debt Enforcement and Bankruptcy (DEBA) | DEBA | 1892-01-01 | 2026-01-01 ([AS 2025 522](https://fedlex.data.admin.ch/eli/oc/2025/522)) |
