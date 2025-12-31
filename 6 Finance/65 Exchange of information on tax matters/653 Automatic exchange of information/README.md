@@ -8,5 +8,5 @@
 
 | SR | Title | Abbreviation | In force since | Last change |
 |---|---|---|---|---|
-| [653.1](653.1%20Federal%20Act%20on%20the%20International%20Automatic%20Exchange%20of%20Information%20in%20Tax%20Matters%20%28AEOIA%29.md) | Federal Act of 18 December 2015 on the International Automatic Exchange of Information in Tax Matters (AEOIA) | AEOIA | 2016-05-27 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [653.1](653.1%20Federal%20Act%20on%20the%20International%20Automatic%20Exchange%20of%20Information%20in%20Tax%20Matters%20%28AEOIA%29.md) | Federal Act of 18 December 2015 on the International Automatic Exchange of Information in Tax Matters (AEOIA) | AEOIA | 2016-05-27 | 2026-01-01 ([AS 2026 48](https://fedlex.data.admin.ch/eli/oc/2026/48)) |
 | [653.11](653.11%20Ordinance%20on%20the%20International%20Automatic%20Exchange%20of%20Information%20in%20Tax%20Matters%20%28AEOI%20Ordinance%29.md) | Ordinance of 23 November 2016 on the International Automatic Exchange of Information in Tax Matters (AEOI Ordinance) | AEOI Ordinance | 2017-01-01 | 2026-01-01 ([AS 2025 817](https://fedlex.data.admin.ch/eli/oc/2025/817)) |
