@@ -3,8 +3,8 @@ sr: "291"
 title: "Federal Act on Private International Law (PILA)"
 short: "PILA"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20250101/en"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20260101/en"
+version_date: "2026-01-01"
 type: "Federal act"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (PILA)
 
-of 18 December 1987 (Status as of 1 January 2025)
+of 18 December 1987 (Status as of 1 January 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -159,17 +159,25 @@ Jurisdiction to order interim measures lies with:
 
 #### XIII. Legal assistance
 
-#### 1. Facilitation of requests[^1_facilitation_of_requests-1]
-
-[^1_facilitation_of_requests-1]: Amended by Art. 3 No 3 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
+#### 1. Principle
 
 ##### Art. 11[^art_11-1] <a id="art-11"></a>
 
-Requests for legal assistance between Switzerland and other states are facilitated by the Federal Office of Justice.
+<sup>1</sup> Sovereign acts carried out in Switzerland in connection with foreign civil proceedings, in particular the service of judicial and extrajudicial documents and the taking of evidence, must be carried out by way of legal assistance. Chapters I and II of the Hague Convention of 1 March 1954[^art_11-2] on Civil Procedure apply.
 
-[^art_11-1]: Amended by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+<sup>2</sup> However, a party to proceedings who is in Switzerland may be directly requested to transmit submissions or evidence if the request is made without threat of penalty and is served by way of legal assistance.
 
-#### 2. Applicable law
+<sup>3</sup> Moreover, persons who are in Switzerland may participate in a hearing abroad by telephone or video conference or other electronic means of audio or video transmission, or be questioned in the same way by a person authorised by a foreign authority. Chapter II of the Hague Convention of 18 March 1970[^art_11-3] on the Taking of Evidence Abroad in Civil or Commercial Matters applies by analogy.
+
+<sup>4</sup> Unless federal law provides otherwise, the Federal Office of Justice shall act as intermediary in matters of legal assistance between Switzerland and other states.
+
+[^art_11-1]: Amended by the Annex to the FD of 20 Dec. 2024 on the Use of Electronic Means of Communication in Crossborder Civil Proceedings, in force since 1 Jan. 2026 ([AS **2025** 684](https://fedlex.data.admin.ch/eli/oc/2025/684); [BBl **2024** 792](https://fedlex.data.admin.ch/eli/fga/2024/792)).
+[^art_11-2]: [SR **0.274.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1199)
+[^art_11-3]: [SR **0.274.132**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1201)
+
+#### 2. Execution[^2_execution-1]
+
+[^2_execution-1]: Amended by the Annex to the FD of 20 Dec. 2024 on the Use of Electronic Means of Communication in Crossborder Civil Proceedings, in force since 1 Jan. 2026 ([AS **2025** 684](https://fedlex.data.admin.ch/eli/oc/2025/684); [BBl **2024** 792](https://fedlex.data.admin.ch/eli/fga/2024/792)).
 
 ##### Art. 11*a*[^art_11a-1] <a id="art-11a"></a>
 
@@ -179,10 +187,10 @@ Requests for legal assistance between Switzerland and other states are facilitat
 
 <sup>3</sup> If a form of procedure under Swiss law is not recognised abroad and as a result a right deemed worthy of protection would not be upheld there, the Swiss courts or authorities may issue documents or take a person’s oath pursuant to the form required by the foreign law.
 
-<sup>4</sup> The Hague Convention of 1 March 1954[^art_11a-2] on Civil Procedure applies to requests to and from Switzerland for service and the taking of evidence.
+<sup>4</sup> …[^art_11a-2]
 
 [^art_11a-1]: Inserted by Annex 1 No II 18 of the Civil Procedure Code of 19 Dec. 2008, ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_11a-2]: [SR **0.274.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1199)
+[^art_11a-2]: Repealed by the Annex to the FD of 20 Dec. 2024 on the Use of Electronic Means of Communication in Crossborder Civil Proceedings, with effect from 1 Jan. 2026 ([AS **2025** 684](https://fedlex.data.admin.ch/eli/oc/2025/684); [BBl **2024** 792](https://fedlex.data.admin.ch/eli/fga/2024/792)).
 
 #### 3. Advance of costs and security for party costs
 
@@ -2537,7 +2545,7 @@ Unless the parties have agreed otherwise, the arbitral tribunal may render parti
 
 [^art_189a-1]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
-### IX. Finality, Action to set aside, Review
+### IX. Finality, Action to contest, Review
 
 ### 1. Action to set aside[^1_action_to_set_aside-1]
 
@@ -2547,7 +2555,7 @@ Unless the parties have agreed otherwise, the arbitral tribunal may render parti
 
 <sup>1</sup> The award is final from the time when it is communicated.
 
-<sup>2</sup> An arbitral award may be set aside only:
+<sup>2</sup> An arbitral award may be contested only:
 
 - a. where the sole member of the arbitral tribunal[^art_190-1] was improperly appointed or the arbitral tribunal improperly constituted;
 - b. where the arbitral tribunal wrongly accepted or declined jurisdiction;
@@ -2555,9 +2563,9 @@ Unless the parties have agreed otherwise, the arbitral tribunal may render parti
 - d. where the principle of equal treatment of the parties or their right to be heard in an adversary procedure were violated;
 - e. where the award is incompatible with public policy.
 
-<sup>3</sup> As regards preliminary awards, setting aside proceedings may only be initiated on the grounds of the above paragraphs 2(a) and 2(b); the time-limit runs from the communication of the award.
+<sup>3</sup> Preliminary awards may only be contested on the grounds of the above paragraphs 2 letters a and b; the time-limit for filing the appeal runs from the communication of the award.
 
-<sup>4</sup> The deadline for filing the appeal amounts to 30 days from the award being communicated.[^art_190-2]
+<sup>4</sup> The time-limit for filing the appeal amounts to 30 days from the award being communicated.[^art_190-2]
 
 [^art_190-1]: Term in accordance with No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 [^art_190-2]: Inserted by No 1 of the FA of 19 June 2020, in force since 1 Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
