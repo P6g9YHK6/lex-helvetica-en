@@ -3,8 +3,8 @@ sr: "700"
 title: "Federal Act of 22 June 1979 on Spatial Planning (Spatial Planning Act, SPA)"
 short: "SPA"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260101/en"
-version_date: "2026-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260401/en"
+version_date: "2026-04-01"
 type: "Federal act"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Spatial Planning Act, SPA)[^preface-1]
 
-of 22 June 1979 (Last amended on 1 January 2026)
+of 22 June 1979 (Last amended on 1 April 2026)
 
 [^preface-1]: Amended by No 1 of the FA of 6 Oct. 1995, in force since 1 Jan. 1997 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
@@ -183,9 +183,14 @@ decrees:
 - b. how activities that have a spatial impact are to be coordinated with a view to achieving development targets;
 - c. the proposed schedule and resources for fulfilling tasks.
 
-<sup>2</sup> Projects with significant effects on space and the environment must have a basis in the structure plan.
+<sup>2</sup> Projects with significant effects on space and the environment must have a basis in the structure plan. Specification in the structure plan is not required for projects that do not have a significant impact on space or the environment, in particular projects for the use of renewable energies, even if they involve installations of national interest in accordance with Articles 12 paragraph 2 and 13 paragraph 1 of the Energy Act of 30 September 2016[^art_8-2] (EnA).[^art_8-3]
+
+<sup>3</sup> Projects for the use of renewable energies may be planned and permitted irrespective of whether an area or a stretch of water pursuant to Article 8*b* of this Act and to Article 10 paragraph 1 EnA has been designated.[^art_8-4]
 
 [^art_8-1]: Amended by No I of the FA of 15 June 2012, in force since 1 May 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_8-2]: [SR **730.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8495)
+[^art_8-3]: Second sentence inserted by Annex No 2 of the FA of 26 Sept. 2025, in force since 1 April 2026 ([AS **2026** 99](https://fedlex.data.admin.ch/eli/oc/2026/99); [BBl **2023** 1602](https://fedlex.data.admin.ch/eli/fga/2023/1602)).
+[^art_8-4]: Inserted by Annex No 2 of the FA of 26 Sept. 2025, in force since 1 April 2026 ([AS **2026** 99](https://fedlex.data.admin.ch/eli/oc/2026/99); [BBl **2023** 1602](https://fedlex.data.admin.ch/eli/fga/2023/1602)).
 
 #### Art. 8*a*[^art_8a-1] Structure plan content related to settlements <a id="art-8a"></a>
 
@@ -304,7 +309,7 @@ The structure plan shall designate suitable areas and stretches of water that ma
 
 <sup>5</sup> The Federal Council shall specify the cases in which exemptions from the provisions of the Environmental Protection Act of 7 October 1983[^art_16-3] are permitted outside building zones with regard to ambient levels of odours and noise from agriculture, in order to ensure the priority of agriculture.[^art_16-4]
 
-[^art_16-1]: Amended by No 1 of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
+[^art_16-1]: Amended by No 1 of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 [^art_16-2]: Inserted by No I of the FA of 29 Sept. 2023, in force since 1 Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 [^art_16-3]: [SR **814.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9437)
 [^art_16-4]: Inserted by No I of the FA of 29 Sept. 2023, in force since 1 Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
@@ -323,7 +328,7 @@ The structure plan shall designate suitable areas and stretches of water that ma
 
 <sup>3</sup> Buildings and installations that serve a purpose beyond the internal expansion of an agricultural or horticultural concern may be deemed be in conformity with zone requirements if they are to be constructed in an exempted area within the agricultural zone, as determined by the canton in a planning procedure.
 
-[^art_16a-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
+[^art_16a-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 [^art_16a-2]: Inserted by No I of the FA of 23 March 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)). Amended by No III of the FA of 29 Sept. 2023 on a Secure Energy Supply from Renewable Energy Sources, in force since 1 Jan. 2026 ([AS **2024** 679](https://fedlex.data.admin.ch/eli/oc/2024/679); [**2025** 636](https://fedlex.data.admin.ch/eli/oc/2025/636); [BBl **2021** 1666](https://fedlex.data.admin.ch/eli/fga/2021/1666)).
 [^art_16a-3]: Second sentence inserted by No I of the FA of 29 Sept. 2023, in force since 1 Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 [^art_16a-4]: Amended by No I of the FA of 23 March 2007, in force since 1 Sept. 2000 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
@@ -392,6 +397,14 @@ The structure plan shall designate suitable areas and stretches of water that ma
 [^art_18a-4]: Amended by No I of the FA of 29 Sept. 2023, in force since 1 Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 [^art_18a-5]: Inserted by No III of the FA of 29. Sept. 2023 on a Secure Energy Supply from Renewable Energy Sources, in force since 1 Jan. 2026 ([AS **2024** 679](https://fedlex.data.admin.ch/eli/oc/2024/679); [**2025** 636](https://fedlex.data.admin.ch/eli/oc/2025/636); [BBl **2021** 1666](https://fedlex.data.admin.ch/eli/fga/2021/1666)).
 
+##### Art. 18*b*[^art_18b-1] Hydropower plants <a id="art-18b"></a>
+
+<sup>1</sup> Hydropower plants with an installed capacity of a maximum of 10 MW need not be specified in the structure plan in accordance with Article 8 paragraph 2.
+
+<sup>2</sup> Hydropower plants and their ancillary installations need not be specified in a land use plan.
+
+[^art_18b-1]: Inserted by Annex No 2 of the FA of 26 Sept. 2025, in force since 1 April 2026 ([AS **2026** 99](https://fedlex.data.admin.ch/eli/oc/2026/99); [BBl **2023** 1602](https://fedlex.data.admin.ch/eli/fga/2023/1602)).
+
 ##### Art. 19 Infrastructure <a id="art-19"></a>
 
 <sup>1</sup> A parcel of land is regarded as ready for development when it has adequate access for its designated use and the necessary water supply, energy and wastewater facilities can be connected to nearby utility mains without considerable difficulty or expense.
@@ -445,7 +458,7 @@ Cantonal legislation regulates exceptions within the building zones.
 
 <sup>2</sup> The Federal Council may permit energy-related redevelopment projects that are not provided for in any other provision.[^art_24-3]
 
-[^art_24-1]: Amended by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
+[^art_24-1]: Amended by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 [^art_24-2]: Amended by No I of the FA of 29 Sept. 2023, in force since 1 Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 [^art_24-3]: Inserted by No I of the FA of 29 Sept. 2023, in force since 1 Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
@@ -506,7 +519,7 @@ Thermal networks that contribute to reducing consumption of non-renewable energi
 
 <sup>2</sup> The exceptional permit must be issued subject to the condition that a new official ruling be made should circumstances change.
 
-[^art_24a-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
+[^art_24a-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
 ##### Art. 24*b*[^art_24b-1] Non-agricultural subsidiary operations outside building zones <a id="art-24b"></a>
 
@@ -526,7 +539,7 @@ Thermal networks that contribute to reducing consumption of non-renewable energi
 
 <sup>5</sup> The provisions of the Federal Act of 4 October 1991 on Rural Land Rights with respect to non-agricultural businesses do not apply to subsidiary operations.
 
-[^art_24b-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
+[^art_24b-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 [^art_24b-2]: [SR **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 [^art_24b-3]: Amended by No I of the FA of 23 March 2007, in force since 1 Sept. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 [^art_24b-4]: Inserted by No I of the FA of 23 March 2007, in force since 1 Sept. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
@@ -546,7 +559,7 @@ Thermal networks that contribute to reducing consumption of non-renewable energi
 
 <sup>5</sup> Every case is subject to compatibility with the priority concerns of spatial planning.[^art_24c-6]
 
-[^art_24c-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
+[^art_24c-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 [^art_24c-2]: Amended by No I of the FA of 29 Sept. 2023, in force since 1 Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 [^art_24c-3]: Amended by No I of the FA of 23 Dec. 2011, in force since 1 Nov. 2012 ([AS **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [BBl **2011** 7083](https://fedlex.data.admin.ch/eli/fga/2011/1125)[7097](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
 [^art_24c-4]: Inserted by No I of the FA of 23 Dec. 2011, in force since 1 Nov. 2012 ([AS **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [BBl **2011** 7083](https://fedlex.data.admin.ch/eli/fga/2011/1125)[7097](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
@@ -592,7 +605,7 @@ Thermal networks that contribute to reducing consumption of non-renewable energi
 - d. the agricultural cultivation of the surrounding land is not endangered; and
 - e. there are no overriding interests to the contrary.
 
-[^art_24d-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
+[^art_24d-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 [^art_24d-2]: Amended by No I of the FA of 22 March 2013, in force since 1 May 2014 ([AS **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [BBl **2012** 6589](https://fedlex.data.admin.ch/eli/fga/2012/960)[6607](https://fedlex.data.admin.ch/eli/fga/2012/962)).
 [^art_24d-3]: Amended by No I of the FA of 23 March 2007, in force since 1 Sept. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 [^art_24d-4]: Inserted by No I of the FA of 23 March 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)). Repealed by No I of the FA of 22 March 2013, with effect from 1 May 2014 ([AS **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [BBl **2012** 6589](https://fedlex.data.admin.ch/eli/fga/2012/960)[6607](https://fedlex.data.admin.ch/eli/fga/2012/962)).
@@ -631,8 +644,8 @@ Thermal networks that contribute to reducing consumption of non-renewable energi
 
 <sup>5</sup> The right to restore to the lawful state is subject to a 30-year statute of limitations. The time limit is deemed to have been met if the competent authority takes action for the first time before expiry of the time limit. No statute of limitations applies if public interests, in particular public order, peace, safety and security or health, are at risk.[^art_25-4]
 
-[^art_25-1]: Inserted by No I of the FA of 6 Oct. 1995 (AS**1996** 965; [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)). Amended by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
-[^art_25-2]: Amended by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
+[^art_25-1]: Inserted by No I of the FA of 6 Oct. 1995 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)). Amended by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_25-2]: Amended by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 [^art_25-3]: Come into force on 1 July 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 [^art_25-4]: Inserted by No I of the FA of 29 Sept. 2023, in force since 1 Jan. 2026 ([AS **2025** 640](https://fedlex.data.admin.ch/eli/oc/2025/640); [BBl **2018** 7443](https://fedlex.data.admin.ch/eli/fga/2018/2625)).
 
@@ -651,7 +664,7 @@ Thermal networks that contribute to reducing consumption of non-renewable energi
 
 <sup>4</sup> These principles apply by analogy to the land use plan procedure.
 
-[^art_25a-1]: Inserted by No I of the FA of 6 Oct. 1996, in force since 1 Jan. 1997 (AS **1996** 965; BBl **199****4** III 1075).
+[^art_25a-1]: Inserted by No I of the FA of 6 Oct. 1996, in force since 1 Jan. 1997 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
 ##### Art. 26 Approval of land use plans by a cantonal authority <a id="art-26"></a>
 
@@ -780,7 +793,7 @@ The federal office responsible is the Federal Office for Spatial Development[^ar
 
 The Federal Council shall determine the conditions under which a change of purpose may be permitted to commercial buildings and installations built before 1 January 1980 or which subsequently come to contravene zone requirements as a result of changes in the land use plans.
 
-[^art_37a-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); BBl **199****6** III 513).
+[^art_37a-1]: Inserted by No I of the FA of 20 March 1998, in force since 1 Sept. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
 ### Art. 38[^art_38-1] Transitional Provision to the Amendment of 17 December 2010 <a id="art-38"></a>
 
