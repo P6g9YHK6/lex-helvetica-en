@@ -3,8 +3,8 @@ sr: "272"
 title: "Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20250101/en"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20260701/en"
+version_date: "2026-07-01"
 type: "Federal act"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Civil Procedure Code, CPC)
 
-of 19 December 2008 (Status as of 1 January 2025)
+of 19 December 2008 (Last amended on 1 July 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -2402,9 +2402,11 @@ Summary proceedings may be brought:
 
 - a. in the cases designated by law;
 - b. for legal protection in clear cases;
-- c. for court injunctions;
+- c.[^art_248-1] for court injunctions and court orders;
 - d. for interim measures;
 - e. for non-contentious matters.
+
+[^art_248-1]: Amended by No II of the FA of 20 June 2025 (Protection of Possession in the Event of Unlawful Interference with Immovable Property), in force since 1 July 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
 
 ##### Art. 249 Civil Code <a id="art-249"></a>
 
@@ -2588,23 +2590,49 @@ The court establishes the facts *ex officio*:
 
 <sup>3</sup> If the case is not admissible under the foregoing procedure, the court does not consider the case.
 
-#### Chapter 4 Court Injunction
+#### Chapter 4 Court Injunction and Court Order[^chapter_4_court_injunction_and_court_ord-1]
 
-##### Art. 258 Principle <a id="art-258"></a>
+[^chapter_4_court_injunction_and_court_ord-1]: Amended by No II of the FA of 20 June 2025 (Protection of Possession in the Event of Unlawful Interference with Immovable Property), in force since 1 July 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+##### Section 1 Court Injunction[^section_1_court_injunction-1]
+
+[^section_1_court_injunction-1]: Inserted by No II of the FA of 20 June 2025 (Protection of Possession in the Event of Unlawful Interference with Immovable Property), in force since 1 July 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+###### Art. 258 Principle <a id="art-258"></a>
 
 <sup>1</sup> Any person who holds title to immovable property may request the court to prohibit any trespass on the property and, on request, to impose a fine not exceeding 2,000 francs on any person who violates the injunction. The injunction may be temporary or indefinite.
 
 <sup>2</sup> The applicant must prove his or her real title by means of physical records and credibly show a current or imminent trespass.
 
-##### Art. 259 Notice <a id="art-259"></a>
+###### Art. 259 Notice <a id="art-259"></a>
 
 Notice of the injunction must be published and affixed to the property in an easily visible sign.
 
-##### Art. 260 Opposition <a id="art-260"></a>
+###### Art. 260 Opposition <a id="art-260"></a>
 
 <sup>1</sup> Any person who is not prepared to recognise the injunction may file an opposition with the court within 30 days of notice thereof being given by publication and at the property. The opposition needs no statement of grounds.
 
 <sup>2</sup> Opposition renders the injunction ineffective towards the opposing person. In order to validate the injunction, an action must be filed in court.
+
+##### Section 2[^section_2_court_order-1] Court Order
+
+[^section_2_court_order-1]: Inserted by No II of the FA of 20 June 2025 (Protection of Possession in the Event of Unlawful Interference with Immovable Property), in force since 1 July 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+###### Art. 260*a* Principle <a id="art-260a"></a>
+
+<sup>1</sup> Where possession of immovable property is disrupted or taken away by unlawful interference, the possessor may apply to the court for an order directed at persons unknown requiring removal of the disruption or return of the property, and imposing the measures necessary for affixing the order to the property and for its enforcement by the competent authority.
+
+<sup>2</sup> The applicant must prove his or her possession and provide *prima facie* evidence of the unlawful disruption or deprivation.
+
+<sup>3</sup> The court shall issue a decision without delay, and within five days at the latest.
+
+<sup>4</sup> On application, the court may direct the early enforcement of the order. If necessary, it shall direct protective measures or the provision of security.
+
+###### Art. 260*b* Notice and opposition <a id="art-260b"></a>
+
+<sup>1</sup> Articles 259 and 260 shall apply *mutatis mutandis* to the notice and opposition proceedings. However, oppositions must be filed and substantiated within ten days.
+
+<sup>2</sup> Where early enforcement is directed, opposition need not be substantiated. The order shall remain provisionally effective against the opposing party. The court shall set a time limit of ten days for the opposing party to file an action.
 
 #### Chapter 5 Interim Measures and Protective Letter
 
@@ -4151,7 +4179,7 @@ The federal acts below are amended as follows:
 
 …[^ii_amendment_of_current_legislation-1]
 
-[^ii_amendment_of_current_legislation-1]: The amendments may be consulted under [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262).
+[^ii_amendment_of_current_legislation-1]: The amendments may be consulted under [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)..
 
 ## Annex 2
 
