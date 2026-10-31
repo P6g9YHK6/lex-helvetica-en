@@ -3,8 +3,8 @@ sr: "121"
 title: "Federal Act of 25 September 2015 on the Intelligence Service (Intelligence Service Act, IntelSA)"
 short: "IntelSA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20240101/en"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20261101/en"
+version_date: "2026-11-01"
 type: "Federal act"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Intelligence Service Act, IntelSA)
 
-of 25 September 2015 (Status as of 1 January 2024)
+of 25 September 2015 (Last amended on 1 November 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -238,6 +238,17 @@ Public sources of information are in particular:
 
 [^art_16-1]: [SR **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
 [^art_16-2]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+
+#### Art. 16*a*[^art_16a-1] Passenger name records <a id="art-16a"></a>
+
+<sup>1</sup> The FIS shall process passenger name records in accordance with Article 11 of the Passenger Name Records Act of 21 March 2025[^art_16a-2].
+
+<sup>2</sup> The Federal Council shall specify the flight routes in a non-public list; in doing so, it shall take account of the current threat landscape.
+
+<sup>3</sup> Passenger name records shall automatically be deleted no later than one month after they have been transmitted to the FIS, unless a match has been identified during the comparison with the IASA FIS (Art. 49) and IASA-GEX FIS (Art. 50) information systems.
+
+[^art_16a-1]: Inserted by Annex 3 No 1 of the Passenger Name Records Act of 21 March 2025, in force since 1 Nov. 2026 ( [[AS **2025** 739](AS 2025 739)](https://fedlex.data.admin.ch/eli/oc/2025/739), [**2026** 510](https://fedlex.data.admin.ch/eli/oc/2026/510); [BBl **2024** 1485](https://fedlex.data.admin.ch/eli/fga/2024/1485)).
+[^art_16a-2]: [SR **129**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40121)
 
 ### Section 2 Cover Stories and Alias Identities
 
