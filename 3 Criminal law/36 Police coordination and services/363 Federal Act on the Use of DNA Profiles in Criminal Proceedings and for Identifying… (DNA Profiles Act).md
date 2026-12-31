@@ -4,6 +4,8 @@ title: "Federal Act of 20 June 2003 on the Use of DNA Profiles in Criminal Proce
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20230901/en"
 version_date: "2023-09-01"
+stale: true
+current_version_date: "2027-01-01"
 type: "Federal act"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
